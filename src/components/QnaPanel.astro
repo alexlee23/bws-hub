@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import { url, fmt } from '../lib';
+const items = (await getCollection('qna')).sort(
+  (a, b) => a.data.order - b.data.order || +b.data.updated - +a.data.updated,
+);
+const STATUS = { open: '탐구 시작', growing: '답이 자라는 중', settled: '잠정 결론' } as const;
+---
+<aside class="qna" id="qna-panel" aria-label="아버지의 연구 질문">
+  <div class="qna-head">
+    <p class="qna-kicker">늘 열려 있는 연구 노트</p>
+    <h2>아버지의 연구 질문</h2>
+    <p class="qna-sub">좋은 질문을 던지고, 논문을 읽으며 답을 고쳐 씁니다. 답변은 버전으로 기록됩니다.</p>
+    <button class="qna-close" type="button" data-qna-toggle aria-label="닫기">✕</button>
+  </div>
+  <ol class="qna-list">
+    {items.map((q, i) => (
+      <li>
+        <details open={i === 0}>
+          <summary>
+            <span class="q-topic">{q.data.topic}</span>
+            <span class="q-text">{q.data.question}</span>
+          </summary>
+          <p class="q-short">{q.data.short}</p>
+          <p class="q-meta">
+            <span class={`q-status s-${q.data.status}`}>{STATUS[q.data.status]}</span>
+            <span class="q-ver">{q.data.version}</span>
+            <span>{fmt(q.data.updated)} 갱신</span>
+          </p>
+          <a class="q-more" href={url(`qna/${q.id}/`)}>답변 전체와 버전 기록 보기 →</a>
+        </details>
+      </li>
+    ))}
+  </ol>
+  <div class="qna-foot">
+    <p>함께 고민하고 싶은 질문이 있나요?</p>
+    <a href="https://github.com/alexlee23/bws-hub/issues/new?labels=question&title=%5B%EC%A7%88%EB%AC%B8%5D%20" target="_blank" rel="noopener">새 연구 질문 제안하기 →</a>
+    <a href={url('qna/')}>모든 질문 보기</a>
+  </div>
+</aside>
+<button class="qna-fab" type="button" data-qna-toggle aria-controls="qna-panel">
+  💬 연구 질문 {items.length}
+</button>
+<script>
+  const panel = document.getElementById('qna-panel');
+  document.querySelectorAll('[data-qna-toggle]').forEach((b) =>
+    b.addEventListener('click', () => {
+      panel?.classList.toggle('is-open');
+      document.body.classList.toggle('qna-locked', panel?.classList.contains('is-open'));
+    }),
+  );
+</script>

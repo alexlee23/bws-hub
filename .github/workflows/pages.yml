@@ -1,4 +1,5 @@
 name: GitHub Pages 배포
+
 on:
   push:
     branches: [main]
@@ -6,11 +7,14 @@ on:
     workflows: ["논문·뉴스 자동 수집"]
     types: [completed]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency: { group: pages, cancel-in-progress: true }
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -18,9 +22,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - run: npm ci
+
+      - name: 사이트 빌드 (Astro)
+        env:
+          SITE: "https://${{ github.repository_owner }}.github.io"
+          BASE: "/${{ github.event.repository.name }}/"
+        run: npm run build
+
+      - name: 자동 수집 데이터 함께 배포
+        run: cp -r data dist/data
+
       - uses: actions/configure-pages@v5
         with: { enablement: true }
+
       - uses: actions/upload-pages-artifact@v3
-        with: { path: . }
+        with: { path: dist }
+
       - id: d
         uses: actions/deploy-pages@v4

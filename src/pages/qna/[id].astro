@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { url, fmt } from '../../lib';
+export async function getStaticPaths() {
+  const items = await getCollection('qna');
+  return items.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title={entry.data.question} description={entry.data.short}>
+  <a class="back" href={url('qna/')}>← 모든 연구 질문</a>
+  <article class="article versions">
+    <p class="meta">{entry.data.topic} · 처음 질문 {fmt(entry.data.asked)} · 현재 {entry.data.version} ({fmt(entry.data.updated)})</p>
+    <h1>{entry.data.question}</h1>
+    <blockquote><strong>지금까지의 한 줄 답:</strong> {entry.data.short}</blockquote>
+    <Content />
+  </article>
+</Base>

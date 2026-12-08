@@ -1,14 +1,77 @@
-# BWS 연구 허브
+# BWS 연구 허브 (bws-hub)
 
-벡위드-비데만 증후군(BWS, 11p15.5 메틸화·각인 이상)의 최신 논문, 신약·후성유전체 편집 동향, 국내 연구진 소식을 보호자의 시선으로 정리하는 무료 정적 사이트입니다.
+벡위드-비데만 증후군(BWS, 11p15.5 각인·메틸화 이상) 정보 사이트. 보호자가 공부한 내용을 한국어로 정리하고, PubMed·뉴스를 매일 자동으로 모읍니다. GitHub Pages로 무료 운영합니다.
 
 ## 구성
-- `index.html`, `assets/` : 사이트 화면 (왼쪽 70% 피드, 오른쪽 30% 항상 열린 QnA 패널, 하단 애드센스 배너)
-- `qna/qna.json` : 아버지의 연구 노트. 질문마다 `versions`에 새 답변을 추가하면 최신 버전이 표시됩니다.
-- `scripts/collect.py` + `.github/workflows/collect.yml` : 매일 03:17(KST) PubMed·뉴스 자동 수집
-- `.github/workflows/pages.yml` : main에 올라오면 GitHub Pages로 자동 배포
 
-## 애드센스 켜기
-승인 후 `index.html`의 AdSense 주석 두 곳을 풀고 `ca-pub-...`, `data-ad-slot`을 본인 값으로 바꾸고, 루트에 `ads.txt`를 추가합니다.
+| 폴더 | 내용 |
+|---|---|
+| `src/content/articles/` | 사이트 글(마크다운). 질환 기초, 연구 동향, 국내 연구진, 보호자 가이드 |
+| `src/content/qna/` | 아버지의 연구 질문(마크다운). 답변은 버전(v1.0 → v1.1)으로 자랍니다 |
+| `src/` | Astro 사이트 (레이아웃, 사이드 QnA 패널, 스타일) |
+| `scripts/collect.py` | PubMed·구글 뉴스 자동 수집기 → `data/papers.json`, `data/news.json` |
+| `data/` | 수집 결과. 매일 봇이 커밋합니다 |
+| `.github/workflows/` | `collect.yml`(매일 새벽 수집), `pages.yml`(빌드 후 Pages 배포) |
 
-> 이 사이트는 의학적 조언이 아닙니다. 진단·치료는 반드시 전문의와 상의하세요.
+## 글 추가하기
+
+`src/content/articles/` 에 `.md` 파일을 하나 만들면 첫 화면에 카드가 생깁니다.
+
+```markdown
+---
+title: "글 제목"
+category: basics      # basics | research | korea | care
+date: 2026-12-08
+summary: "카드에 보일 한두 줄 요약"
+sources:
+  - label: "출처 이름 (PMID 12345678)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/12345678/"
+---
+
+본문을 마크다운으로 씁니다.
+```
+
+## 연구 질문 추가·갱신하기
+
+`src/content/qna/` 에 `.md` 파일을 만들면 오른쪽 패널에 바로 나타납니다. 답을 고칠 때는 `version`과 `updated`를 올리고 본문 맨 아래 "버전 기록"에 무엇이 바뀌었는지 한 줄 남기세요.
+
+```markdown
+---
+question: "던지는 질문"
+topic: "주제 꼬리표"
+asked: 2026-12-08
+updated: 2026-12-08
+version: "v1.0"
+status: growing       # open | growing | settled
+short: "패널에 보일 한두 줄 답"
+order: 10             # 작을수록 위에 표시
+---
+```
+
+## Google AdSense
+
+`src/site.config.ts` 의 `ADSENSE` 에 게시자 ID와 광고 단위 번호를 넣으면 하단 배너가 켜지고 `/ads.txt` 도 자동으로 만들어집니다. 비워 두면 광고 자리만 점선으로 표시됩니다.
+
+```ts
+export const ADSENSE = {
+  client: 'ca-pub-XXXXXXXXXXXXXXXX',
+  bottomSlot: '0000000000',
+};
+```
+
+승인 확률을 높이려면 글이 어느 정도 쌓인 뒤, 개인 도메인을 연결해서 신청하는 편이 낫습니다.
+
+## 배포
+
+`main` 에 푸시하거나 수집 워크플로가 끝나면 `pages.yml` 이 Astro를 빌드해 GitHub Pages에 올립니다. 저장소 Settings → Pages → Source 를 **GitHub Actions** 로 두면 됩니다. 주소는 `https://<사용자>.github.io/bws-hub/` 입니다.
+
+## 로컬에서 보기
+
+```bash
+npm install
+npm run dev      # http://localhost:4321/bws-hub/
+```
+
+## 주의
+
+이 사이트는 의학적 조언이 아닙니다. 모든 글은 공개 논문을 정리한 것이며 출처를 함께 적습니다. 검사와 치료는 반드시 주치의와 상의하세요.

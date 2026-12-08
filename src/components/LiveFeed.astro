@@ -1,0 +1,67 @@
+---
+// 자동 수집기(scripts/collect.py)가 data/papers.json, data/news.json 에 쌓은 결과를
+// 방문자 브라우저에서 직접 읽어 보여 줍니다. 수집기가 커밋해도 다시 빌드할 필요가 없습니다.
+import { url } from '../lib';
+const papers = url('data/papers.json');
+const news = url('data/news.json');
+---
+<section class="feed" id="auto">
+  <div class="section-title">
+    <h2>자동 수집 피드</h2>
+    <span>매일 새벽 PubMed와 뉴스에서 모읍니다</span>
+  </div>
+  <div class="feed-grid">
+    <div class="feed-col">
+      <h3>최신 논문 <small id="papers-updated"></small></h3>
+      <ol id="papers-list" class="feed-list"><li class="loading">불러오는 중…</li></ol>
+    </div>
+    <div class="feed-col">
+      <h3>관련 뉴스</h3>
+      <ul id="news-list" class="feed-list"><li class="loading">불러오는 중…</li></ul>
+    </div>
+  </div>
+</section>
+<script define:vars={{ papers, news }}>
+  const esc = (s) =>
+    String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const load = async (u) => {
+    const r = await fetch(u, { cache: 'no-cache' });
+    if (!r.ok) throw new Error(u);
+    return r.json();
+  };
+
+  load(papers)
+    .then((d) => {
+      const items = (d.items || []).slice(0, 12);
+      const u = document.getElementById('papers-updated');
+      if (d.updated) u.textContent = `· ${d.updated.slice(0, 10)} 갱신`;
+      document.getElementById('papers-list').innerHTML =
+        items
+          .map(
+            (p) =>
+              `<li><a href="${esc(p.url || 'https://pubmed.ncbi.nlm.nih.gov/' + p.pmid + '/')}" target="_blank" rel="noopener">${esc(p.title)}</a>` +
+              `${p.korea ? '<span class="kr-badge">국내 연구진</span>' : ''}` +
+              `<span class="feed-meta">${esc(p.journal)} · ${esc(p.date)}</span></li>`,
+          )
+          .join('') || '<li class="loading">아직 수집된 논문이 없습니다. 저장소의 Actions 탭에서 수집을 한 번 실행해 보세요.</li>';
+    })
+    .catch(() => {
+      document.getElementById('papers-list').innerHTML = '<li class="loading">논문 목록을 불러오지 못했습니다.</li>';
+    });
+
+  load(news)
+    .then((d) => {
+      document.getElementById('news-list').innerHTML =
+        (d.items || [])
+          .slice(0, 12)
+          .map(
+            (n) =>
+              `<li><a href="${esc(n.url || n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a>` +
+              `<span class="feed-meta">${esc(n.source)} · ${esc(n.date)}</span></li>`,
+          )
+          .join('') || '<li class="loading">아직 수집된 뉴스가 없습니다.</li>';
+    })
+    .catch(() => {
+      document.getElementById('news-list').innerHTML = '<li class="loading">뉴스를 불러오지 못했습니다.</li>';
+    });
+</script>

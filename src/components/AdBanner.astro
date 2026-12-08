@@ -1,0 +1,19 @@
+---
+import { ADSENSE } from '../site.config';
+const on = ADSENSE.client.startsWith('ca-pub-') && ADSENSE.bottomSlot;
+---
+<section class="ad-banner" aria-label="광고">
+  {on ? (
+    <ins
+      class="adsbygoogle"
+      style="display:block"
+      data-ad-client={ADSENSE.client}
+      data-ad-slot={ADSENSE.bottomSlot}
+      data-ad-format="horizontal"
+      data-full-width-responsive="true"
+    ></ins>
+    <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  ) : (
+    <div class="ad-placeholder">광고 자리 (Google AdSense 승인 후 표시됩니다)</div>
+  )}
+</section>

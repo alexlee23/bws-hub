@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { url, fmt, CATEGORY } from '../../lib';
+export async function getStaticPaths() {
+  const items = await getCollection('articles');
+  return items.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+<Base title={entry.data.title} description={entry.data.summary}>
+  <a class="back" href={url(`#${entry.data.category}`)}>← {CATEGORY[entry.data.category].label} 목록</a>
+  <article class="article">
+    <p class="meta">{CATEGORY[entry.data.category].label} · {fmt(entry.data.date)}</p>
+    <h1>{entry.data.title}</h1>
+    <Content />
+    {entry.data.sources.length > 0 && (
+      <div class="sources">
+        <strong>출처</strong>
+        <ol>{entry.data.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label}</a></li>)}</ol>
+      </div>
+    )}
+  </article>
+</Base>
