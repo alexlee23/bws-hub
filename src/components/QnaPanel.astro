@@ -7,11 +7,11 @@ const items = (await getCollection('qna')).sort(
 const STATUS = { open: '탐구 시작', growing: '답이 자라는 중', settled: '잠정 결론' } as const;
 const main = items[0];
 ---
-<aside class="qna" id="qna-panel" aria-label="아버지의 QnA 연구실">
+<aside class="qna" id="qna-panel" aria-label="아빠의 QnA 연구실">
   <div class="qna-head">
-    <span class="live"><i></i>LIVE 연구 QnA · 아버지의 질문과 답</span>
+    <span class="live"><i></i>LIVE 연구 QnA · 아빠의 질문과 답</span>
     <button class="qna-close" type="button" data-qna-toggle aria-label="닫기">✕</button>
-    <h2>아버지의 QnA 연구실</h2>
+    <h2>아빠의 QnA 연구실</h2>
     <p class="qna-sub">좋은 질문을 던지고, 논문을 읽으며 답을 고쳐 씁니다. 답변은 버전으로 자랍니다.</p>
     {main && <span class="qna-topic">지금 탐구 중 · {main.data.topic}</span>}
   </div>

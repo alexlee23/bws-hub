@@ -7,7 +7,7 @@
 | 폴더 | 내용 |
 |---|---|
 | `src/content/articles/` | 사이트 글(마크다운). 질환 기초, 연구 동향, 국내 연구진, 보호자 가이드 |
-| `src/content/qna/` | 아버지의 연구 질문(마크다운). 답변은 버전(v1.0 → v1.1)으로 자랍니다 |
+| `src/content/qna/` | 아빠의 연구 질문(마크다운). 답변은 버전(v1.0 → v1.1)으로 자랍니다 |
 | `src/` | Astro 사이트 (레이아웃, 사이드 QnA 패널, 스타일) |
 | `scripts/collect.py` | PubMed·구글 뉴스 자동 수집기 → `data/papers.json`, `data/news.json` |
 | `data/` | 수집 결과. 매일 봇이 커밋합니다 |

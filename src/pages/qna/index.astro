@@ -4,9 +4,9 @@ import { getCollection } from 'astro:content';
 import { url, fmt } from '../../lib';
 const items = (await getCollection('qna')).sort((a, b) => a.data.order - b.data.order);
 ---
-<Base title="연구 질문" description="BWS 아이 아버지가 던지는 연구 질문과 버전별로 자라는 답변">
+<Base title="연구 질문" description="BWS 아이 아빠가 던지는 연구 질문과 버전별로 자라는 답변">
   <article class="article">
-    <h1>아버지의 연구 질문</h1>
+    <h1>아빠의 연구 질문</h1>
     <p>정답을 아는 척하기보다, 좋은 질문을 붙잡고 논문을 읽으며 답을 조금씩 고쳐 갑니다. 각 답변에는 버전 번호(v1.0 → v1.1)가 붙고, 무엇이 바뀌었는지 기록이 남습니다.</p>
     <ol>
       {items.map((q) => (
