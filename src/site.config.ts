@@ -39,3 +39,14 @@ export const ALIASES = [
   'EMG 증후군',
   'Q87.3',
 ];
+
+// 방명록(/guestbook/). Supabase 무료 플랜을 씁니다.
+// 1) supabase.com 에서 프로젝트를 만들고
+// 2) Settings → API 의 Project URL 과 anon public 키를 여기에 붙여 넣으세요.
+// 3) db/guestbook.sql 을 SQL Editor 에 붙여 넣고 Run 하세요.
+// 비워 두면 방명록 페이지에 '준비 중' 안내만 보입니다.
+// anon 키는 공개되어도 되는 키입니다(브라우저에 노출되는 것이 정상).
+export const GUESTBOOK = {
+  url: '',
+  anonKey: '',
+};

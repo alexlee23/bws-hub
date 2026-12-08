@@ -455,3 +455,37 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
   .rec-field { margin-top: 0.35rem; }
   .rec-foot { font-size: 0.72rem; }
 }
+
+/* ── 방명록 (/guestbook/) ──────────────────────────────────── */
+.gb-setup { background: #fff; border: 1px dashed var(--line); border-radius: var(--r); padding: 1.1rem 1.25rem; margin-top: 1.25rem; }
+.gb-setup h2 { margin-top: 0; font-size: 1.05rem; }
+.gb-setup p { margin-bottom: 0; }
+.gb-form { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 1.1rem 1.25rem; margin: 1.5rem 0 2rem; box-shadow: var(--shadow); }
+.gb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.gb-form textarea, .gb-edit textarea {
+  font: inherit; font-size: 0.92rem; width: 100%; box-sizing: border-box; resize: vertical;
+  padding: 0.6rem 0.7rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink);
+}
+.gb-form textarea:focus, .gb-edit textarea:focus, .gb-form input:focus, .gb-edit input:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+.gb-form input[type='text'], .gb-form input[type='password'], .gb-edit input[type='password'] {
+  font: inherit; font-size: 0.9rem; width: 100%; box-sizing: border-box;
+  padding: 0.5rem 0.65rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink);
+}
+.gb-form .rec-field > span small { font-weight: 500; color: var(--muted); }
+.gb-actions { display: flex; align-items: center; justify-content: flex-end; gap: 0.75rem; margin-top: 0.9rem; }
+.gb-list { list-style: none; margin: 0.5rem 0 0; padding: 0; display: grid; gap: 0.7rem; }
+.gb-item { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 0.9rem 1.1rem; }
+.gb-head { display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.gb-head b { color: var(--teal-ink); }
+.gb-when { font-size: 0.78rem; color: var(--muted); }
+.gb-body { margin: 0.45rem 0 0; white-space: pre-wrap; font-size: 0.93rem; line-height: 1.65; }
+.gb-tools { margin-top: 0.5rem; display: flex; gap: 0.5rem; }
+.gb-tools button {
+  font: inherit; font-size: 0.78rem; cursor: pointer; color: var(--muted);
+  background: none; border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.65rem;
+}
+.gb-tools button:hover { background: #f1f5f9; color: var(--ink); }
+.gb-edit { margin-top: 0.6rem; display: grid; gap: 0.5rem; }
+.gb-edit .gb-row { grid-template-columns: 1fr auto auto; align-items: center; }
+.gb-more { text-align: center; margin-top: 1.1rem; }
+@media (max-width: 640px) { .gb-row { grid-template-columns: 1fr; } }
