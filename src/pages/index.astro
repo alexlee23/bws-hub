@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { url, fmt, CATEGORY } from '../lib';
 import LiveFeed from '../components/LiveFeed.astro';
+import SupportNews from '../components/SupportNews.astro';
 const all = (await getCollection('articles')).sort(
   (a, b) => Number(b.data.pinned) - Number(a.data.pinned) || +b.data.date - +a.data.date,
 );
@@ -19,6 +20,7 @@ const groups = Object.entries(CATEGORY).map(([key, c]) => ({
     </p>
     <div class="chips">
       {groups.map((g) => <a href={`#${g.key}`}>{g.label}</a>)}
+      <a href="#support">지원·행사 소식</a>
       <a href="#auto">자동 수집 피드</a>
     </div>
   </section>
@@ -29,6 +31,8 @@ const groups = Object.entries(CATEGORY).map(([key, c]) => ({
     <div class="box"><b>IC1 과메틸화</b><div class="pct">약 5~10%</div><p>성장 촉진 IGF2가 양쪽에서 켜짐. 종양 감시가 가장 중요한 유형.</p></div>
     <div class="box"><b>CDKN1C 변이 등</b><div class="pct">약 5%+</div><p>가족성 사례에 많음. 약 10~15%는 아직 원인 미확인.</p></div>
   </div>
+
+  <SupportNews />
 
   <LiveFeed />
 

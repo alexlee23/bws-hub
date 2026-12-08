@@ -12,3 +12,15 @@ export const CATEGORY: Record<string, { label: string; desc: string }> = {
 
 export const fmt = (d: Date) =>
   `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+
+// 한국희귀·난치성질환연합회 지원·행사 소식 (scripts/kord.py 가 data/support.json 에 쌓음)
+import supportData from '../data/support.json';
+export type SupportItem = {
+  id: string; slug: string; title: string; headline: string; lead: string;
+  kind: 'apply' | 'result' | 'survey' | 'policy' | 'info'; kind_label: string;
+  hot: boolean; score: number; date: string; deadline: string; board_name: string; source: string;
+  fields: Record<string, string>; tips: string[]; files: { name: string; url: string }[]; url: string;
+};
+export const SUPPORT: SupportItem[] = ((supportData as { items?: SupportItem[] }).items ?? []).slice().sort(
+  (a, b) => (b.date || '').localeCompare(a.date || ''),
+);

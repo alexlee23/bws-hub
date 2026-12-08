@@ -1,0 +1,18 @@
+---
+import { url, type SupportItem } from '../lib';
+interface Props { item: SupportItem }
+const { item: s } = Astro.props;
+const facts = ['대상', '지원 내용', '일시', '신청 기간'].filter((k) => s.fields?.[k]);
+---
+<li class="support-card" data-kind={s.kind} data-deadline={s.deadline}>
+  <div class="badges">
+    <span class={`badge k-${s.kind}`}>{s.kind_label}</span>
+    {s.hot && <span class="badge hot">주목</span>}
+    {s.deadline && <span class="badge dday" data-deadline={s.deadline}></span>}
+  </div>
+  <a class="support-title" href={url(`support/${s.slug}/`)}>{s.headline}</a>
+  {facts.length > 0 && (
+    <div class="facts">{facts.map((k) => <span><b>{k}</b> {s.fields[k]}</span>)}</div>
+  )}
+  <div class="feed-meta">{s.date} · <a href={s.url} target="_blank" rel="noopener">원문 보기</a></div>
+</li>

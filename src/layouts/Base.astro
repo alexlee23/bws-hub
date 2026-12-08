@@ -40,6 +40,7 @@ const path = Astro.url.pathname;
       </a>
       <nav>
         <a href={url()} aria-current={path === url() || path === url().replace(/\/$/, '') ? 'page' : undefined}>소식</a>
+        <a href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
         <a href={url('qna/')}>연구 질문</a>
         <a href={url('about/')}>사이트 소개</a>
       </nav>

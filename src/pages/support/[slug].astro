@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import DdayScript from '../../components/DdayScript.astro';
+import { url, SUPPORT, type SupportItem } from '../../lib';
+export function getStaticPaths() {
+  return SUPPORT.map((item) => ({ params: { slug: item.slug }, props: { item } }));
+}
+const { item: s } = Astro.props as { item: SupportItem };
+---
+<Base title={s.headline} description={s.lead}>
+  <a class="back" href={url('support/')}>← 지원·행사 소식 목록</a>
+  <article class="article">
+    <div class="badges">
+      <span class={`badge k-${s.kind}`}>{s.kind_label}</span>
+      {s.hot && <span class="badge hot">주목</span>}
+    </div>
+    <h1>{s.headline}</h1>
+    <p class="meta">{s.source} {s.board_name} · {s.date}</p>
+    <p class="lead">{s.lead}</p>
+    {s.deadline && (
+      <p class="deadline" data-deadline={s.deadline}>신청 마감: <b>{s.deadline}</b> <span class="badge dday" data-deadline={s.deadline}></span></p>
+    )}
+    {Object.keys(s.fields).length > 0 && (
+      <table>{Object.entries(s.fields).map(([k, v]) => <tr><th>{k}</th><td>{v}</td></tr>)}</table>
+    )}
+    {s.tips.length > 0 && (
+      <blockquote><strong>보호자 체크 포인트</strong><ul>{s.tips.map((t) => <li>{t}</li>)}</ul></blockquote>
+    )}
+    {s.files.length > 0 && (
+      <div class="sources">
+        <strong>첨부파일 (원문 사이트)</strong>
+        <ul>{s.files.map((f) => <li><a href={f.url} target="_blank" rel="noopener">{f.name}</a></li>)}</ul>
+      </div>
+    )}
+    <p><a class="origin" href={s.url} target="_blank" rel="noopener">원문 공고 보기 (한국희귀·난치성질환연합회) →</a></p>
+    <p class="meta">이 글은 원문 공고의 핵심 항목을 자동으로 요약한 것입니다. 자격·서류·마감은 반드시 원문에서 확인하세요.</p>
+  </article>
+</Base>
+<DdayScript />

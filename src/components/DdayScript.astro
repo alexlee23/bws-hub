@@ -1,0 +1,17 @@
+<script>
+  // 마감까지 남은 날 표시 (빌드 후에도 매일 정확하도록 방문자 브라우저에서 계산)
+  const left = (d: string) => Math.ceil((new Date(d + 'T23:59:59+09:00').getTime() - Date.now()) / 864e5);
+  document.querySelectorAll<HTMLElement>('[data-deadline]').forEach((el) => {
+    const d = el.dataset.deadline;
+    if (!d) return;
+    const n = left(d);
+    if (el.classList.contains('dday')) {
+      el.textContent = n < 0 ? '마감' : n === 0 ? '오늘 마감' : `D-${n}`;
+      el.classList.add(n < 0 ? 'closed' : 'open');
+    } else if (el.classList.contains('deadline')) {
+      if (n < 0) el.classList.add('closed');
+    } else {
+      el.dataset.open = n >= 0 ? '1' : '0';
+    }
+  });
+</script>

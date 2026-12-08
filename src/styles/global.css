@@ -160,3 +160,29 @@ h1, h2, h3 { line-height: 1.35; }
 .feed-list .loading { list-style: none; margin-left: -1.2rem; color: var(--muted); }
 .kr-badge { margin-left: 0.35rem; font-size: 0.7rem; font-weight: 700; color: var(--teal); background: var(--teal-soft); border-radius: 999px; padding: 0.05rem 0.45rem; }
 .qna-foot a { display: block; }
+
+/* 지원·행사 소식 (한국희귀·난치성질환연합회) */
+.support-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.support-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 0.9rem 1.1rem; }
+.support-card[hidden] { display: none; }
+.support-title { display: block; margin: 0.35rem 0; font-weight: 700; color: var(--ink); text-decoration: none; }
+.support-title:hover { color: var(--teal); }
+.facts { display: grid; gap: 0.15rem; font-size: 0.87rem; color: var(--muted); }
+.facts b { color: var(--ink); font-weight: 600; margin-right: 0.35rem; }
+.badges { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.badge { font-size: 0.72rem; font-weight: 700; border-radius: 999px; padding: 0.05rem 0.55rem; background: var(--teal-soft); color: var(--teal); }
+.badge:empty { display: none; }
+.badge.hot { background: #fde8dc; color: #b4471a; }
+.badge.open { background: #e3f4e8; color: #1d7a3e; }
+.badge.closed { background: #eee; color: #888; }
+.badge.k-result { background: #efe9fb; color: #5b3aa6; }
+.badge.k-policy, .badge.k-survey, .badge.k-info { background: var(--amber-soft); color: #8a5512; }
+.filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+.filters button { font: inherit; font-size: 0.85rem; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 0.2rem 0.8rem; cursor: pointer; }
+.filters button.on { background: var(--teal); border-color: var(--teal); color: #fff; }
+.article.wide { max-width: 56rem; }
+.article .lead { font-size: 1.05rem; }
+.article .deadline { background: #e3f4e8; border-radius: 10px; padding: 0.5rem 0.8rem; }
+.article .deadline.closed { background: #f0f0f0; color: #777; }
+.article th { width: 7.5em; }
+.origin { display: inline-block; margin-top: 0.5rem; font-weight: 700; }

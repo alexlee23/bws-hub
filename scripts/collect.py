@@ -13,6 +13,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
+import kord
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 UA = "bws-research-collector/1.0"
@@ -174,14 +176,20 @@ def main():
             news += got
         except Exception as e:
             errors.append(f"뉴스 {tag}: {e}")
+    # 한국희귀·난치성질환연합회 지원·행사 공고 → 뉴스 게시글 (사이트 빌드 때 페이지가 만들어짐)
+    support_path = os.path.join(DATA, "support.json")
+    known = {x["id"] for x in kord.load(support_path)}
+    support, kerr = kord.collect(fetch, known)
+    errors += kerr
+    ns = merge(support_path, support, "date")
     # collected 를 정렬 보조키로 쓰므로 pubdate 는 문자열 그대로 둔다
     np = merge(os.path.join(DATA, "papers.json"), papers, "collected")
     nn = merge(os.path.join(DATA, "news.json"), news, "published")
-    print(f"새 논문 {np}건, 새 뉴스 {nn}건")
+    print(f"새 논문 {np}건, 새 뉴스 {nn}건, 새 지원·행사 소식 {ns}건")
     for e in errors:
         print("오류:", e, file=sys.stderr)
     # 전부 실패했을 때만 실패로 처리 (일부 실패는 다음 날 다시 시도)
-    if errors and not papers and not news:
+    if errors and not papers and not news and not support:
         sys.exit(1)
 
 

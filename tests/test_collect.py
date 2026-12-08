@@ -12,7 +12,15 @@ FX = os.path.join(HERE, "fixtures")
 
 
 def fake_fetch(url, tries=3):
-    if "/esearch.fcgi" in url:
+    if "kord.or.kr" in url:
+        # 공지사항 목록만 샘플이 있고, 다른 게시판은 빈 목록. 본문은 모두 같은 샘플을 쓴다.
+        if "wr_id=" in url:
+            name = "kord_detail.html"
+        elif "bo_table=0601" in url:
+            name = "kord_list.html"
+        else:
+            return b"<html></html>"
+    elif "/esearch.fcgi" in url:
         name = "esearch.json"
     elif "/efetch.fcgi" in url:
         name = "efetch.xml"
@@ -26,6 +34,7 @@ class CollectTest(unittest.TestCase):
     def run_once(self, d):
         with mock.patch.object(collect, "fetch", fake_fetch), \
              mock.patch.object(collect, "DATA", d), \
+             mock.patch.object(collect, "ROOT", os.path.dirname(d)), \
              mock.patch.object(collect.time, "sleep", lambda s: None):
             collect.main()
         with open(os.path.join(d, "papers.json"), encoding="utf-8") as f:
@@ -35,7 +44,9 @@ class CollectTest(unittest.TestCase):
         return papers, news
 
     def test_collect_and_dedupe(self):
-        with tempfile.TemporaryDirectory() as d:
+        with tempfile.TemporaryDirectory() as root:
+            d = os.path.join(root, "data")
+            os.makedirs(d)
             papers, news = self.run_once(d)
             self.assertGreater(papers["count"], 0)
             p = papers["items"][0]
@@ -53,6 +64,44 @@ class CollectTest(unittest.TestCase):
             before = papers["count"]
             papers2, _ = self.run_once(d)
             self.assertEqual(papers2["count"], before)
+
+
+    def test_kord_support_posts(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = os.path.join(root, "data")
+            os.makedirs(d)
+            self.run_once(d)
+            with open(os.path.join(d, "support.json"), encoding="utf-8") as f:
+                sup = json.load(f)
+            ids = [x["id"] for x in sup["items"]]
+            # 운영 공지(기부금 영수증, 선거 등)는 빠지고 지원·행사 공고는 들어간다
+            self.assertNotIn("kord:0601:1718", ids)
+            self.assertNotIn("kord:0601:1663", ids)
+            self.assertIn("kord:0601:1721", ids)
+            it = next(x for x in sup["items"] if x["id"] == "kord:0601:1722")
+            self.assertEqual(it["deadline"], "2026-12-04")
+            self.assertIn("대상", it["fields"])
+            self.assertTrue(it["url"].startswith("https://www.kord.or.kr/"))
+            self.assertTrue(it["tips"])
+            self.assertEqual(it["slug"], "0601-1722")
+            # 두 번째 실행: 이미 있는 글은 다시 받지 않는다
+            calls = []
+            def counting(url, tries=3):
+                calls.append(url)
+                return fake_fetch(url)
+            with mock.patch.object(collect, "fetch", counting), \
+                 mock.patch.object(collect, "DATA", d), \
+                 mock.patch.object(collect, "ROOT", root), \
+                 mock.patch.object(collect.time, "sleep", lambda s: None):
+                collect.main()
+            self.assertFalse([u for u in calls if "kord" in u and "wr_id=" in u])
+
+    def test_kord_classify(self):
+        import kord
+        self.assertTrue(kord.excluded("2026년 기부금 영수증 발급 안내"))
+        self.assertEqual(kord.classify("[신청 안내] 의료비 지원사업")[0], "apply")
+        self.assertEqual(kord.classify("[선정결과 안내] 글램핑 프로그램")[0], "result")
+        self.assertGreaterEqual(kord.classify("벡위드-비데만 증후군 가족 캠프 모집")[2], 10)
 
 
 if __name__ == "__main__":

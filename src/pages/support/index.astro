@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import SupportCard from '../../components/SupportCard.astro';
+import DdayScript from '../../components/DdayScript.astro';
+import { SUPPORT } from '../../lib';
+---
+<Base title="지원·행사 소식" description="한국희귀·난치성질환연합회의 의료비·생계비 지원, 행사, 설문, 제도 변화 공고를 BWS 가족 눈높이로 정리합니다.">
+  <article class="article wide">
+    <h1>BWS 가족을 위한 지원·행사 소식</h1>
+    <p>
+      <a href="https://www.kord.or.kr/bbs/board.php?bo_table=0601" target="_blank" rel="noopener">한국희귀·난치성질환연합회</a>
+      공지사항·복지뉴스·유관기관소식에서 의료비·생계비 지원, 가족 행사, 설문, 제도 변화 공고만 매일 골라 요약합니다.
+      운영 공지(기부금 영수증, 선거 등)는 뺍니다. 자격·서류·마감은 꼭 원문에서 확인하세요.
+    </p>
+    <div class="filters" id="support-filters">
+      <button data-f="all" class="on">전체</button>
+      <button data-f="open">신청 가능</button>
+      <button data-f="apply">신청·모집</button>
+      <button data-f="result">선정 결과</button>
+      <button data-f="policy">정책·설문·정보</button>
+    </div>
+    <ul class="support-list">{SUPPORT.map((s) => <SupportCard item={s} />)}</ul>
+  </article>
+</Base>
+<DdayScript />
+<script>
+  const cards = [...document.querySelectorAll<HTMLElement>('.support-card')];
+  const open = (c: HTMLElement) => !!c.dataset.deadline && c.dataset.open === '1';
+  const show: Record<string, (c: HTMLElement) => boolean> = {
+    all: () => true,
+    open,
+    apply: (c) => c.dataset.kind === 'apply',
+    result: (c) => c.dataset.kind === 'result',
+    policy: (c) => ['policy', 'survey', 'info'].includes(c.dataset.kind || ''),
+  };
+  document.querySelectorAll<HTMLButtonElement>('#support-filters button').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#support-filters button').forEach((x) => x.classList.toggle('on', x === b));
+      cards.forEach((c) => (c.hidden = !show[b.dataset.f || 'all'](c)));
+    }),
+  );
+</script>
