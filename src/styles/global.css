@@ -401,3 +401,57 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
 .allele-dad { background: #eef2ff; color: #4f46e5; margin-top: 0.3rem !important; }
 .allele-mom .bad, .allele-dad .bad { color: #e11d48; }
 .allele-note { margin-top: 0.6rem !important; font-size: 0.8rem; color: var(--muted); }
+
+/* ── 기록표 (/record/) ─────────────────────────────────────── */
+.record h2 { margin-top: 2rem; }
+.rec-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1.25rem 0 0.5rem; }
+.btn-main, .btn-sub {
+  font: inherit; font-weight: 700; font-size: 0.9rem; cursor: pointer;
+  border-radius: 999px; padding: 0.6rem 1.1rem; border: 1px solid transparent;
+}
+.btn-main { background: var(--teal); color: #fff; }
+.btn-main:hover { filter: brightness(0.94); }
+.btn-sub { background: #fff; color: var(--ink); border-color: var(--line); }
+.btn-sub:hover { background: #f1f5f9; }
+.rec-msg { font-size: 0.85rem; color: var(--teal-ink); font-weight: 600; }
+.rec-sec { margin-top: 1.75rem; }
+.rec-hint { font-size: 0.86rem; color: var(--muted); margin: 0.2rem 0 0.75rem; }
+.rec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.7rem; }
+.rec-field { display: flex; flex-direction: column; gap: 0.25rem; margin-top: 0.7rem; }
+.rec-field > span { font-size: 0.8rem; font-weight: 700; color: var(--teal-ink); }
+.record input[type='text'] {
+  font: inherit; font-size: 0.9rem; width: 100%; box-sizing: border-box;
+  padding: 0.5rem 0.65rem; border: 1px solid var(--line); border-radius: 10px;
+  background: #fff; color: var(--ink);
+}
+.record input[type='text']:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+.rec-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.4rem; }
+.rec-check {
+  display: flex; align-items: center; gap: 0.5rem; font-size: 0.88rem;
+  background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 0.45rem 0.6rem;
+}
+.rec-check input { width: 1rem; height: 1rem; accent-color: var(--teal); flex: none; }
+.rec-table { width: 100%; border-collapse: collapse; margin-top: 0.4rem; }
+.rec-table th {
+  font-size: 0.78rem; text-align: left; color: var(--teal-ink);
+  background: #f1f5f9; padding: 0.45rem 0.6rem; border: 1px solid var(--line);
+}
+.rec-table td { padding: 0.2rem; border: 1px solid var(--line); }
+.rec-table input[type='text'] { border: none; border-radius: 6px; padding: 0.4rem 0.45rem; }
+.rec-foot { margin-top: 2rem; font-size: 0.84rem; color: var(--muted); }
+
+@media print {
+  .site-header, .site-footer, .qna, .qna-fab, .back, .no-print, .ad-banner { display: none !important; }
+  .shell, .main { display: block; padding: 0; margin: 0; max-width: none; width: 100%; grid-template-columns: none; }
+  .record.article { max-width: none; width: 100%; border: none; box-shadow: none; border-radius: 0; padding: 0; margin: 0; }
+  body { background: #fff; }
+  .record h1 { font-size: 1.5rem; }
+  .record h2 { font-size: 1.05rem; margin-top: 1.1rem; page-break-after: avoid; }
+  .rec-sec { page-break-inside: avoid; margin-top: 0.9rem; }
+  .record input[type='text'] { border: none; border-bottom: 1px solid #94a3b8; border-radius: 0; padding: 0.15rem 0.2rem; font-size: 0.8rem; }
+  .rec-table input[type='text'] { border-bottom: none; }
+  .rec-table th, .rec-table td { border-color: #94a3b8; }
+  .rec-check { border-color: #94a3b8; padding: 0.2rem 0.35rem; font-size: 0.78rem; }
+  .rec-field { margin-top: 0.35rem; }
+  .rec-foot { font-size: 0.72rem; }
+}
