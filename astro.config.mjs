@@ -6,4 +6,5 @@ export default defineConfig({
   site: process.env.SITE || 'https://alexlee23.github.io',
   base: process.env.BASE || '/bws-hub/',
   trailingSlash: 'ignore',
+  build: { assets: 'assets' },
 });
