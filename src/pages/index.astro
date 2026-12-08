@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { url, fmt, CATEGORY } from '../lib';
+import { ALIASES } from '../site.config';
 import LiveFeed from '../components/LiveFeed.astro';
 import SupportNews from '../components/SupportNews.astro';
 
@@ -29,6 +30,10 @@ const cards = all.map((a) => ({
       ‘누가 물려준 유전자를 켤지’ 정하는 메틸화 스위치가 흔들려 생깁니다.
       아빠가 논문을 읽으며 기초부터 최신 연구, 국내 연구진 소식까지 한국어로 정리합니다.
     </p>
+    <p class="alias-line">
+      <b>베크위트-위드만 증후군</b>, <b>베크위드 비데만</b>, <b>BWS 증후군</b>, <b>Beckwith-Wiedemann syndrome</b>으로도 불립니다 (질병코드 Q87.3).
+      <a href={url('names/')}>표기가 왜 다른지 보기 →</a>
+    </p>
     <div class="badges">
       <span>🧬 11p15.5 IC1 / IC2</span>
       <span>✂️ 후성유전체 편집</span>
@@ -55,7 +60,7 @@ const cards = all.map((a) => ({
           type="button"
           data-card
           data-cat={c.cat}
-          data-search={`${c.title} ${c.summary} ${c.label} ${c.source}`.toLowerCase()}
+          data-search={`${c.title} ${c.summary} ${c.label} ${c.source} ${ALIASES.join(' ')}`.toLowerCase()}
           data-title={c.title}
           data-summary={c.summary}
           data-label={c.label}

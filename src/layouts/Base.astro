@@ -1,15 +1,42 @@
 ---
 import '../styles/global.css';
-import { SITE, ADSENSE } from '../site.config';
+import { SITE, ADSENSE, ALIASES } from '../site.config';
 import QnaPanel from '../components/QnaPanel.astro';
 import AdBanner from '../components/AdBanner.astro';
 import { url, CATEGORY } from '../lib';
 interface Props { title?: string; description?: string; home?: boolean }
 const { title, description = SITE.description, home = false } = Astro.props;
-const fullTitle = title ? `${title} · ${SITE.title}` : SITE.title;
+const fullTitle = title ? `${title} · ${SITE.title}` : `${SITE.title} · ${SITE.titleSuffix}`;
 const adsOn = ADSENSE.client.startsWith('ca-pub-');
 const path = Astro.url.pathname;
 const here = (p: string) => path.replace(/\/$/, '') === url(p).replace(/\/$/, '');
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://alexlee23.github.io').href;
+// 검색엔진에 '이 사이트는 이 질환을 다루고, 이런 이름으로도 불린다'고 알려 줍니다.
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'MedicalWebPage',
+      name: fullTitle,
+      description,
+      url: canonical,
+      inLanguage: 'ko',
+      about: {
+        '@type': 'MedicalCondition',
+        name: '벡위드-비데만 증후군',
+        alternateName: ALIASES,
+        code: { '@type': 'MedicalCode', code: 'Q87.3', codingSystem: 'ICD-10' },
+        associatedAnatomy: { '@type': 'AnatomicalStructure', name: '11번 염색체 11p15.5' },
+      },
+    },
+    {
+      '@type': 'WebSite',
+      name: SITE.title,
+      url: new URL(url(), Astro.site ?? 'https://alexlee23.github.io').href,
+      inLanguage: 'ko',
+    },
+  ],
+};
 ---
 <!doctype html>
 <html lang={SITE.lang}>
@@ -21,9 +48,13 @@ const here = (p: string) => path.replace(/\/$/, '') === url(p).replace(/\/$/, ''
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="keywords" content={ALIASES.join(', ')} />
+    <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#0d9488" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
     {adsOn && (
       <script
         async
@@ -81,6 +112,7 @@ const here = (p: string) => path.replace(/\/$/, '') === url(p).replace(/\/$/, ''
             의학적 조언이 아닙니다. 진단·검사 주기·치료는 반드시 주치의와 상의하세요. 모든 글에는 출처 링크를 함께 적습니다.
           </p>
           <nav aria-label="푸터 메뉴">
+            <a href={url('names/')}>병명 표기 안내</a>
             <a href={url('about/')}>사이트 소개</a>
             <a href={url('privacy/')}>개인정보처리방침</a>
             <a href="https://github.com/alexlee23/bws-hub" target="_blank" rel="noopener">GitHub 저장소</a>

@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib';
+const rows = [
+  { name: '벡위드-비데만 증후군', who: '질병관리청 희귀질환 헬프라인', note: '국가 희귀질환 정보에서 쓰는 표기. 질병코드 Q87.3.', href: 'https://helpline.kdca.go.kr/cdchelp/ph/rdiz/selectRdizInfDetail.do?menu=A0100&rdizCd=RA201810347' },
+  { name: '베크위트-위드만 증후군', who: '서울아산병원 질환백과', note: '큰 병원 질환 사전에서 흔히 보이는 표기.', href: 'https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32339' },
+  { name: '베크위드-위드만 증후군', who: '세브란스병원 희귀질환센터', note: '같은 병의 또 다른 한글 표기.', href: 'https://severance-hanim.com/disease-info/%EB%B2%A0%ED%81%AC%EC%9C%84%EB%93%9C-%EC%9C%84%EB%93%9C%EB%A7%8C-%EC%A6%9D%ED%9B%84%EA%B5%B0/' },
+  { name: '베크위트-비데만 증후군', who: '한국희귀·난치성질환연합회', note: '환우회 이름에 쓰이는 표기.', href: 'https://www.kord.or.kr/bbs/board.php?bo_table=010602' },
+  { name: 'Beckwith-Wiedemann syndrome (BWS)', who: '국제 논문·PubMed', note: '영어 원 이름. 논문을 찾을 때 이 철자로 검색하세요.', href: 'https://pubmed.ncbi.nlm.nih.gov/?term=Beckwith-Wiedemann' },
+  { name: 'Beckwith-Wiedemann spectrum (BWSp)', who: '2018 국제 합의문 이후', note: '증상의 폭이 넓어 ‘스펙트럼’으로 부르자는 최근 용어.', href: 'https://pubmed.ncbi.nlm.nih.gov/29377879/' },
+  { name: 'EMG 증후군', who: '예전 문헌', note: 'Exomphalos(제대탈장)·Macroglossia(거설증)·Gigantism(과성장)의 앞글자. 오래된 논문에서 보입니다.', href: '' },
+];
+---
+<Base
+  title="벡위드-비데만 증후군의 여러 이름 (베크위트-위드만, BWS)"
+  description="벡위드-비데만 증후군, 베크위트-위드만 증후군, 베크위드 비데만, BWS 증후군, Beckwith-Wiedemann syndrome. 같은 병을 부르는 여러 표기를 한 자리에 모았습니다. 질병코드 Q87.3."
+>
+  <article class="article">
+    <h1>같은 병, 여러 이름</h1>
+    <p>
+      이 병의 이름은 사람과 기관마다 다르게 적힙니다. 영어 이름 <b>Beckwith-Wiedemann</b>을 한글로 옮기는 방법이 여러 가지라서입니다.
+      병원 진단서에 적힌 이름과 인터넷에서 본 이름이 달라도 <b>모두 같은 병</b>입니다. 검색하실 때 참고하세요.
+    </p>
+
+    <blockquote>
+      가장 널리 쓰이는 표기는 <b>벡위드-비데만 증후군</b>(질병관리청)과 <b>베크위트-위드만 증후군</b>(서울아산병원)입니다.
+      줄여서 <b>BWS</b> 또는 <b>BWS 증후군</b>이라고도 합니다. 질병코드는 <b>Q87.3</b>입니다.
+    </blockquote>
+
+    <h2>표기별로 어디에서 쓰는가</h2>
+    <table>
+      <thead><tr><th>표기</th><th>이렇게 쓰는 곳</th><th>메모</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr>
+            <td><b>{r.href ? <a href={r.href} target="_blank" rel="noopener">{r.name}</a> : r.name}</b></td>
+            <td>{r.who}</td>
+            <td>{r.note}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+
+    <h2>왜 이렇게 갈릴까</h2>
+    <ul>
+      <li><b>Beckwith</b> → ‘벡위드’, ‘베크위드’, ‘베크위트’. 어디서 끊어 읽느냐의 차이입니다.</li>
+      <li><b>Wiedemann</b> → ‘비데만’, ‘위드만’. 독일식으로 읽으면 ‘비데만’에 가깝습니다. 이름의 주인공인 H. R. Wiedemann이 독일 의사입니다.</li>
+      <li>하이픈을 넣기도 하고(벡위드-비데만), 띄어 쓰기도 하고(베크위드 비데만), 붙여 쓰기도 합니다(베크위트비데만증후군).</li>
+    </ul>
+
+    <h2>함께 쓰이는 용어</h2>
+    <ul>
+      <li><b>11p15.5 각인 이상 / 메틸화 이상</b> — 이 병의 원인을 가리키는 말입니다. <a href={url('articles/imprinting-switches-ic1-ic2/')}>쉽게 푼 글 보기</a></li>
+      <li><b>과성장 증후군(overgrowth syndrome)</b> — 이 병이 속한 큰 분류입니다.</li>
+      <li><b>거설증(큰혀증, macroglossia)</b>, <b>제대탈장(배꼽탈장, omphalocele)</b>, <b>반신비대(lateralized overgrowth)</b> — 자주 함께 나오는 증상 이름입니다.</li>
+    </ul>
+
+    <p>
+      이 사이트는 <a href={url()}>첫 화면</a>에서 위 표기 중 무엇으로 검색해도 글을 찾을 수 있게 해 두었습니다.
+    </p>
+  </article>
+</Base>
