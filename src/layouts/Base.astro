@@ -3,12 +3,13 @@ import '../styles/global.css';
 import { SITE, ADSENSE } from '../site.config';
 import QnaPanel from '../components/QnaPanel.astro';
 import AdBanner from '../components/AdBanner.astro';
-import { url } from '../lib';
-interface Props { title?: string; description?: string }
-const { title, description = SITE.description } = Astro.props;
+import { url, CATEGORY } from '../lib';
+interface Props { title?: string; description?: string; home?: boolean }
+const { title, description = SITE.description, home = false } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.title}` : SITE.title;
 const adsOn = ADSENSE.client.startsWith('ca-pub-');
 const path = Astro.url.pathname;
+const here = (p: string) => path.replace(/\/$/, '') === url(p).replace(/\/$/, '');
 ---
 <!doctype html>
 <html lang={SITE.lang}>
@@ -20,7 +21,9 @@ const path = Astro.url.pathname;
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0d9488" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     {adsOn && (
       <script
         async
@@ -31,31 +34,77 @@ const path = Astro.url.pathname;
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href={url()}>
-        <span class="brand-mark">11p15</span>
-        <span>
-          <strong>{SITE.title}</strong>
-          <small>{SITE.subtitle}</small>
-        </span>
-      </a>
-      <nav>
-        <a href={url()} aria-current={path === url() || path === url().replace(/\/$/, '') ? 'page' : undefined}>소식</a>
-        <a href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
-        <a href={url('qna/')}>연구 질문</a>
-        <a href={url('about/')}>사이트 소개</a>
-      </nav>
+      <div class="header-row">
+        <a class="brand" href={url()}>
+          <span class="brand-mark">11p15</span>
+          <span>
+            <strong>11p15 Lab · 아버지의 연구노트</strong>
+            <small>{SITE.subtitle}</small>
+          </span>
+        </a>
+        <span class="header-spacer"></span>
+
+        {home ? (
+          <nav class="tabs" id="cat-tabs" aria-label="카테고리">
+            <button class="tab" type="button" data-cat="all" aria-selected="true">전체</button>
+            {Object.entries(CATEGORY).map(([key, c]) => (
+              <button class="tab" type="button" data-cat={key} aria-selected="false">{c.label}</button>
+            ))}
+          </nav>
+        ) : (
+          <nav class="tabs" aria-label="메뉴">
+            <a class="tab" href={url()}>소식</a>
+            <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
+            <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
+            <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
+          </nav>
+        )}
+
+        <label class="search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input id="site-search" type="search" placeholder="키워드 검색" autocomplete="off" aria-label="키워드 검색" />
+        </label>
+      </div>
     </header>
+
     <div class="shell">
       <main class="main"><slot /></main>
       <QnaPanel />
     </div>
+
     <footer class="site-footer">
-      <AdBanner />
-      <p class="disclaimer">
-        이 사이트는 BWS 아이를 키우는 보호자가 공부하며 정리한 개인 기록입니다. 의학적 진단·치료 결정은 반드시 주치의와 상의하세요.
-        각 글의 출처 링크에서 원문을 확인할 수 있습니다.
-      </p>
-      <p class="copy">© {new Date().getFullYear()} {SITE.title} · GitHub Pages로 무료 운영</p>
+      <div class="footer-inner">
+        <AdBanner />
+        <div class="footer-cols">
+          <p class="disclaimer">
+            <strong>의학적 면책 조항.</strong> 이 사이트는 BWS 아이를 키우는 보호자가 공부하며 정리한 개인 기록이며,
+            의학적 조언이 아닙니다. 진단·검사 주기·치료는 반드시 주치의와 상의하세요. 모든 글에는 출처 링크를 함께 적습니다.
+          </p>
+          <nav aria-label="푸터 메뉴">
+            <a href={url('about/')}>사이트 소개</a>
+            <a href={url('privacy/')}>개인정보처리방침</a>
+            <a href="https://github.com/alexlee23/bws-hub" target="_blank" rel="noopener">GitHub 저장소</a>
+          </nav>
+        </div>
+        <p class="copy">© {new Date().getFullYear()} {SITE.title} · GitHub Pages로 무료 운영</p>
+      </div>
     </footer>
+
+    <script is:inline>
+      // 실시간 키워드 검색: 카드와 피드 항목을 제목·요약으로 걸러 냅니다.
+      (function () {
+        const input = document.getElementById('site-search');
+        if (!input) return;
+        const apply = () => {
+          const q = input.value.trim().toLowerCase();
+          document.querySelectorAll('[data-search]').forEach((el) => {
+            const hit = !q || (el.getAttribute('data-search') || '').includes(q);
+            el.toggleAttribute('data-hidden-search', !hit);
+            el.style.display = hit && !el.hasAttribute('data-hidden-cat') ? '' : 'none';
+          });
+        };
+        input.addEventListener('input', apply);
+      })();
+    </script>
   </body>
 </html>

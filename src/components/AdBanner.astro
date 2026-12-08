@@ -1,19 +1,25 @@
 ---
 import { ADSENSE } from '../site.config';
-const on = ADSENSE.client.startsWith('ca-pub-') && ADSENSE.bottomSlot;
+// 하단 반응형 배너 (데스크톱에서 728x90 리더보드 크기로 표시됩니다).
+// 게시자 ID와 광고 단위 번호는 src/site.config.ts 의 ADSENSE 에서 관리합니다.
+// 애드센스에서 새 광고 단위를 만들면 그 slot 번호만 bottomSlot 에 넣으면 됩니다.
+const on = ADSENSE.client.startsWith('ca-pub-') && !!ADSENSE.bottomSlot;
 ---
 <section class="ad-banner" aria-label="광고">
   {on ? (
-    <ins
-      class="adsbygoogle"
-      style="display:block"
-      data-ad-client={ADSENSE.client}
-      data-ad-slot={ADSENSE.bottomSlot}
-      data-ad-format="horizontal"
-      data-full-width-responsive="true"
-    ></ins>
-    <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    <>
+      {/* 아래 ins 태그가 애드센스가 광고를 그려 넣는 자리입니다. */}
+      <ins
+        class="adsbygoogle"
+        style="display:block"
+        data-ad-client={ADSENSE.client}
+        data-ad-slot={ADSENSE.bottomSlot}
+        data-ad-format="horizontal"
+        data-full-width-responsive="true"
+      ></ins>
+      <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </>
   ) : (
-    <div class="ad-placeholder">광고 자리 (Google AdSense 승인 후 표시됩니다)</div>
+    <div class="ad-placeholder">광고 자리 728×90 (Google AdSense 승인 후 표시됩니다)</div>
   )}
 </section>

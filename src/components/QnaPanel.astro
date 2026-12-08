@@ -5,23 +5,29 @@ const items = (await getCollection('qna')).sort(
   (a, b) => a.data.order - b.data.order || +b.data.updated - +a.data.updated,
 );
 const STATUS = { open: '탐구 시작', growing: '답이 자라는 중', settled: '잠정 결론' } as const;
+const main = items[0];
 ---
-<aside class="qna" id="qna-panel" aria-label="아버지의 연구 질문">
+<aside class="qna" id="qna-panel" aria-label="아버지의 QnA 연구실">
   <div class="qna-head">
-    <p class="qna-kicker">늘 열려 있는 연구 노트</p>
-    <h2>아버지의 연구 질문</h2>
-    <p class="qna-sub">좋은 질문을 던지고, 논문을 읽으며 답을 고쳐 씁니다. 답변은 버전으로 기록됩니다.</p>
+    <span class="live"><i></i>LIVE 연구 QnA · 아버지의 질문과 답</span>
     <button class="qna-close" type="button" data-qna-toggle aria-label="닫기">✕</button>
+    <h2>아버지의 QnA 연구실</h2>
+    <p class="qna-sub">좋은 질문을 던지고, 논문을 읽으며 답을 고쳐 씁니다. 답변은 버전으로 자랍니다.</p>
+    {main && <span class="qna-topic">지금 탐구 중 · {main.data.topic}</span>}
   </div>
+
   <ol class="qna-list">
     {items.map((q, i) => (
       <li>
         <details open={i === 0}>
           <summary>
-            <span class="q-topic">{q.data.topic}</span>
-            <span class="q-text">{q.data.question}</span>
+            <span class="q-mark">Q.</span>
+            <span>
+              <span class="q-topic">{q.data.topic}</span>
+              <span class="q-text">{q.data.question}</span>
+            </span>
           </summary>
-          <p class="q-short">{q.data.short}</p>
+          <p class="q-answer"><b>A.</b><span>{q.data.short}</span></p>
           <p class="q-meta">
             <span class={`q-status s-${q.data.status}`}>{STATUS[q.data.status]}</span>
             <span class="q-ver">{q.data.version}</span>
@@ -32,21 +38,53 @@ const STATUS = { open: '탐구 시작', growing: '답이 자라는 중', settled
       </li>
     ))}
   </ol>
+
   <div class="qna-foot">
-    <p>함께 고민하고 싶은 질문이 있나요?</p>
-    <a href="https://github.com/alexlee23/bws-hub/issues/new?labels=question&title=%5B%EC%A7%88%EB%AC%B8%5D%20" target="_blank" rel="noopener">새 연구 질문 제안하기 →</a>
-    <a href={url('qna/')}>모든 질문 보기</a>
+    <label for="visitor-input">함께 고민하고 싶은 연구 질문이 있나요?</label>
+    <form class="qna-form" id="visitor-form">
+      <input id="visitor-input" type="text" placeholder="예: 쌍둥이는 왜 한 명만 BWS일까?" maxlength="120" autocomplete="off" />
+      <button type="submit">제안</button>
+    </form>
+    <ul id="visitor-q"></ul>
+    <p class="qna-note">
+      적어 주신 질문은 이 브라우저에만 남습니다. 정식으로 전하시려면 <a href="https://github.com/alexlee23/bws-hub/issues/new?labels=question&title=%5B%EC%A7%88%EB%AC%B8%5D%20" target="_blank" rel="noopener">깃허브 이슈</a>에 남겨 주세요. · <a href={url('qna/')}>모든 질문 보기</a>
+    </p>
   </div>
 </aside>
+
 <button class="qna-fab" type="button" data-qna-toggle aria-controls="qna-panel">
-  💬 연구 질문 {items.length}
+  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  연구 QnA {items.length}
 </button>
-<script>
-  const panel = document.getElementById('qna-panel');
-  document.querySelectorAll('[data-qna-toggle]').forEach((b) =>
-    b.addEventListener('click', () => {
-      panel?.classList.toggle('is-open');
-      document.body.classList.toggle('qna-locked', panel?.classList.contains('is-open'));
-    }),
-  );
+
+<script is:inline>
+  (function () {
+    const panel = document.getElementById('qna-panel');
+    document.querySelectorAll('[data-qna-toggle]').forEach((b) =>
+      b.addEventListener('click', () => {
+        const open = panel.classList.toggle('is-open');
+        document.body.classList.toggle('qna-locked', open);
+      }),
+    );
+
+    const form = document.getElementById('visitor-form');
+    const input = document.getElementById('visitor-input');
+    const list = document.getElementById('visitor-q');
+    const KEY = 'bws-visitor-questions';
+    const render = (qs) => {
+      list.innerHTML = qs.map((q) => `<li>💡 ${q.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c])}</li>`).join('');
+    };
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (_) {}
+    render(saved);
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = input.value.trim();
+      if (!v) return;
+      saved = [v, ...saved].slice(0, 5);
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (_) {}
+      render(saved);
+      input.value = '';
+    });
+  })();
 </script>

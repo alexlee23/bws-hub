@@ -4,24 +4,35 @@ import { getCollection } from 'astro:content';
 import { url, fmt, CATEGORY } from '../lib';
 import LiveFeed from '../components/LiveFeed.astro';
 import SupportNews from '../components/SupportNews.astro';
+
 const all = (await getCollection('articles')).sort(
   (a, b) => Number(b.data.pinned) - Number(a.data.pinned) || +b.data.date - +a.data.date,
 );
-const groups = Object.entries(CATEGORY).map(([key, c]) => ({
-  key, ...c, items: all.filter((a) => a.data.category === key),
+const cards = all.map((a) => ({
+  id: a.id,
+  cat: a.data.category,
+  label: CATEGORY[a.data.category].label,
+  title: a.data.title,
+  summary: a.data.summary,
+  date: fmt(a.data.date),
+  href: url(`articles/${a.id}/`),
+  source: a.data.sources[0]?.label ?? '',
+  sources: a.data.sources,
 }));
 ---
-<Base>
+<Base home={true}>
   <section class="hero">
+    <p class="eyebrow">11p15 Lab · Research &amp; News Archive</p>
     <h1>아이의 11번 염색체 스위치를 이해하는 곳</h1>
     <p>
       벡위드-비데만 증후군(BWS)은 유전자 글자가 틀린 병이라기보다, 11번 염색체 11p15.5에 있는
-      ‘누가 물려준 유전자를 켤지’ 정하는 메틸화 스위치가 흔들려 생깁니다. 기초부터 최신 연구, 국내 연구진 소식까지 아버지의 눈으로 정리합니다.
+      ‘누가 물려준 유전자를 켤지’ 정하는 메틸화 스위치가 흔들려 생깁니다.
+      아버지가 논문을 읽으며 기초부터 최신 연구, 국내 연구진 소식까지 한국어로 정리합니다.
     </p>
-    <div class="chips">
-      {groups.map((g) => <a href={`#${g.key}`}>{g.label}</a>)}
-      <a href="#support">지원·행사 소식</a>
-      <a href="#auto">자동 수집 피드</a>
+    <div class="badges">
+      <span>🧬 11p15.5 IC1 / IC2</span>
+      <span>✂️ 후성유전체 편집</span>
+      <span>🏥 국내 코호트 소식</span>
     </div>
   </section>
 
@@ -32,23 +43,105 @@ const groups = Object.entries(CATEGORY).map(([key, c]) => ({
     <div class="box"><b>CDKN1C 변이 등</b><div class="pct">약 5%+</div><p>가족성 사례에 많음. 약 10~15%는 아직 원인 미확인.</p></div>
   </div>
 
+  <section id="archive">
+    <div class="section-title">
+      <h2>연구 뉴스 &amp; 아카이브</h2>
+      <span>상단 탭으로 분야를 고르고, 검색창으로 바로 찾을 수 있습니다</span>
+    </div>
+    <div class="cards" id="card-grid">
+      {cards.map((c) => (
+        <button
+          class="card"
+          type="button"
+          data-card
+          data-cat={c.cat}
+          data-search={`${c.title} ${c.summary} ${c.label} ${c.source}`.toLowerCase()}
+          data-title={c.title}
+          data-summary={c.summary}
+          data-label={c.label}
+          data-date={c.date}
+          data-href={c.href}
+          data-sources={JSON.stringify(c.sources)}
+        >
+          <span class={`tag c-${c.cat}`}>{c.label}</span>
+          <h3>{c.title}</h3>
+          <p>{c.summary}</p>
+          <span class="card-foot">
+            <span>{c.source ? c.source.split(',')[0] : '아버지의 정리'}</span>
+            <time>{c.date}</time>
+          </span>
+        </button>
+      ))}
+    </div>
+    <p class="empty-note" id="no-result">조건에 맞는 글이 없습니다. 다른 탭이나 검색어를 시도해 보세요.</p>
+  </section>
+
   <SupportNews />
 
   <LiveFeed />
 
-  {groups.map((g) => g.items.length > 0 && (
-    <section id={g.key}>
-      <div class="section-title"><h2>{g.label}</h2><span>{g.desc}</span></div>
-      <div class="cards">
-        {g.items.map((a) => (
-          <a class="card" href={url(`articles/${a.id}/`)}>
-            <span class="tag">{g.label}</span>
-            <h3>{a.data.title}</h3>
-            <p>{a.data.summary}</p>
-            <time datetime={a.data.date.toISOString()}>{fmt(a.data.date)}</time>
-          </a>
-        ))}
-      </div>
-    </section>
-  ))}
+  <dialog class="modal" id="card-modal">
+    <div class="modal-inner">
+      <button class="modal-close" type="button" id="m-close" aria-label="닫기">✕</button>
+      <span class="tag" id="m-tag"></span>
+      <h3 id="m-title"></h3>
+      <p id="m-meta"></p>
+      <p id="m-summary"></p>
+      <div id="m-sources"></div>
+      <a class="btn" id="m-link" href="#">글 전체 읽기 →</a>
+    </div>
+  </dialog>
+
+  <script is:inline>
+    (function () {
+      const grid = document.getElementById('card-grid');
+      const empty = document.getElementById('no-result');
+      const tabs = document.getElementById('cat-tabs');
+      const dlg = document.getElementById('card-modal');
+
+      const refreshEmpty = () => {
+        const shown = [...grid.querySelectorAll('[data-card]')].some((c) => c.style.display !== 'none');
+        empty.style.display = shown ? 'none' : 'block';
+      };
+
+      // 카테고리 탭 필터
+      tabs?.addEventListener('click', (e) => {
+        const btn = e.target.closest('.tab');
+        if (!btn) return;
+        tabs.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', String(t === btn)));
+        const cat = btn.dataset.cat;
+        grid.querySelectorAll('[data-card]').forEach((card) => {
+          const hit = cat === 'all' || card.dataset.cat === cat;
+          card.toggleAttribute('data-hidden-cat', !hit);
+          card.style.display = hit && !card.hasAttribute('data-hidden-search') ? '' : 'none';
+        });
+        document.getElementById('archive').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        refreshEmpty();
+      });
+
+      document.getElementById('site-search')?.addEventListener('input', refreshEmpty);
+
+      // 카드 → 모달
+      const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+      grid.addEventListener('click', (e) => {
+        const card = e.target.closest('[data-card]');
+        if (!card) return;
+        const d = card.dataset;
+        document.getElementById('m-tag').textContent = d.label;
+        document.getElementById('m-tag').className = 'tag c-' + d.cat;
+        document.getElementById('m-title').textContent = d.title;
+        document.getElementById('m-meta').textContent = `${d.label} · ${d.date} 갱신`;
+        document.getElementById('m-summary').textContent = d.summary;
+        let srcs = [];
+        try { srcs = JSON.parse(d.sources || '[]'); } catch (_) {}
+        document.getElementById('m-sources').innerHTML = srcs.length
+          ? '<strong>출처</strong><ol>' + srcs.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('') + '</ol>'
+          : '';
+        document.getElementById('m-link').href = d.href;
+        dlg.showModal();
+      });
+      document.getElementById('m-close').addEventListener('click', () => dlg.close());
+      dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    })();
+  </script>
 </Base>
