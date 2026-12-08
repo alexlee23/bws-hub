@@ -101,6 +101,8 @@ h1, h2, h3 { line-height: 1.32; letter-spacing: -0.025em; font-weight: 700; }
 .hero h1 { margin: 0 0 0.6rem; font-size: clamp(1.4rem, 2.8vw, 2.05rem); }
 .hero p { margin: 0; max-width: 44rem; opacity: 0.94; font-size: clamp(0.92rem, 1.1vw, 1rem); }
 .hero .badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1.25rem; position: relative; }
+.hero .badges a { text-decoration: none; background: rgb(255 255 255 / 0.95); color: #0f766e; border: 1px solid transparent; border-radius: 999px; padding: 0.25rem 0.85rem; font-size: 0.82rem; font-weight: 700; display: inline-flex; align-items: center; gap: 0.35rem; }
+.hero .badges a:hover { background: #fff; }
 .hero .badges span {
   display: inline-flex; align-items: center; gap: 0.35rem;
   background: rgb(255 255 255 / 0.15); border: 1px solid rgb(255 255 255 / 0.28);
@@ -323,3 +325,79 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
 .hero .alias-line { margin: 0.9rem 0 0; font-size: 0.85rem; opacity: 0.88; max-width: 44rem; }
 .hero .alias-line a { color: #fff; font-weight: 650; border-bottom: 1px solid rgb(255 255 255 / 0.5); }
 .hero .alias-line a:hover { text-decoration: none; border-bottom-color: #fff; }
+
+/* ───── 그림·그래프 ───── */
+.fig { margin: 1.5rem 0; background: #f8fafc; border: 1px solid var(--line); border-radius: var(--r); padding: 1.1rem; }
+.fig svg { display: block; width: 100%; height: auto; }
+.fig figcaption, .fig .cap { margin-top: 0.6rem; font-size: 0.8rem; color: var(--muted); text-align: center; }
+.bars { display: grid; gap: 0.7rem; margin: 0.3rem 0; }
+.bar-row { display: grid; grid-template-columns: minmax(7.5rem, auto) 1fr auto; align-items: center; gap: 0.6rem; font-size: 0.85rem; }
+.bar-row .name { font-weight: 650; color: var(--ink); }
+.bar-track { background: #e2e8f0; border-radius: 999px; height: 0.85rem; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 999px; background: var(--teal); }
+.bar-fill.hi { background: #e11d48; }
+.bar-fill.mid { background: var(--amber); }
+.bar-fill.lo { background: var(--teal); }
+.bar-fill.ind { background: var(--indigo); }
+.bar-row .val { font-weight: 700; font-variant-numeric: tabular-nums; min-width: 3.2rem; text-align: right; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.8rem; font-size: 0.78rem; color: var(--muted); margin-top: 0.7rem; justify-content: center; }
+.legend i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 0.2rem; margin-right: 0.3rem; vertical-align: -1px; }
+
+/* 검진표 도구 */
+.picker { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 1rem 0 1.25rem; }
+.picker button {
+  font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--ink-2); cursor: pointer;
+  background: var(--card); border: 1px solid var(--line); border-radius: 0.7rem; padding: 0.5rem 0.9rem; transition: all 0.15s;
+}
+.picker button:hover { border-color: var(--teal); }
+.picker button[aria-pressed='true'] { background: var(--teal); border-color: var(--teal); color: #fff; }
+.plan { display: grid; gap: 0.7rem; }
+.plan-card { border: 1px solid var(--line); border-radius: var(--r); padding: 1rem 1.1rem; background: var(--card); }
+.plan-card h3 { margin: 0 0 0.35rem; font-size: 0.98rem; display: flex; align-items: center; gap: 0.45rem; }
+.plan-card p { margin: 0; font-size: 0.88rem; color: var(--ink-2); }
+.plan-card .when { display: inline-block; margin-top: 0.5rem; font-size: 0.8rem; font-weight: 700; color: var(--teal-ink); background: var(--teal-soft); border-radius: 999px; padding: 0.1rem 0.6rem; }
+.risk-chip { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.78rem; font-weight: 700; border-radius: 999px; padding: 0.15rem 0.6rem; }
+.risk-high { background: #fff1f2; color: #be123c; }
+.risk-mid { background: var(--amber-soft); color: var(--amber); }
+.risk-low { background: #ecfdf5; color: #047857; }
+.warn-box { background: var(--amber-soft); border: 1px solid #fcd34d; border-radius: var(--r); padding: 0.9rem 1.1rem; font-size: 0.88rem; margin: 1.25rem 0; }
+.warn-box b { color: var(--amber); }
+
+/* 용어 풀이 카드 */
+.terms { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.8rem; margin: 1.25rem 0; }
+.term { border: 1px solid var(--line); border-radius: var(--r); padding: 0.9rem 1rem; background: var(--card); }
+.term .en { font-family: ui-monospace, monospace; font-size: 0.78rem; color: var(--indigo); background: var(--indigo-soft); border-radius: 0.4rem; padding: 0.1rem 0.4rem; }
+.term h4 { margin: 0.45rem 0 0.3rem; font-size: 0.95rem; }
+.term p { margin: 0; font-size: 0.85rem; color: var(--ink-2); }
+
+/* 두 칸 비교 그림 */
+.duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.8rem; }
+.duo-card { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 1.1rem; text-align: center; }
+.duo-card p { margin: 0; }
+.duo-ic1 { border-color: #fecdd3; }
+.duo-ic2 { border-color: #99f6e4; }
+.duo-h { font-size: 1.05rem; font-weight: 700; color: var(--ink); }
+.duo-sub { font-size: 0.8rem; color: var(--muted); margin-top: 0.15rem !important; }
+.duo-icon { font-size: 2.4rem; line-height: 1.6; margin: 0.4rem 0 0 !important; }
+.duo-key { font-size: 0.85rem; font-weight: 800; }
+.duo-ic1 .duo-key { color: #be123c; }
+.duo-ic2 .duo-key { color: var(--teal-ink); }
+.duo-body { margin-top: 0.7rem !important; font-size: 0.88rem; color: var(--ink-2); }
+.duo-foot { margin-top: 0.8rem !important; font-size: 0.82rem; font-weight: 700; }
+.duo-ic1 .duo-foot { color: #be123c; }
+.duo-ic2 .duo-foot { color: var(--teal-ink); }
+
+/* 대립유전자 표시 그림 */
+.allele { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.7rem; }
+.allele-col { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 0.9rem 1rem; }
+.allele-col p { margin: 0; }
+.allele-h { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.6rem !important; }
+.allele-col.is-ic1 { border-color: #fecdd3; }
+.allele-col.is-ic1 .allele-h { color: #be123c; }
+.allele-col.is-ic2 { border-color: #99f6e4; }
+.allele-col.is-ic2 .allele-h { color: var(--teal-ink); }
+.allele-mom, .allele-dad { font-size: 0.84rem; font-family: ui-monospace, monospace; border-radius: 0.5rem; padding: 0.35rem 0.5rem; }
+.allele-mom { background: #f0fdfa; color: #0f766e; }
+.allele-dad { background: #eef2ff; color: #4f46e5; margin-top: 0.3rem !important; }
+.allele-mom .bad, .allele-dad .bad { color: #e11d48; }
+.allele-note { margin-top: 0.6rem !important; font-size: 0.8rem; color: var(--muted); }

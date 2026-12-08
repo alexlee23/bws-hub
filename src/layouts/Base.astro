@@ -85,6 +85,7 @@ const jsonLd = {
         ) : (
           <nav class="tabs" aria-label="메뉴">
             <a class="tab" href={url()}>소식</a>
+            <a class="tab" href={url('checkup/')} aria-current={path.includes('/checkup') ? 'page' : undefined}>검진표</a>
             <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
             <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
             <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
@@ -112,6 +113,7 @@ const jsonLd = {
             의학적 조언이 아닙니다. 진단·검사 주기·치료는 반드시 주치의와 상의하세요. 모든 글에는 출처 링크를 함께 적습니다.
           </p>
           <nav aria-label="푸터 메뉴">
+            <a href={url('checkup/')}>유형별 검진표</a>
             <a href={url('names/')}>병명 표기 안내</a>
             <a href={url('about/')}>사이트 소개</a>
             <a href={url('privacy/')}>개인정보처리방침</a>

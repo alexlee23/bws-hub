@@ -13,6 +13,7 @@ export async function GET({ site }: APIContext) {
   const pages = [
     { loc: abs(''), pri: '1.0' },
     { loc: abs('names/'), pri: '0.9' },
+    { loc: abs('checkup/'), pri: '0.9' },
     { loc: abs('qna/'), pri: '0.8' },
     { loc: abs('support/'), pri: '0.8' },
     { loc: abs('about/'), pri: '0.5' },
