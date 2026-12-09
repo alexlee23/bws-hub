@@ -1,1 +1,438 @@
-{"updated":"","items":[]}
+{
+ "updated": "2026-12-09T03:46:29+00:00",
+ "count": 19,
+ "items": [
+  {
+   "id": "pmid:43133709",
+   "pmid": "43133709",
+   "title": "Targeted Methylation Profiling of Imprinting Disorders Using Oxford Nanopore Adaptive Sampling: A Promising Diagnostic Strategy for Low Resource Settings.",
+   "journal": "Molecular genetics & genomic medicine",
+   "pubdate": "2026 Dec",
+   "date": "2026 Dec",
+   "authors": [
+    "van Coller A",
+    "Cole V",
+    "Essop F",
+    "Krause A",
+    "Carstens N"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: Imprinting disorders such as Angelman syndrome, Prader-Willi syndrome, BeckwithWiedemann syndrome, and Russell-Silver syndrome are characterized by epigenetic abnormalities, particularly aberrant methylation at specific genomic loci.\nOBJECTIVE: To evaluate the feasibility of Oxford Nanopore Technologies (ONT) sequencing with adaptive sampling for targeted methylation profiling of key imprinted regions in a South African patient cohort.\nMETHODS: We designed a custom BED file targeting selected regions associated with known imprinting syndromes. DNA from nine patients with confirmed imprinting disorders and three controls was sequenced on a GridION using ONT adaptive sampling. Modified basecalling (5mC) was done using Dorado. The Epi2Me human variation workflow was used for SNV/Indel variant calling, haplotype phasing, CNV, and SV calling.\nRESULTS: Successful enrichment for targeted regions and methylation profiling was achieved for all samples. Differential methylation patterns consistent with known imprinting signatures were identified in all patients, supporting their respective diagnoses.\nCONCLUSION: This study demonstrates the utility of adaptive sampling for rapid methylation assessment of multiple imprinting disorders in a single assay and supports its potential clinical application in resource-limited settings.",
+   "doi": "10.1002/mgg3.70362",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133709/",
+   "tags": [
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43023623",
+   "pmid": "43023623",
+   "title": "Fatal Congenital Pulmonary Lymphangiectasis and Beckwith-Wiedemann Syndrome in a Newborn: A Case Report.",
+   "journal": "Pediatric and developmental pathology : the official journal of the Society for Pediatric Pathology and the Paediatric Pathology Society",
+   "pubdate": "2026 Nov 13",
+   "date": "2026 Nov 13",
+   "authors": [
+    "Kivikallio A",
+    "Kero A",
+    "Laurikainen T",
+    "Mattila JM",
+    "Arola A",
+    "Lehtonen L",
+    "Laine J"
+   ],
+   "korea": false,
+   "abstract": "Congenital pulmonary lymphangiectasis (CPL) is a rare developmental disorder characterized by the dilatation of the lymphatics of the lung. CPL can occur in a primary or secondary setting and has been reported in various genetic syndromes. Here, we describe a newborn with fatal CLP together with Beckwith-Wiedemann syndrome (BWS). The newborn presented with cyanosis soon after birth and died at the age of 3.5 hours due to severe hypoxemia leading to acidosis and cardiac dysfunction. Pathological examination revealed severe CLP as well as adrenal and pancreatic findings suggestive of BWS. The latter diagnosis was confirmed via methylation analysis, as the infant showed a sporadic maternal loss of methylation of IC2. To our knowledge, CPL has previously not been reported with BWS.",
+   "doi": "10.1177/10935266261506744",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43023623/",
+   "tags": [
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43060215",
+   "pmid": "43060215",
+   "title": "Satellite Cell Activation and Altered Cell Cycle Regulation in Beckwith-Wiedemann Syndrome Macroglossia.",
+   "journal": "Research square",
+   "pubdate": "2026 Nov 10",
+   "date": "2026 Nov 10",
+   "authors": [
+    "Striedinger K",
+    "Pomerantz JH"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: Macroglossia is a cardinal feature of Beckwith-Wiedemann syndrome (BWS), an overgrowth disorder caused by epigenetic changes at 11p15, but its cellular pathogenesis is poorly defined. We investigated whether cell-cycle control in tongue satellite cells and muscle progenitors is altered in BWS and whether cyclin-dependent kinase (CDK) inhibition can modulate their proliferation.\nMETHODS: Human muscle satellite cells (Hu-MuSC) were sorted by flow cytometry from the tongues of children with BWS and from healthy muscle, and their proliferation was measured by EdU incorporation with and without indirubin-3'-monoxime, a CDK and GSK-3β inhibitor. Tongue tissue from children undergoing tongue reduction surgery was analyzed by histology and PAX7/Ki67 immunofluorescence, and satellite cells from one BWS tongue were profiled by single-nucleus multiome sequencing (gene expression and chromatin accessibility) and compared with adult satellite-cell references.\nRESULTS: Histology of BWS tongue showed disorganized muscle architecture, variable myofiber size and centrally located nuclei. Ki67 + nuclei were more frequent in two BWS tongues (3.2% and 4.9%) compared to tongue from a child with macroglossia without BWS (1.0%) or adult tongue (0.5%). PAX7 + cells were more frequent in BWS than in adult tongue but similar to non-BWS pediatric macroglossia tongue. The Ki67 + fraction of PAX7 + cells was higher in one of two BWS tongues. BWS satellite cells from one tongue, relative to those from adult skeletal muscle, included more nuclei expressing cell-cycle genes (MKI67 or TOP2A) or MYOG, and their MYOD1, MYOG and SOX8 promoters were more accessible. Within matched cell activation states, CDKN1C was detected less often in BWS satellite cells than in adult muscle. Chromatin at KvDMR1, the imprinting control region of the CDKN1C domain, was more accessible than in adult libraries. In healthy Hu-MuSC, CDKN1C expression decreased upon ex vivo activation. Indirubin-3'-monoxime reduced EdU incorporation in Hu-MuSC from all seven donors, four with BWS and three healthy (Wilcoxon test, P = 0.016).\nCONCLUSIONS: In BWS tongue satellite cells characteristics of activation and decreased cell-cycle regulation predominate, possibly through reduced CDKN1C-mediated restraint. Indirubin-3'-monoxime reduced their proliferation in vitro, as in non-BWS cells, making CDK or GSK-3β activity a candidate target for further study in macroglossia.",
+   "doi": "10.21203/rs.3.rs-11395696/v1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43060215/",
+   "tags": [
+    "11p15",
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43036296",
+   "pmid": "43036296",
+   "title": "A Case of Wilms Tumor in a Patient With Beckwith-Wiedemann Syndrome: Clinical Presentation and Management.",
+   "journal": "Cancer reports (Hoboken, N.J.)",
+   "pubdate": "2026 Nov",
+   "date": "2026 Nov",
+   "authors": [
+    "Benlhachemi S",
+    "Khattab M",
+    "Alhamany Z",
+    "Abouqal R",
+    "El Fahime E"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: Wilms tumor (WT), or nephroblastoma, is the most common kidney tumor in children under 5 years of age, accounting for 5%-8% of all pediatric cancers. It can occur in children with genetic predispositions, such as Beckwith-Wiedemann syndrome (BWS).\nCASE: We report the case of a male infant with BWS at birth who subsequently developed WT. At 20 months of age, the patient presented with progressive abdominal enlargement and respiratory discomfort. Imaging, particularly abdominal ultrasound and computed tomography (CT) scan, revealed a massive left renal tumor. Chest CT showed bilateral lung metastases. The suspected diagnosis was WT in the lower pole of the left kidney, with metastases to both lungs. The patient was treated according to the SIOP 2016 Umbrella protocol. Initial 6-week chemotherapy (vincristine, actinomycin-D, and doxorubicin) was highly effective, leading to a 93% reduction in tumor volume and complete resolution of lung metastases. Subsequently, a left nephrectomy enabled total tumor resection and confirmed the diagnosis of regressive WT (80%), extensively remodeled by chemotherapy (50%) and necrosis (30%). Postoperative chemotherapy with the same regimen resulted in complete remission. A 5-year follow-up with clinical examinations, ultrasound, and chest X-rays showed no signs of recurrence or residual tumor.\nCONCLUSION: As BWS is a genetic predisposition factor for cancer, children with this syndrome should undergo trimestral monitoring, including clinical examination and abdominal ultrasound, along with genetic consultation, mainly during early childhood up to the age of five. Early detection significantly improves survival outcomes in cases of WT or other malignant embryonal tumors.",
+   "doi": "10.1002/cnr2.70769",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43036296/",
+   "tags": [
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43141851",
+   "pmid": "43141851",
+   "title": "Opposite epigenetic age trajectories in overgrowth syndromes.",
+   "journal": "Genetics in medicine open",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Rodríguez-Canó M",
+    "Cazalla M",
+    "Rodes B",
+    "Esteban-Cantos A",
+    "Gallego-Zazo N",
+    "Jiménez-Estrada JA",
+    "Valle T",
+    "Ramos S",
+    "Miranda-Alcaraz L",
+    "Mora-Gómez M",
+    "et al."
+   ],
+   "korea": false,
+   "abstract": "PURPOSE: Epigenetic clocks estimate biological age, but their interpretation in pediatric disorders is challenging because deviations may reflect altered developmental trajectories rather than aging alone. Overgrowth syndromes (OGS) provide a useful model that combines abnormal growth with defects in chromatin regulation or imprinting.\nMETHODS: We analyzed DNA methylation profiles from 140 individuals with molecularly confirmed OGS (Beckwith-Wiedemann syndrome spectrum [BWSp], Sotos, Simpson-Golabi-Behmel, Luscan-Lumish, and Rabin-Pappas syndromes) with 118 healthy age- and sex-matched controls. An independent HIV cohort (n = 490) served as a positive control. We combined Horvath epigenetic age acceleration, an independent sensitivity analysis using the pediatric blood-specific Wu clock, and a weighted kernel density estimation-derived variation score.\nRESULTS: Individuals with OGS showed distinct and opposing trajectories. Individuals with Sotos syndrome showed significant epigenetic age acceleration (mean +8.80 years, Tukey-adjusted P < .0001) and high methylome instability. Conversely, BWSp with multilocus imprinting disturbance (BWSp-MLID) showed significant epigenetic age deceleration (mean -3.62 years, Tukey-adjusted P = .0031) despite preserved global stability. The opposing direction of the Sotos and BWSp-MLID trajectories was reproduced using the pediatric Wu clock. BWSp-MLID deceleration was associated with hypomethylation at maternal loci (L3MBTL1, MEST, GET1) extending beyond the 11p15 region. Probe-level analyses confirmed widespread hypomethylation in Sotos, whereas BWSp-MLID retained a structured clock profile. The remaining syndromic subgroups (Simpson-Golabi-Behmel, Rabin-Pappas, Luscan-Lumish, BWSp participants with CDKN1C pathogenic variants or uniparental disomy) showed broadly control-like or only mildly shifted epigenetic age profiles.\nCONCLUSION: Pediatric OGS do not share a common epigenetic aging pattern. Clock alterations reflect different underlying biological mechanisms: Sotos involves chromatin-mediated instability, while BWSp-MLID demonstrates deceleration, suggesting disrupted developmental timing and imprinting defects.",
+   "doi": "10.1016/j.gimo.2026.104504",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141851/",
+   "tags": [
+    "11p15",
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43000338",
+   "pmid": "43000338",
+   "title": "Hepatic mesothelial cyst in an infant with Beckwith-Wiedemann syndrome and omphalocele - a case report.",
+   "journal": "BMC surgery",
+   "pubdate": "2026 Aug 12",
+   "date": "2026 Aug 12",
+   "authors": [
+    "Marecek L",
+    "Tuma J",
+    "Turek J",
+    "Frola L",
+    "Planka L"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: A mesothelial cyst related to the liver is extremely rare in newborns and infants; it may be overlooked by physicians in the differential diagnosis process. Solitary cystic lesions are usually benign, and \"watch and wait\" management is often acceptable. However, in the case of clinical symptoms, diagnostic uncertainties, or increased risks of malignancy, surgical resection of the cyst with biopsy and histopathological examination becomes necessary.\nCASE PRESENTATION: We present the case of an infant with Beckwith-Wiedemann syndrome (BWS) and omphalocele who postnatally developed a rapidly enlarging hepatic mesothelial cyst. The lesion was not identified during the initial abdominal exploration performed for the omphalocele and required open surgical resection when the infant was 2.5 months of age because of symptomatic expansive growth.\nCONCLUSIONS: A mesothelial cyst related to the liver is a very rare diagnosis during childhood. According to the available literature, only two such cases associated with Beckwith-Wiedemann syndrome have been reported to date. Although laparoscopic removal is currently preferred for abdominal cysts detected early, herein, we discuss the complexity of management in a syndromic patient who underwent open surgical resection.",
+   "doi": "10.1186/s12893-026-04134-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43000338/",
+   "tags": [
+    "bws"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43063907",
+   "pmid": "43063907",
+   "title": "Morphologic and molecular classification of rhabdomyosarcoma.",
+   "journal": "Pathology, research and practice",
+   "pubdate": "2027 Jan",
+   "date": "2027 Jan",
+   "authors": [
+    "Lin W",
+    "Lu YC",
+    "Somwar R",
+    "Febres-Aldana CA"
+   ],
+   "korea": false,
+   "abstract": "Rhabdomyosarcoma (RMS) comprises molecularly distinct tumors with skeletal muscle differentiation and different clinicopathologic features. Genomic, transcriptomic, and epigenomic studies have identified subtype-specific drivers, cooperating alterations, and potential therapeutic vulnerabilities. Canonical alveolar RMS is characterized by PAX3::FOXO1 or PAX7::FOXO1 and has adverse prognostic associations, although formal treatment risk groups also depend on clinical factors. Tumors lacking these fusions include embryonal RMS, MYOD1-mutant spindle cell/sclerosing RMS, other fusion-associated spindle cell tumors, TFCP2-rearranged RMS, and pleomorphic RMS. Recurrent 11p15/IGF2 dysregulation, RAS-MAPK and PI3K pathway alterations, DICER1-related microRNA-processing defects, MYOD1 p.L122R, and TP53 abnormalities contribute to clinically relevant molecular subsets. We present a contemporary view of morphologic and molecular classification of RMS, incorporating the 2026 WHO classification changes and distinguishing established entities from emerging designations. We provide a practical framework for integrating histology, immunohistochemistry, fusion and mutation testing, and selected methylation studies. This review addresses prognostic interpretation, indications for germline assessment, and the distinction between established treatment approaches and investigational biomarkers for clinical trial development.",
+   "doi": "10.1016/j.prp.2026.156745",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43063907/",
+   "tags": [
+    "11p15"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43140624",
+   "pmid": "43140624",
+   "title": "Case Report: Long-acting growth hormone initiated at 6 months of age in molecularly confirmed Silver-Russell syndrome.",
+   "journal": "Frontiers in endocrinology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Liu M",
+    "Xing Y",
+    "Wang X"
+   ],
+   "korea": false,
+   "abstract": "Evidence concerning growth hormone (GH) treatment initiated during infancy in Silver-Russell syndrome (SRS) remains limited. We describe a boy born small for gestational age with persistent feeding difficulties, growth restriction, and limb asymmetry. Methylation-specific multiplex ligation-dependent probe amplification identified 11p15.5 imprinting control region 1 hypomethylation at approximately 5 months. Weekly PEGylated recombinant human GH was initiated at 6 months because of molecularly confirmed SRS and marked growth restriction with feeding difficulties despite nutritional support; GH deficiency was not established. The target dose was 0.2 mg/kg/week, with recorded doses increasing from 1.0 to 2.5 mg/week. Treatment was interrupted for approximately 1 month during pneumonia. From 6 to 55 months, length/height increased from 62.1 to 103.5 cm and weight from 5.3 to 14.3 kg. World Health Organization length/height-for-age standard deviation score (SDS) increased from -2.58 to -0.84, a change of +1.75 SDS. Nutritional support included high-calorie formula until approximately 18 months. Available glucose and glycated hemoglobin results showed no apparent deterioration, but unavailable insulin-like growth factor 1 (IGF-1) SDS and absent latest biochemistry limit safety assessment. Follow-up blood samples were obtained before the scheduled weekly dose. At 56 months, caregiver-completed Ages and Stages Questionnaires, Third Edition screening yielded domain scores of 50-60/60, with residual motor concerns. This case describes an individualized course with approximately 49 months of growth follow-up; concurrent nutritional intervention and the absence of a comparator preclude attributing growth changes solely to GH or establishing the safety of infant initiation.",
+   "doi": "10.3389/fendo.2026.2015632",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140624/",
+   "tags": [
+    "11p15"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43150124",
+   "pmid": "43150124",
+   "title": "A rare coexistence of 47,XXX and Silver-Russell syndrome: a case report.",
+   "journal": "BMC medical genomics",
+   "pubdate": "2026 Sep 17",
+   "date": "2026 Sep 17",
+   "authors": [
+    "Li B",
+    "Bai J",
+    "Lai G"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: The concurrent diagnosis of 47,XXX (Triple X syndrome) and Silver-Russell syndrome (SRS) is exceptionally uncommon. The coexistence of a sex chromosome aneuploidy and an imprinting disorder poses diagnostic challenges and may complicate clinical evaluation and management.\nCASE PRESENTATION: A 15-month-old Chinese girl was prenatally identified with intrauterine growth restriction (IUGR) and a 47,XXX karyotype by amniocentesis. She was born by spontaneous vaginal delivery at 39 + 6 weeks of gestation with a birth weight of 2.05 kg (- 3.0 SD for gestational age). Postnatal evaluation revealed severe growth failure, frontal bossing, downturned oral commissures, micrognathia, and skeletal anomalies including clinodactyly of the right fifth finger and limb asymmetry. The patient fulfilled five criteria of the Netchine-Harbison Clinical Scoring System (NH-CSS) for SRS. Methylation-specific multiplex ligation-dependent probe amplification (MS-MLPA) analysis revealed hypomethylation at the H19/IGF2 imprinting control region (IC1) on chromosome 11p15.5, establishing the molecular diagnosis of SRS. Peripheral blood karyotyping validated the 47,XXX chromosomal complement.\nCONCLUSION: This case presents the first detailed case of a female infant with cytogenetically confirmed 47,XXX and molecularly confirmed SRS, highlighting the diagnostic workflow, phenotypic correlations, and implications for multidisciplinary care. This report expands the understanding of rare co-occurrence of chromosomal aneuploidy and imprinting disorders and emphasizes the need for comprehensive diagnostic evaluation guided by clinical features.",
+   "doi": "10.1186/s12920-026-02472-w",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150124/",
+   "tags": [
+    "11p15"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43001886",
+   "pmid": "43001886",
+   "title": "Interplay between epigenetic alterations and piRNA expression in cancer development.",
+   "journal": "Epigenetics",
+   "pubdate": "2026 Dec",
+   "date": "2026 Dec",
+   "authors": [
+    "Peng S",
+    "Wang H",
+    "Li E"
+   ],
+   "korea": false,
+   "abstract": "PIWI-interacting RNAs (piRNAs) are small non-coding RNAs generated from longer precursor transcripts through primary processing and, in selected biological contexts, a secondary ping-pong amplification cycle. They associate with PIWI proteins to target and silence transposable elements (TEs), and dysregulation of the PIWI-piRNA pathway has been reported in multiple human cancers. In physiological germline models, epigenetic modifications - including DNA methylation, histone modifications, RNA modifications, and chromatin remodeling - coordinately regulate the activity of piRNA clusters to ensure proper piRNA biogenesis. However, in tumor cells, how epigenetic modifications influence piRNA transcription and processing remains poorly characterized, with most studies focusing on how dysregulated piRNAs drive tumorigenesis via epigenetic or epitranscriptomic mechanisms. This review also discusses species-specific differences, limitations in somatic piRNA annotation, and the evidence needed to distinguish association from mechanism. DNMT/HDAC inhibitors, dietary bioactive compounds, and deactivated Cas9 (dCas9)-based epigenome editing may provide useful experimental or therapeutic approaches, but piRNA-directed epigenetic therapy remains preclinical.",
+   "doi": "10.1080/15592294.2026.2758456",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43001886/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43099865",
+   "pmid": "43099865",
+   "title": "Epigenome Editing in Endodontics: Current Evidence and Translational Prospects.",
+   "journal": "International endodontic journal",
+   "pubdate": "2026 Nov 26",
+   "date": "2026 Nov 26",
+   "authors": [
+    "Zhang Q",
+    "Sun Q",
+    "Tay F"
+   ],
+   "korea": false,
+   "abstract": "AIM: Epigenome editing permits locus-specific control of gene expression without intentionally changing the deoxyribonucleic acid (DNA) sequence. This critical narrative perspective assesses the small direct dental evidence base, separates molecular target engagement from tissue repair and identifies experiments needed to judge therapeutic value.\nMETHODS: A focused narrative search examined PubMed, Embase, Scopus, Web of Science Core Collection and ClinicalTrials.gov from inception through September 17, 2026. Evidence was organised into five categories according to proximity to endodontic application. A reproducible PubMed verification search during revision identified 73 records and two unique studies eligible for the direct editing and programmable activation categories.\nRESULTS: Direct evidence is limited to locus-specific editing in human dental pulp stem cells. The FK506-binding protein 5 (FKBP5) study demonstrated promoter acetylation in cultured cells (n = 3 for chromatin immunoprecipitation), without editor-mediated repair in vivo. The brain-derived neurotrophic factor (BDNF) study reported greater dentine mineral density after transplantation of activated cells (n = 5 in the microcomputed tomography analysis; p < 0.05), although its controls could not isolate the contribution of gene activation. Broader dental studies support regulatory roles for DNA methylation, histone modification and RNA methylation. Studies outside dentistry demonstrate durable and, in selected systems, reversible epigenetic silencing in vivo. Major unresolved issues are direct pulp delivery, cell specificity, duration, off-target effects, biodistribution and long-term safety.\nCONCLUSIONS: Epigenome editing could provide targeted control of reparative, regenerative and inflammatory responses in endodontics without intentional DNA sequence modification. Potential reversibility must be demonstrated for each target and editor. Current evidence supports mechanistic investigation; clinical development requires editor-attributable tissue benefit and an advantage over simpler interventions.",
+   "doi": "10.1111/iej.70317",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43099865/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43090080",
+   "pmid": "43090080",
+   "title": "The Missing Piece of the Puzzle: Epigenetic Insights into Endometrial Receptivity.",
+   "journal": "Biomolecules",
+   "pubdate": "2026 Nov 20",
+   "date": "2026 Nov 20",
+   "authors": [
+    "Hu L",
+    "Yang J",
+    "Zhao L",
+    "Huang H",
+    "Ou L",
+    "Zhu G",
+    "Jin L",
+    "Xu B"
+   ],
+   "korea": false,
+   "abstract": "The establishment of endometrial receptivity is a sophisticated process essential for embryo attachment, invasion, and subsequent development, serving as the cornerstone for a healthy pregnancy. Impaired endometrial receptivity underlies diverse reproductive complications, underscoring the urgent need to elucidate its pathophysiological mechanisms and develop innovative pharmacological interventions. Recently, epigenetics has emerged as a focal point of scientific interest due to its critical contribution to the pathogenesis of reproductive disorders and the consequent advancement of precision therapies. Herein, we characterize the dynamic epigenetic landscapes of endometrium throughout the menstrual cycle and synthesize recent advances regarding how epigenetic modifications, including DNA methylation, RNA methylation, and histone modifications, orchestrate the establishment of endometrial receptivity. Moreover, we discuss prospective epigenetic drugs, such as the DNMT inhibitor AZA and HDAC inhibitor TSA, which exhibit therapeutic potential for improving endometrial receptivity. We also highlight CRISPR-based epigenome editing an emerging precision intervention and critically discuss current challenges in implementing these approaches. Taken together, these findings shed light on underlying molecular mechanisms and point toward promising avenues for translating epigenetically targeted therapies into clinical application to improve endometrial receptivity.",
+   "doi": "10.3390/biom16111691",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43090080/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43104934",
+   "pmid": "43104934",
+   "title": "Memory-window engineering: target specifications for duration, retention through division, and amplitude in immune epigenome editing.",
+   "journal": "Frontiers in immunology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Riegler J"
+   ],
+   "korea": false,
+   "abstract": "Immune activation, tolerance, exhaustion, trained immunity and regulatory stability are held in place by chromatin accessibility, DNA methylation, histone modification, and enhancer-promoter wiring. CRISPR-based epigenome editors rewrite these layers without cutting DNA, but most reports address editing efficiency and leave time unanswered. Target duration is a design input to be specified before an editor is chosen; the duration achieved remains an experimental outcome. Memory-window engineering defines a candidate immune edit by three parameters: duration after editor clearance, retention through cell division, and amplitude at single-cell resolution, with target-compartment division rate as an explicit modifier. For passively diluted marks, division rate constrains post-clearance duration; transcriptional and phenotypic persistence may follow different trajectories. Published results from methylation editing at IL1RN, FOXP3 enhancer demethylation, PD-1 enhancer tuning, exhaustion circuits and CRISPRoff programming of primary human T cells are interpreted using their readouts and observation windows; some persistence endpoints remain censored by study duration. Three testable predictions concern CpG density, transcript-versus-mark recovery and division-dependent loss, with competing mechanisms and measurement artefacts considered. Specificity, the nuclease-knockout comparison, and the ethics of durable edits are treated as parts of the same specification. Two design consequences follow. TET-dependent erasure requires oxygen and 2-oxoglutarate; reduced erasure in hypoxic or metabolically inhibitory tumour regions is therefore a hypothesis for edited immune cells. Sustained programming of circulating monocyte output requires an upstream progenitor strategy, whereas long-lived resident myeloid cells are a separate case. A worked CAR T example and five-item reporting minimum distinguish development-stage characterisation from lot-release testing.",
+   "doi": "10.3389/fimmu.2026.1976507",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104934/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43020308",
+   "pmid": "43020308",
+   "title": "Epigenetic allostasis in alcohol use disorder: A metabolic-chromatin framework linking DNA methylation, circuit remodeling, and precision therapeutics.",
+   "journal": "European journal of pharmacology",
+   "pubdate": "2026 Nov 12",
+   "date": "2026 Nov 12",
+   "authors": [
+    "Ye JH",
+    "Duman L",
+    "Zuo W",
+    "Li D"
+   ],
+   "korea": false,
+   "abstract": "Alcohol Use Disorder (AUD) is a chronic relapsing disorder characterized by persistent dysregulation of reward, stress, and executive circuits. Although acute ethanol effects on neurotransmission are well established, the molecular mechanisms that stabilize long-term vulnerability remain unclear. Here, we advance an epigenetic allostasis framework in which repeated alcohol exposure drives a transition from adaptive, transient chromatin remodeling to stable, repressive epigenetic states across key neural circuits. We integrate evidence from histone modifications, DNA methylation, and metabolic regulation, highlighting how alcohol-induced oxidative stress and disruption of one-carbon metabolism lead to S-adenosylmethionine depletion and methylation instability. These processes converge to form a metabolic-epigenetic trap, reinforcing transcriptional repression of plasticity-related genes. We synthesize circuit-specific changes in the amygdala, prefrontal cortex, nucleus accumbens, and hippocampus and incorporate emerging human postmortem and single-nucleus multiomic data supporting cell-type-specific epigenetic remodeling. In addition, we examine neuroimmune-epigenetic interactions and developmental and sex-dependent exposures as amplifiers of epigenetic vulnerability. Finally, we evaluate therapeutic strategies ranging from selective histone deacetylase inhibition to locus-specific epigenome editing, emphasizing the critical importance of treatment timing and circuit specificity. Together, this framework redefines AUD as a disorder of maladaptive genomic stability and identifies epigenetic-metabolic coupling as a central target for next-generation therapeutics.",
+   "doi": "10.1016/j.ejphar.2026.179526",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43020308/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43015998",
+   "pmid": "43015998",
+   "title": "DNA Methylation in Bovine Mastitis: Regulatory Mechanisms, Shared Networks, and Translational Prospects.",
+   "journal": "Omics : a journal of integrative biology",
+   "pubdate": "2026 Nov 11",
+   "date": "2026 Nov 11",
+   "authors": [
+    "Dwivedi S",
+    "Kumar A"
+   ],
+   "korea": false,
+   "abstract": "Bovine mastitis is a multifactorial inflammatory disease shaped by interactions among host genetics, physiological state, environmental exposure, management, and pathogen characteristics. DNA methylation is an important regulatory mechanism linking these factors with changes in mammary immunity, metabolism, and secretory function. This review synthesizes evidence from methylome and integrated methylome-transcriptome studies in blood cells, mammary tissue, and milk somatic cells. Mastitis associated with Staphylococcus aureus, Escherichia coli, Streptococcus uberis, Staphylococcus chromogenes, Streptococcus agalactiae, and Prototheca spp. shows distinct but overlapping methylation changes affecting cytokine signaling, leukocyte recruitment, antigen processing, epithelial integrity, and mammary metabolism. Recurrent methylation-expression relationships across studies suggest shared regulatory features despite pathogen- and tissue-specific responses. The review further examines the influence of nutrition, heat stress, and physiological state, while addressing key interpretative challenges, including analytical thresholds, platform heterogeneity, genomic context, cellular composition, and limited longitudinal validation. Emerging applications include methylation-based biomarkers, integrated disease-monitoring panels, epigenetically informed breeding, targeted epigenome editing, and trained-immunity-based interventions. Translation will require harmonized analytical approaches, independent multiherd validation, and functional confirmation of candidate loci across populations and disease contexts. Overall, DNA methylation provides a mechanistic framework for understanding mastitis as a dynamic host-pathogen-environment interaction and for developing biologically informed strategies for disease management.",
+   "doi": "10.1177/15578100261505543",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43015998/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43010850",
+   "pmid": "43010850",
+   "title": "MethMarkerDB 2.0: an expanded and functionally annotated database for cancer DNA methylation biomarkers.",
+   "journal": "Nucleic acids research",
+   "pubdate": "2026 Nov 11",
+   "date": "2026 Nov 11",
+   "authors": [
+    "Sun Y",
+    "Peng Z",
+    "Zhong L",
+    "Li Z",
+    "Hao Y",
+    "Zhou Q",
+    "Li G"
+   ],
+   "korea": false,
+   "abstract": "Cancer-associated differentially methylated regions (DMRs) are promising biomarkers for cancer diagnosis, prognosis, and therapeutic response, but their biological significance and potential applications remain to be systematically explored across datasets. To support this, we released MethMarkerDB 2.0 (https://methmarkerdb.hzau.edu.cn/v2), which provides several improvements over the previous version: (i) Expands the data resource from 13 to 21 cancer types and from 658 to 1236 whole-genome methylome samples, comprising ∼5.6 million candidate DMRs and 6411 literature-curated biomarker records.(ii) Integrates 450K DNA methylation data from The Cancer Genome Atlas and Epigenome-Wide Association Study Atlas and transcript annotations into the \"MethMarker Gene Search\" module. These data provide complementary evidence from independent datasets and platforms and allow users to examine CpG-level information for individual DMRs. Additionally, cell-type-resolved reference methylation data allow users to check cellular-background methylation. (iii) Introduces four analysis modules to characterize DMR methylation patterns across age groups and spatial ecotypes, and connect DMRs with transcription factor binding evidence and cancer cell-line drug responses. Moreover, the \"Methylation-Cas Designer\" supports guide RNA design for methylation-sensitive restriction enzyme-Cas assays and targeted epigenome editing. In summary, MethMarkerDB 2.0 provides expanded resources, diverse functional analyses, and experimental design tools, facilitating the interpretation and application of cancer-associated DMRs.",
+   "doi": "10.1093/nar/gkag1109",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43010850/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43066062",
+   "pmid": "43066062",
+   "title": "Plant stress memory: epigenetic mechanisms for abiotic stress acclimation.",
+   "journal": "Frontiers in genetics",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Pal A",
+    "Pal AK",
+    "Patil R",
+    "Das S",
+    "Bhardwaj A",
+    "Singh AK",
+    "Singh DR"
+   ],
+   "korea": false,
+   "abstract": "Plants, being sessile organisms, have to endure unfavourable environmental conditions, thus they have developed exceptionally refined molecular systems that can sense, react and even recall stress signals. Stress memory, the ability to store information about previous stress treatments for faster and stronger reactions in the case of new exposures, is an indispensable adaptive mechanism that not only increases plant survival but also their overall fitness. Over the past few years, a considerable amount of evidence has been indicating the significance of epigenetic control in both the formation and the sustainability of stress memory, especially in the case of abiotic stress. This article presents an overview of the latest development on the epigenetic origin of plant stress memory with a focus on the mechanisms that play key role in the acclimatization to abiotic stress. The various molecular layers that are involved in the formation of stress memory viz. DNA methylation, chromatin remodelling, modifications of histones at post-translational level and the regulatory activities of non-coding RNAs have been elaborated. The stress specific epigenetic reactions due to abiotic stresses have been discussed to uncover regulatory attributes. Moreover, the review discusses the merging of cutting-edge technologies such as multi-omics tactics, the CRISPR/dCas9-targeted epigenome editing and machine learning solutions, with the aim of developing stress tolerant and high yielding crops. Despite the substantial progress made in identifying key epigenetic components, the major hurdles exist such as causal relationships being unclear, transgenerational stress memory over multiple generations being stable over time and eventually converting lab results into practical use in agriculture.",
+   "doi": "10.3389/fgene.2026.1845967",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43066062/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43060901",
+   "pmid": "43060901",
+   "title": "Epigenetic modification of neurotransmitter pathways during fasting: a systematic review.",
+   "journal": "Frontiers in human neuroscience",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Jawabreh T",
+    "Alqam M",
+    "Jawabreh S",
+    "Faroun J",
+    "AbuAlrob MA"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: Dietary restriction, encompassing intermittent fasting and caloric restriction, represents a prominent non-pharmacological approach to modulating brain aging and neuronal resilience. Emerging evidence links metabolism to long-term neural plasticity through epigenetic mechanisms, yet findings remain fragmented. This review integrates preclinical evidence on how dietary restriction alters brain epigenetic regulation and links these changes to neurocognitive outcomes.\nMETHODS: The review followed PRISMA 2020 and the Synthesis Without Meta-analysis (SWiM) reporting guideline. PubMed and SciSpace were searched from inception to December 2025. Eligible studies assessed DNA methylation, histone modifications, non-coding RNA, or epigenetic regulators in brain tissue of animal or human subjects undergoing dietary restriction. Risk of bias was appraised with the SYRCLE tool, and a qualitative narrative synthesis was undertaken given methodological heterogeneity.\nRESULTS: Nine preclinical animal studies met the inclusion criteria; no human study qualified. Dietary restriction significantly affected DNA methylation, histone modifications, and non-coding RNA expression, exerting a recalibrating influence that attenuated age-associated epigenetic drift and restored homeostatic regulation. Sirtuin-1/CREB signalling, BDNF/TrkB signalling, metabolic signalling (mTOR, AMPK, FOXO), and neuroinflammatory modulation were the principal pathways implicated. Intermittent fasting and caloric restriction showed overlapping and distinct mechanisms, with ketone-induced histone deacetylase inhibition linked to fasting. Cognitive benefit, particularly in hippocampal-dependent memory, accompanied the epigenetic changes, although persistent epigenetic memory of dietary restriction was less clear. Risk of bias was high in seven studies and moderate in two, reflecting incomplete reporting of randomisation, blinding, and protocols.\nCONCLUSION: Dietary restriction alters brain epigenetics through multiple interconnected pathways that strengthen neural circuits and improve cognitive function. The preclinical evidence is consistent across several layers of epigenetic regulation, but the absence of human studies, small sample sizes, and limited causal evidence constrain translation. Multi-omics approaches and epigenome editing are required to establish causality and the therapeutic potential of dietary restriction.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/, identifier CRD420251035303.",
+   "doi": "10.3389/fnhum.2026.1969439",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43060901/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "pmid:43089353",
+   "pmid": "43089353",
+   "title": "Repurposing Site-Specific Recombinases for Targeted Epigenetic Silencing with the RecOFF Approach.",
+   "journal": "Genes",
+   "pubdate": "2026 Oct 30",
+   "date": "2026 Oct 30",
+   "authors": [
+    "Tulcan G",
+    "Muñoz-Ovalle Á",
+    "Sürün D"
+   ],
+   "korea": false,
+   "abstract": "Background/Objectives: Epigenome editing offers a promising alternative to conventional genome editing by enabling targeted control of gene expression without introducing permanent DNA mutations. However, many existing technologies are limited by large construct size that can impose substantial constraints on delivery and in vivo application. In this study, we introduce a novel compact epigenome editing platform based on site-specific recombinases (SSRs) that we term RecOFF. Methods: We evaluated the RecOFF epigenome editing tools across multiple experimental configurations to assess their ability to mediate transcriptional repression in reporter systems containing an epigenetically tunable promoter. Results: As a proof-of-concept, we repurposed the catalytically inactive Cre recombinase as a DNA-binding scaffold for gene silencing by fusing it to epigenetic silencer domains (CreOFF). Notably, a single CreOFF in vitro-transcribed (IVT)-mRNA electroporation was sufficient to induce stable and robust long-term silencing across binding site configurations, reaching up to 95% silencing efficiency. Bisulfite sequencing confirmed that repression was mediated by sustained DNA methylation at CpG sites within the promoter throughout this period. Finally, we coupled the catalytically inactive form of Brec1, an SSR reprogrammed from Cre through directed evolution for the excision of HIV-1 proviral DNA, with epigenetic silencer domains (Brec1-OFF), and showed that it significantly silences the HIV-1 long terminal repeat (LTR) promoter. Conclusions: By demonstrating the RecOFF approach with two distinct and well-characterized SSRs, we show that RecOFF provides a framework that can be adapted to different genomic targets using alternative recombinases, making these compact and potent tools a potentially useful addition to the current epigenome editing tools.",
+   "doi": "10.3390/genes17111355",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43089353/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-09T03:46:29+00:00"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T00:52:42+00:00",
- "count": 6,
+ "updated": "2026-12-09T03:46:29+00:00",
+ "count": 21,
  "items": [
   {
    "id": "kord:0601:1724",
@@ -27,6 +27,35 @@
    ],
    "collected": "2026-12-08T00:52:42+00:00",
    "slug": "0601-1724"
+  },
+  {
+   "id": "kord:0604:226",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "2024년 희귀질환자 통계 공표",
+   "headline": "2024년 희귀질환자 통계 공표",
+   "lead": "한국희귀·난치성질환연합회가 「2024년 희귀질환자 통계 공표」 관련 소식을 알렸습니다.",
+   "kind": "policy",
+   "kind_label": "정책·제도",
+   "score": 2,
+   "hot": false,
+   "date": "2026-12-03",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "2024 희귀질환자 통계 연보.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=226&no=0"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=226",
+   "tags": [
+    "policy"
+   ],
+   "slug": "0604-226",
+   "collected": "2026-12-09T03:46:29+00:00"
   },
   {
    "id": "kord:0601:1723",
@@ -219,6 +248,535 @@
    ],
    "collected": "2026-12-08T00:52:42+00:00",
    "slug": "0601-1719"
+  },
+  {
+   "id": "kord:0601:1717",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[선정결과 안내] 2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]」 선정 결과를 발표했습니다.",
+   "kind": "result",
+   "kind_label": "선정 결과",
+   "score": 4,
+   "hot": false,
+   "date": "2026-10-27",
+   "deadline": "",
+   "fields": {
+    "대상": "자 개별 안내사항",
+    "문의": "한득진 과장 02-714-5522 / 02-322-7562"
+   },
+   "tips": [
+    "연합회 가입 단체(환우회) 대표를 통해 신청하는 사업입니다. 환우회 운영진에게 먼저 물어보세요.",
+    "신청하셨다면 원문 첨부파일에서 선정 명단과 이후 절차를 확인하세요."
+   ],
+   "files": [],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1717",
+   "tags": [
+    "result"
+   ],
+   "slug": "0601-1717",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0601:1716",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[신청 안내] 2026년 (사)한국희귀·난치성질환연합회 22차 지원사업 [희망나눔 페스티벌]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 22차 지원사업 [희망나눔 페스티벌]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 22차 지원사업 [희망나눔 페스티벌]」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-10-26",
+   "deadline": "2026-10-26",
+   "fields": {
+    "대상": "본 연합회 소속 가입단체 환우 및 가족 (기존 행사 참석 가족 신청 불가)",
+    "신청 방법": "및 제출 안내",
+    "신청 기간": "2026년 10월 26일 (월) ~ 10월 30일 (금) 18:00",
+    "결과 발표": "2026년 11월 6일 (금)",
+    "문의": "조아현 사원 02)714-5522/8338"
+   },
+   "tips": [
+    "연합회 가입 단체(환우회) 대표를 통해 신청하는 사업입니다. 환우회 운영진에게 먼저 물어보세요."
+   ],
+   "files": [
+    {
+     "name": "첨부 1. 신청명단.xls",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1716&no=0"
+    },
+    {
+     "name": "첨부 2. 개인정보 수집·이용 및 제3자 제공 동의서.hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1716&no=1"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1716",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0601-1716",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0601:1715",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[선정결과 안내] 2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]」 선정 결과를 발표했습니다.",
+   "kind": "result",
+   "kind_label": "선정 결과",
+   "score": 4,
+   "hot": false,
+   "date": "2026-10-23",
+   "deadline": "",
+   "fields": {},
+   "tips": [
+    "연합회 가입 단체(환우회) 대표를 통해 신청하는 사업입니다. 환우회 운영진에게 먼저 물어보세요.",
+    "신청하셨다면 원문 첨부파일에서 선정 명단과 이후 절차를 확인하세요."
+   ],
+   "files": [],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1715",
+   "tags": [
+    "result"
+   ],
+   "slug": "0601-1715",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0601:1714",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[신청 안내] 2026년 (사)한국희귀·난치성질환연합회 21차 지원사업 [의료비 및 생계비 지원사업]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 21차 지원사업 [의료비 및 생계비 지원사업]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 21차 지원사업 [의료비 및 생계비 지원사업]」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-10-21",
+   "deadline": "2026-11-04",
+   "fields": {
+    "대상": "인정 기준을 반드시 확인해 주시기 바랍니다. (①, ②순위 중 하나만 해당이 되어도 신청 가능)",
+    "지원 내용": "① 의료비 - 외래 및 입원진료비, 재활치료비, 수술비, 약제비, 특수의료용품 구입 및 대여비 등",
+    "지원 기간": "2026년 10월 1일 ~ 2027년 6월 30일",
+    "신청 기간": "2026년 10월 21일 (수) ~ 2026년 11월 4일 (수)",
+    "결과 발표": "2026년 12월 4일 (금)",
+    "신청 방법": "등기우편접수(이메일 및 방문접수 불가)",
+    "문의": "사업지원팀 / 02-714-5522,8338"
+   },
+   "tips": [
+    "한 가정에서 1명만 신청할 수 있습니다.",
+    "희귀질환자 의료비 지원사업 대상 질환인지 먼저 확인하세요 (질병관리청 희귀질환 헬프라인).",
+    "등기우편으로만 접수합니다. 마감일 발송분까지 인정되는지 원문에서 확인하세요."
+   ],
+   "files": [
+    {
+     "name": "첨부 1. 지원사업 신청 제출서류 안내문.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1714&no=0"
+    },
+    {
+     "name": "첨부 2. 지원사업 신청서 [의료비 및 생계비].hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1714&no=1"
+    },
+    {
+     "name": "첨부 3. 개인정보 수집·이용 및 제3자 제공 동의서.hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1714&no=2"
+    },
+    {
+     "name": "첨부 4. 의료비 및 생계비 지원사업QA.hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1714&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1714",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0601-1714",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0601:1713",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[신청 안내] 2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 20차 지원사업 [글램핑 프로그램]」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-10-15",
+   "deadline": "",
+   "fields": {
+    "일시": "2026년 11월 13일 (금) 오후 14시 ~ 14일 (토) 오전 11시 (1박 2일)",
+    "대상": "본 연합회 가입단체 환우 및 가족(한 가족 당 최대 4인 신청가능)",
+    "신청 방법": "① 참여를 원하는 환우 및 가족은 장소 특성을 확인하여 이동 및 참여에 무리가 없을 경우",
+    "문의": "한득진 과장 02)714-5522/02)322-7562"
+   },
+   "tips": [
+    "연합회 가입 단체(환우회) 대표를 통해 신청하는 사업입니다. 환우회 운영진에게 먼저 물어보세요."
+   ],
+   "files": [
+    {
+     "name": "첨부 1. 신청서식.xls",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1713&no=0"
+    },
+    {
+     "name": "첨부 2. 개인정보 수집·이용 및 제3자 제공 동의서.hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1713&no=1"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1713",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0601-1713",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0601:1712",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0601",
+   "board_name": "공지사항",
+   "title": "[신청 안내] 2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]",
+   "headline": "2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 (사)한국희귀·난치성질환연합회 19차 지원사업 [농구경기 관람 초청행사]」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-10-02",
+   "deadline": "2026-10-16",
+   "fields": {
+    "신청 기간": "2026.10.2.(금) ~ 2026.10.16.(금) 오후 5시까지",
+    "신청 방법": "개인정보 수집·이용 및 제3자 제공 동의서(첨부 2. 개인정보 수집·이용 및 제3자 제공 동의서)",
+    "결과 발표": "2026.10.23.(금)"
+   },
+   "tips": [
+    "연합회 가입 단체(환우회) 대표를 통해 신청하는 사업입니다. 환우회 운영진에게 먼저 물어보세요."
+   ],
+   "files": [
+    {
+     "name": "첨부1. 신청명단.xls",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1712&no=0"
+    },
+    {
+     "name": "첨부2. 개인정보 수집·이용 및 제3자 제공 동의서.hwp",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0601&wr_id=1712&no=1"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0601&wr_id=1712",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0601-1712",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:225",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (14)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (14)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (14)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-09-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_긴 QT증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=225&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_클라인펠터증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=225&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_긴 QT증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=225&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_클라인펠터증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=225&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=225",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-225",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:224",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (13)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (13)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (13)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-09-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_다발선천외골증.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=224&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_다발선천외골증.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=224&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_혈구탐식성 림프조직구증.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=224&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_혈구탐식성 림프조직구증.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=224&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=224",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-224",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:223",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (12)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (12)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (12)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-09-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_샤르코-마리-투스질환.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=223&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_샤르코-마리-투스질환.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=223&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_다낭성 신장, 보통염색체우성.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=223&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_다낭성 신장, 보통염색체우성.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=223&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=223",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-223",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:222",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (11)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (11)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (11)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-08-19",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_알포트 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=222&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_알포트 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=222&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_두개골 유합.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=222&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_두개골 유합.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=222&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=222",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-222",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:221",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[식생활안전관리원] 희귀질환 어린이를 위한 식사안전관리 지침서",
+   "headline": "희귀질환 어린이를 위한 식사안전관리 지침서",
+   "lead": "한국희귀·난치성질환연합회가 「희귀질환 어린이를 위한 식사안전관리 지침서」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-07-28",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "[최종본] 희귀질환 어린이 식사 안전관리 지침.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=221&no=0"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=221",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-221",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:220",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (10)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (10)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (10)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-06-04",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_마르팡증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=220&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_확대된 전정수도관 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=220&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_마르팡증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=220&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_확대된 전정수도관 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=220&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=220",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-220",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:219",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (9)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (9)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (9)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-04-28",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_누난증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=219&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_색소망막염.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=219&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_누난증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=219&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_색소망막염.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=219&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=219",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-219",
+   "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:218",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "희귀·난치성질환 환자용 의료비 예측 서비스 '찾아보길 잘했다!' 안내",
+   "headline": "희귀·난치성질환 환자용 의료비 예측 서비스 '찾아보길 잘했다!' 안내",
+   "lead": "한국희귀·난치성질환연합회가 「희귀·난치성질환 환자용 의료비 예측 서비스 '찾아보길 잘했다!' 안내」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-04-27",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=218",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-218",
+   "collected": "2026-12-09T03:46:29+00:00"
   }
  ]
 }
