@@ -88,11 +88,11 @@ const ready = GUESTBOOK.url.startsWith('http') && GUESTBOOK.anonKey.length > 20;
       function rpc(name, args) {
         return fetch(GB.url.replace(/\/$/, '') + '/rest/v1/rpc/' + name, {
           method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            apikey: GB.anonKey,
-            Authorization: 'Bearer ' + GB.anonKey,
-          },
+          // 예전 anon 키(eyJ…)는 Authorization 에도 넣고, 새 publishable 키(sb_publishable_…)는 apikey 에만 넣습니다.
+          headers: Object.assign(
+            { 'Content-Type': 'application/json', apikey: GB.anonKey },
+            GB.anonKey.indexOf('eyJ') === 0 ? { Authorization: 'Bearer ' + GB.anonKey } : {},
+          ),
           body: JSON.stringify(args || {}),
         }).then(function (r) {
           return r.json().then(function (d) {
