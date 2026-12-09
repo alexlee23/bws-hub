@@ -63,7 +63,11 @@ h1, h2, h3 { line-height: 1.32; letter-spacing: -0.025em; font-weight: 700; }
 .brand small { display: block; color: var(--muted); font-size: 0.74rem; letter-spacing: 0; }
 .header-spacer { flex: 1; }
 
-.tabs { display: flex; gap: 0.25rem; overflow-x: auto; scrollbar-width: none; }
+.tabs {
+  max-width: 1600px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem;
+  padding: 0 clamp(1rem, 2.5vw, 2rem) 0.6rem;
+}
+.tab-sep { width: 1px; height: 1.1rem; background: var(--line); margin: 0 0.35rem; }
 .tabs::-webkit-scrollbar { display: none; }
 .tab {
   white-space: nowrap; border: 0; background: none; cursor: pointer;
@@ -299,7 +303,11 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
   .brand small { display: none; }
   .header-spacer { display: none; }
   .search { order: 2; margin-left: auto; }
-  .tabs { order: 3; width: 100%; }
+  /* 모바일: 메뉴를 숨기지 않고 모두 보이게 줄바꿈, 헤더는 화면을 덜 차지하도록 따라오지 않게 */
+  .site-header { position: static; }
+  .tabs { gap: 0.2rem; }
+  .tab { padding: 0.35rem 0.6rem; font-size: 0.84rem; background: #f1f5f9; }
+  .tab-sep { display: none; }
   .search input { width: 8rem; }
   .shell { display: block; padding-bottom: 4.5rem; }
   .qna {
@@ -489,3 +497,7 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
 .gb-edit .gb-row { grid-template-columns: 1fr auto auto; align-items: center; }
 .gb-more { text-align: center; margin-top: 1.1rem; }
 @media (max-width: 640px) { .gb-row { grid-template-columns: 1fr; } }
+
+/* 분야별 목록 화면 제목 */
+.cat-head h1 { margin: 0; font-size: clamp(1.3rem, 2.4vw, 1.7rem); }
+.cat-head span { color: var(--muted); font-size: 0.9rem; }

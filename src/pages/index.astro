@@ -52,7 +52,7 @@ const cards = all.map((a) => ({
   <section id="archive">
     <div class="section-title">
       <h2>연구 뉴스 &amp; 아카이브</h2>
-      <span>상단 탭으로 분야를 고르고, 검색창으로 바로 찾을 수 있습니다</span>
+      <span>위 메뉴에서 분야를 고르거나, 검색창으로 바로 찾을 수 있습니다</span>
     </div>
     <div class="cards" id="card-grid">
       {cards.map((c) => (
@@ -102,28 +102,12 @@ const cards = all.map((a) => ({
     (function () {
       const grid = document.getElementById('card-grid');
       const empty = document.getElementById('no-result');
-      const tabs = document.getElementById('cat-tabs');
       const dlg = document.getElementById('card-modal');
 
       const refreshEmpty = () => {
         const shown = [...grid.querySelectorAll('[data-card]')].some((c) => c.style.display !== 'none');
         empty.style.display = shown ? 'none' : 'block';
       };
-
-      // 카테고리 탭 필터
-      tabs?.addEventListener('click', (e) => {
-        const btn = e.target.closest('.tab');
-        if (!btn) return;
-        tabs.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', String(t === btn)));
-        const cat = btn.dataset.cat;
-        grid.querySelectorAll('[data-card]').forEach((card) => {
-          const hit = cat === 'all' || card.dataset.cat === cat;
-          card.toggleAttribute('data-hidden-cat', !hit);
-          card.style.display = hit && !card.hasAttribute('data-hidden-search') ? '' : 'none';
-        });
-        document.getElementById('archive').scrollIntoView({ behavior: 'smooth', block: 'start' });
-        refreshEmpty();
-      });
 
       document.getElementById('site-search')?.addEventListener('input', refreshEmpty);
 

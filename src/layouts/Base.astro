@@ -75,30 +75,25 @@ const jsonLd = {
         </a>
         <span class="header-spacer"></span>
 
-        {home ? (
-          <nav class="tabs" id="cat-tabs" aria-label="카테고리">
-            <button class="tab" type="button" data-cat="all" aria-selected="true">전체</button>
-            {Object.entries(CATEGORY).map(([key, c]) => (
-              <button class="tab" type="button" data-cat={key} aria-selected="false">{c.label}</button>
-            ))}
-          </nav>
-        ) : (
-          <nav class="tabs" aria-label="메뉴">
-            <a class="tab" href={url()}>소식</a>
-            <a class="tab" href={url('checkup/')} aria-current={path.includes('/checkup') ? 'page' : undefined}>검진표</a>
-            <a class="tab" href={url('record/')} aria-current={path.includes('/record') ? 'page' : undefined}>기록표</a>
-            <a class="tab" href={url('guestbook/')} aria-current={path.includes('/guestbook') ? 'page' : undefined}>방명록</a>
-            <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
-            <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
-            <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
-          </nav>
-        )}
 
         <label class="search">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
           <input id="site-search" type="search" placeholder="키워드 검색" autocomplete="off" aria-label="키워드 검색" />
         </label>
       </div>
+      <nav class="tabs" id="main-nav" aria-label="메뉴">
+        <a class="tab" href={url()} aria-current={home ? 'page' : undefined}>전체</a>
+        {Object.entries(CATEGORY).map(([key, c]) => (
+          <a class="tab" href={url(`category/${key}/`)} aria-current={path.includes(`/category/${key}`) ? 'page' : undefined}>{c.label}</a>
+        ))}
+        <a class="tab" href={url('guestbook/')} aria-current={path.includes('/guestbook') ? 'page' : undefined}>방명록</a>
+        <span class="tab-sep" aria-hidden="true"></span>
+        <a class="tab" href={url('checkup/')} aria-current={path.includes('/checkup') ? 'page' : undefined}>검진표</a>
+        <a class="tab" href={url('record/')} aria-current={path.includes('/record') ? 'page' : undefined}>기록표</a>
+        <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
+        <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
+        <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
+      </nav>
     </header>
 
     <div class="shell">
@@ -142,6 +137,11 @@ const jsonLd = {
           });
         };
         input.addEventListener('input', apply);
+      })();
+      // 모바일에서 메뉴가 옆으로 길 때, 지금 보고 있는 메뉴가 화면에 보이도록 옮겨 줍니다.
+      (function () {
+        const cur = document.querySelector('#main-nav [aria-current="page"]');
+        if (cur) cur.scrollIntoView({ block: 'nearest', inline: 'center' });
       })();
     </script>
   </body>

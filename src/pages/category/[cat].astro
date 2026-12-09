@@ -1,0 +1,41 @@
+---
+// 상단 메뉴의 분야(질환 기초·연구·신약 동향·국내 연구진·보호자 가이드)별 글 목록 화면
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, fmt, CATEGORY } from '../../lib';
+import { ALIASES } from '../../site.config';
+
+export function getStaticPaths() {
+  return Object.keys(CATEGORY).map((cat) => ({ params: { cat } }));
+}
+const { cat } = Astro.params as { cat: string };
+const info = CATEGORY[cat];
+const list = (await getCollection('articles'))
+  .filter((a) => a.data.category === cat)
+  .sort((a, b) => Number(b.data.pinned) - Number(a.data.pinned) || +b.data.date - +a.data.date);
+---
+<Base title={info.label} description={`${info.label}: ${info.desc}`}>
+  <section class="section-title cat-head">
+    <h1>{info.label}</h1>
+    <span>{info.desc} · 글 {list.length}편</span>
+  </section>
+  <div class="cards">
+    {list.map((a) => (
+      <a
+        class="card"
+        href={url(`articles/${a.id}/`)}
+        data-search={`${a.data.title} ${a.data.summary} ${info.label} ${ALIASES.join(' ')}`.toLowerCase()}
+      >
+        <span class={`tag c-${cat}`}>{info.label}</span>
+        <h3>{a.data.title}</h3>
+        <p>{a.data.summary}</p>
+        <span class="card-foot">
+          <span>{a.data.sources[0]?.label ? a.data.sources[0].label.split(',')[0] : '아빠의 정리'}</span>
+          <time>{fmt(a.data.date)}</time>
+        </span>
+      </a>
+    ))}
+  </div>
+  {list.length === 0 && <p class="empty-note" style="display:block">아직 이 분야의 글이 없습니다. 곧 채워 넣을게요.</p>}
+  <p style="margin-top:1.5rem"><a href={url()}>← 전체 글 보기</a></p>
+</Base>
