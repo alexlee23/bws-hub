@@ -2,7 +2,7 @@
 -- 비밀번호는 평문으로 저장하지 않고, 서버(Postgres)에서 bcrypt 로 해시해서 저장합니다.
 -- 테이블에 직접 접근하는 권한은 모두 막아 두고, 아래 함수로만 읽고 씁니다.
 
-create extension if not exists pgcrypto;
+create extension if not exists pgcrypto with schema extensions;
 
 create table if not exists public.guestbook (
   id          bigint generated always as identity primary key,
@@ -38,7 +38,7 @@ create or replace function public.gb_list(p_limit int default 50, p_offset int d
 returns table (id bigint, nickname text, body text, created_at timestamptz, updated_at timestamptz)
 language sql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
   select g.id, g.nickname, g.body, g.created_at, g.updated_at
   from public.guestbook g
@@ -53,7 +53,7 @@ create or replace function public.gb_post(p_nickname text, p_password text, p_bo
 returns bigint
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   v_id bigint;
@@ -90,7 +90,7 @@ create or replace function public.gb_edit(p_id bigint, p_password text, p_body t
 returns boolean
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare v_ok boolean;
 begin
@@ -117,7 +117,7 @@ create or replace function public.gb_delete(p_id bigint, p_password text)
 returns boolean
 language plpgsql
 security definer
-set search_path = public
+set search_path = public, extensions
 as $$
 declare
   v_ok    boolean;

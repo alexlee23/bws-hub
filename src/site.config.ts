@@ -47,6 +47,6 @@ export const ALIASES = [
 // 비워 두면 방명록 페이지에 '준비 중' 안내만 보입니다.
 // anon 키는 공개되어도 되는 키입니다(브라우저에 노출되는 것이 정상).
 export const GUESTBOOK = {
-  url: '',
-  anonKey: '',
+  url: 'https://vouoxklaxtgnbuprrfsb.supabase.co',
+  anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZvdW94a2xheHRnbmJ1cHJyZnNiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4MzM2MDUsImV4cCI6MjExMjQwOTYwNX0.wNS20VDUgKHi133FJrTbPpuHbD_hisO2zvFrGkwAszY',
 };
