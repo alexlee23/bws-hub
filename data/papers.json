@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-09T03:46:29+00:00",
- "count": 19,
+ "updated": "2026-12-10T07:39:25+00:00",
+ "count": 21,
  "items": [
+  {
+   "id": "pmid:43157831",
+   "pmid": "43157831",
+   "title": "Case Report: A case of dual russell-silver syndrome (RSS) and ACAN-related growth disorder in a patient with severe growth restriction and a review of growth hormone therapy in these conditions.",
+   "journal": "Frontiers in genetics",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Trapani J",
+    "Simmons J",
+    "Ward S"
+   ],
+   "korea": false,
+   "abstract": "Dual genetic diagnoses are increasingly recognized in clinical genetics and may be missed when evaluation stops after the first diagnostic result. Dual diagnosis may also be missed in the setting of a non-specific phenotype or conditions with multifactorial etiologies, such as poor growth. Here, we report a 20-month-old male who presented with severe prenatal and postnatal growth restriction, failure to thrive, microcephaly, developmental delay, and dysmorphic physical exam findings. Russell-Silver syndrome (RSS) testing identified hypomethylation of imprinting control region 1 (ICR1) at 11p15.5 consistent with a diagnosis of RSS. Trio exome sequencing also identified a de novo likely pathogenic variant resulting in premature protein truncation in the gene encoding for aggrecan core protein (ACAN) (c.1968C>A; p. Y656*), consistent with a diagnosis of ACAN-related growth disorder. Growth hormone therapy was initiated, with an early increase in annualized growth velocity from 2.12 cm/year before treatment to 6.63 cm/year after 15 months of treatment, though longer follow-up is needed to determine sustained response. To our knowledge, this is the first reported dual diagnosis of RSS and ACAN-related growth disorder. This case highlights the importance of maintaining a broad diagnostic approach when a patient's phenotype is unusually severe or not fully explained by an initial molecular diagnosis.",
+   "doi": "10.3389/fgene.2026.1983387",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157831/",
+   "tags": [
+    "11p15"
+   ],
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "pmid:43160846",
+   "pmid": "43160846",
+   "title": "Experimental approaches to histone demethylase biology: Purification, detection, and functional readouts.",
+   "journal": "Methods in enzymology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Azadegan C",
+    "O'Donnell E",
+    "Whetstine JR"
+   ],
+   "korea": false,
+   "abstract": "Histone lysine methylation is a dynamic chromatin modification that regulates transcription, DNA replication, DNA repair, cell-cycle progression, and genome stability. Methylation reversal is mediated by histone lysine demethylases (KDMs), which comprise flavin-dependent KDM1 enzymes and Fe(II)/α-ketoglutarate-dependent Jumonji C domain-containing enzymes. Because KDM activity is influenced by enzyme integrity, substrate context, cofactor availability, and experimental conditions, characterization requires complementary biochemical, cellular, and genomic approaches. This chapter presents practical strategies for investigating KDM biology, from protein purification and catalytic assessment to locus-specific functional analysis. Protocols are described for the purification of recombinant KDMs using bacterial and baculovirus-insect cell expression systems, with emphasis on preserving enzyme solubility and activity. Approaches for measuring demethylase activity include western blotting, MALDI-TOF, radiolabeled formaldehyde-release assays, ELISA-based methods, and fluorescent or luminescent assays. The relative strengths and limitations of these techniques are considered and discussed. This chapter also outlines chromatin immunoprecipitation and related genomic approaches for examining histone methylation and KDM occupancy at specific loci or genome wide. Finally, dCas9-based epigenome editing is introduced as a strategy for recruiting KDM catalytic domains or full-length enzymes to defined genomic regions, allowing investigators to test whether localized demethylation is sufficient to alter chromatin state, transcription, or other biological phenotypes. Together, these methods provide a framework for connecting KDM enzymatic activity with its cellular and genomic consequences while highlighting the controls and optimization steps required for reliable interpretation.",
+   "doi": "10.1016/bs.mie.2026.10.037",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160846/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
   {
    "id": "pmid:43133709",
    "pmid": "43133709",

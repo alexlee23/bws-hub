@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T03:46:29+00:00",
- "count": 21,
+ "updated": "2026-12-10T07:39:25+00:00",
+ "count": 29,
  "items": [
   {
    "id": "kord:0601:1724",
@@ -190,6 +190,58 @@
    ],
    "collected": "2026-12-08T00:52:42+00:00",
    "slug": "0601-1721"
+  },
+  {
+   "id": "kord:0605:11852",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0605",
+   "board_name": "유관기관소식",
+   "title": "원발성 담즙성 담관염(PBC) 환자 인터뷰 참여자를 모집합니다",
+   "headline": "원발성 담즙성 담관염(PBC) 환자 인터뷰 참여자를 모집합니다",
+   "lead": "한국희귀·난치성질환연합회가 「원발성 담즙성 담관염(PBC) 환자 인터뷰 참여자를 모집합니다」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 4,
+   "hot": false,
+   "date": "2026-11-13",
+   "deadline": "",
+   "fields": {
+    "대상": "원발성 담즙성 담관염(PBC)으로 확진받은 분"
+   },
+   "tips": [],
+   "files": [],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0605&wr_id=11852",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0605-11852",
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "kord:0605:11849",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0605",
+   "board_name": "유관기관소식",
+   "title": "[담을 넘어 비상하는 아이들] 친구들과 함께하는 유치원 교실에 초대합니다!",
+   "headline": "친구들과 함께하는 유치원 교실에 초대합니다!",
+   "lead": "한국희귀·난치성질환연합회가 「친구들과 함께하는 유치원 교실에 초대합니다!」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-11-06",
+   "deadline": "",
+   "fields": {
+    "신청 방법": "첨부한 QR 코드나 아래의 링크로 접속하여 신청"
+   },
+   "tips": [],
+   "files": [],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0605&wr_id=11849",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0605-11849",
+   "collected": "2026-12-10T07:39:25+00:00"
   },
   {
    "id": "kord:0601:1720",
@@ -399,6 +451,39 @@
    ],
    "slug": "0601-1714",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0605:11846",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0605",
+   "board_name": "유관기관소식",
+   "title": "2026년 희귀질환 극복수기 사진 공모전 개최",
+   "headline": "2026년 희귀질환 극복수기 사진 공모전 개최",
+   "lead": "한국희귀·난치성질환연합회가 「2026년 희귀질환 극복수기 사진 공모전 개최」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 6,
+   "hot": true,
+   "date": "2026-10-19",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "2026 희귀질환 극복수기 사진 공모전 신청서 및 양식.hwpx (1,013.4K)",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0605&wr_id=11846&no=0"
+    },
+    {
+     "name": "2026년 희귀질환 극복 수기 사진 공모전 포스터 최종.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0605&wr_id=11846&no=1"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0605&wr_id=11846",
+   "tags": [
+    "apply"
+   ],
+   "slug": "0605-11846",
+   "collected": "2026-12-10T07:39:25+00:00"
   },
   {
    "id": "kord:0601:1713",
@@ -777,6 +862,183 @@
    ],
    "slug": "0604-218",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "kord:0604:217",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "PFIC(진행성 가족성 간내 담즙정체성) 질환 인식 체크리스트 안내",
+   "headline": "PFIC(진행성 가족성 간내 담즙정체성) 질환 인식 체크리스트 안내",
+   "lead": "한국희귀·난치성질환연합회가 「PFIC(진행성 가족성 간내 담즙정체성) 질환 인식 체크리스트 안내」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-04-24",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "PFIC 질환 인식 체크리스트.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=217&no=0"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=217",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-217",
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "kord:0604:216",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (8)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (8)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (8)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-04-03",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_아놀드키아리증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=216&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_대동맥의축착.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=216&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_아놀드키아리증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=216&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_대동맥의축착.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=216&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=216",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-216",
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "kord:0604:215",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "[질병관리청] 교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (7)",
+   "headline": "교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (7)",
+   "lead": "한국희귀·난치성질환연합회가 「교직원을 위한 소아청소년 다빈도 희귀질환 안내서 (7)」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-01-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [
+    {
+     "name": "소아청소년 희귀질환 안내서_가부키 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=215&no=0"
+    },
+    {
+     "name": "소아청소년 희귀질환 안내서_글리코젠 축적병당원병.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=215&no=1"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_가부키 증후군.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=215&no=2"
+    },
+    {
+     "name": "소아청소년 희귀질환 카드뉴스_글리코젠 축적병당원병.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=215&no=3"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=215",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-215",
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "kord:0604:214",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "2026년도 희귀질환자 의료비 지원사업 소득재산기준 일람표",
+   "headline": "2026년도 희귀질환자 의료비 지원사업 소득재산기준 일람표",
+   "lead": "한국희귀·난치성질환연합회가 「2026년도 희귀질환자 의료비 지원사업 소득재산기준 일람표」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-01-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [
+    "희귀질환자 의료비 지원사업 대상 질환인지 먼저 확인하세요 (질병관리청 희귀질환 헬프라인)."
+   ],
+   "files": [
+    {
+     "name": "2026년도 희귀질환자 의료비 지원사업 소득재산기준 일람표.xlsx",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=214&no=0"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=214",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-214",
+   "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "kord:0604:213",
+   "source": "한국희귀·난치성질환연합회",
+   "board": "0604",
+   "board_name": "복지뉴스",
+   "title": "2026년도 희귀질환자 의료비 지원사업 대상질환",
+   "headline": "2026년도 희귀질환자 의료비 지원사업 대상질환",
+   "lead": "한국희귀·난치성질환연합회가 「2026년도 희귀질환자 의료비 지원사업 대상질환」 안내 자료를 올렸습니다.",
+   "kind": "info",
+   "kind_label": "정보",
+   "score": 4,
+   "hot": false,
+   "date": "2026-01-30",
+   "deadline": "",
+   "fields": {},
+   "tips": [
+    "희귀질환자 의료비 지원사업 대상 질환인지 먼저 확인하세요 (질병관리청 희귀질환 헬프라인)."
+   ],
+   "files": [
+    {
+     "name": "2026년도 희귀질환자 의료비 지원사업 대상질환.xlsx",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=213&no=0"
+    },
+    {
+     "name": "2026년도 희귀질환자 의료비 지원사업 대상질환.pdf",
+     "url": "https://www.kord.or.kr/bbs/download.php?bo_table=0604&wr_id=213&no=1"
+    }
+   ],
+   "url": "https://www.kord.or.kr/bbs/board.php?bo_table=0604&wr_id=213",
+   "tags": [
+    "info"
+   ],
+   "slug": "0604-213",
+   "collected": "2026-12-10T07:39:25+00:00"
   }
  ]
 }
