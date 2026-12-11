@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-10T07:39:25+00:00",
- "count": 21,
+ "updated": "2026-12-11T09:15:41+00:00",
+ "count": 22,
  "items": [
+  {
+   "id": "pmid:43164903",
+   "pmid": "43164903",
+   "title": "Clinical and Molecular Insights from Second-Line CDKN1C Sequencing in Methylation-Negative Beckwith-Wiedemann and Silver-Russell Syndromes.",
+   "journal": "Biochemical genetics",
+   "pubdate": "2026 Dec 10",
+   "date": "2026 Dec 10",
+   "authors": [
+    "Diler Z",
+    "Koc A",
+    "Ozyilmaz B",
+    "Kaya OO",
+    "Kirbiyik O",
+    "Ozmen SK",
+    "Akcan MB",
+    "Cinleti T"
+   ],
+   "korea": false,
+   "abstract": "CDKN1C variants account for a small proportion of Beckwith-Wiedemann syndrome and Silver-Russell syndrome cases that remain unexplained after first-line 11p15.5 methylation analysis. We investigated the contribution of CDKN1C sequencing in patients with clinical features of Beckwith-Wiedemann syndrome or Silver-Russell syndrome and normal results on methylation-specific multiplex ligation-dependent probe amplification testing. Forty-seven pediatric patients with clinically suspected Beckwith-Wiedemann syndrome (n = 22) or Silver-Russell syndrome (n = 25) and negative results on this first-line testing underwent targeted next-generation sequencing of CDKN1C, and variants were classified according to the American College of Medical Genetics and Genomics guidelines; parental segregation analysis was performed when parental samples were available. Two rare CDKN1C variants were identified among the 47 patients (2/47, 4.26%). A maternally inherited missense variant, NM_001122630.2:c.371 A > G (p.Gln124Arg), identified in a patient with Beckwith-Wiedemann syndrome, remained classified as a variant of uncertain significance, whereas a de novo missense variant, NM_001122630.2:c.803G > A (p.Arg268His), detected in a patient with Silver-Russell syndrome, was classified as likely pathogenic; this patient presented with genitourinary anomalies without adrenal insufficiency, consistent with the clinical overlap between Silver-Russell syndrome and IMAGe syndrome. These findings support the use of CDKN1C sequencing as a second-line molecular test in patients with suspected Beckwith-Wiedemann or Silver-Russell syndrome who remain negative after first-line methylation analysis; although pathogenic variants were uncommon, sequence analysis contributed to the molecular diagnosis of one patient and expanded the spectrum of CDKN1C variants observed in our population.",
+   "doi": "10.1007/s10528-026-11455-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164903/",
+   "tags": [
+    "11p15",
+    "bws"
+   ],
+   "collected": "2026-12-11T09:15:41+00:00"
+  },
   {
    "id": "pmid:43157831",
    "pmid": "43157831",
