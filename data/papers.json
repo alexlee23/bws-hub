@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-11T09:15:41+00:00",
- "count": 22,
+ "updated": "2026-12-13T07:35:08+00:00",
+ "count": 24,
  "items": [
+  {
+   "id": "pmid:43176487",
+   "pmid": "43176487",
+   "title": "CRISPR-Based Epigenome Editing: Tools, Properties, and Applications.",
+   "journal": "International journal of molecular sciences",
+   "pubdate": "2026 Dec 05",
+   "date": "2026 Dec 05",
+   "authors": [
+    "Wang X",
+    "Fei T"
+   ],
+   "korea": false,
+   "abstract": "Clustered regularly interspaced short palindromic repeats (CRISPR) systems have revolutionized programmable DNA targeting by enabling precise sequence-specific DNA cleavage. Nuclease-dead Cas9 (dCas9), deficient for DNA cutting but retaining RNA-guided DNA-binding properties, can be conjugated with versatile transcriptional and chromatin-modifying effectors to enable epigenetic editing-modulation of gene expression without inducing permanent edits to genomic DNA sequences. The current CRISPR epigenetic editing toolkit encompasses direct effector fusion constructs, scaffold-based effector recruitment systems, targeted DNA methylation and histone modification editors, minimized compact RNA-guided architectures, and multifunctional combinatorial regulatory circuits. The functional output of these epigenetic editors is governed not solely by target-site specificity but by a complex interplay of effector identity, recruitment topology, endogenous chromatin context, and effector dosage and perturbation duration. In this Review, we synthesize the continuously expanding repertoire of CRISPR-based epigenetic editing tools, dissect the core mechanistic and functional properties that dictate editing performance, and highlight their broad applications in basic and translational research.",
+   "doi": "10.3390/ijms272311049",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176487/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-13T07:35:08+00:00"
+  },
+  {
+   "id": "pmid:43173994",
+   "pmid": "43173994",
+   "title": "Targeted Editing of DNA Methylation: Advancing Epigenome Engineering for Crop Improvement.",
+   "journal": "Plants (Basel, Switzerland)",
+   "pubdate": "2026 Nov 23",
+   "date": "2026 Nov 23",
+   "authors": [
+    "Lezzhov AA",
+    "Atabekova AK",
+    "Chergintsev DA",
+    "Lazareva EA",
+    "Solovyev AG",
+    "Morozov SY"
+   ],
+   "korea": false,
+   "abstract": "Epigenetic modifications, including the methylation of cytosine residues in genomic DNA and histone modifications, constitute a component of the dynamic molecular mechanisms that control transposable element activity, rapidly modulate gene expression in response to environmental stress, and determine developmental transitions such as flowering time, leaf senescence, and fruit ripening. Plants can inherit epigenetic variations, exhibiting transgenerational memory. Stable alterations in the epigenetic status of genomic loci, termed epialleles, can be maintained through many generations. Epigenome engineering is aimed at the directed creation of stably inherited epialleles that determine desired plant traits. This review focuses on epigenome engineering based on the targeted manipulation of cytosine methylation in plant genomic DNA. Current views on the molecular mechanisms underlying the establishment and maintenance of DNA methylation are presented. Further, both non-targeted generation of epialleles and available tools for targeted editing of DNA methylation in plants are discussed. Advantages and constraints of the main approaches to targeted editing of DNA methylation in plants are considered. Finally, unresolved questions and future directions in the field are highlighted.",
+   "doi": "10.3390/plants15233664",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43173994/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-13T07:35:08+00:00"
+  },
   {
    "id": "pmid:43164903",
    "pmid": "43164903",
