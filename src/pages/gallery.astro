@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import { BACKGROUNDS } from '../site.config';
+import { url } from '../lib';
+---
+<Base title="배경 갤러리" description="사이트 배경을 마음에 드는 풍경 그림으로 바꿀 수 있는 앨범입니다.">
+  <section class="article wide gallery-page">
+    <h1>배경 갤러리</h1>
+    <p>
+      넓은 풍경 속을 걷는 작은 사람들을 담은 그림 앨범입니다. 밝은 색의 평면 풍경 일러스트를 좋아하는 마음으로,
+      이 사이트를 위해 <strong>새로 그린 그림</strong>들입니다. 그림을 누르면 크게 볼 수 있고,
+      <strong>‘이 그림을 배경으로’</strong>를 누르면 사이트 전체 배경이 바뀝니다.
+    </p>
+    <p class="gallery-hint">고른 배경은 지금 쓰는 브라우저에만 기억됩니다. 다른 방문자 화면은 바뀌지 않아요.</p>
+
+    <ul class="gallery-grid">
+      {BACKGROUNDS.map((bg, i) => (
+        <li>
+          <button class="gallery-item" type="button" data-id={bg.id} data-title={bg.title} data-desc={bg.desc} data-src={url(`bg/${bg.id}.svg`)}>
+            <img src={url(`bg/${bg.id}.svg`)} alt={bg.title} loading="lazy" width="400" height="250" />
+            <span class="gallery-cap">
+              <b>{bg.title}</b>
+              <small>{bg.desc}</small>
+            </span>
+            <span class="gallery-now" hidden>지금 배경</span>
+            {i === 0 && <span class="gallery-default">기본</span>}
+          </button>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <dialog class="modal gallery-modal" id="gallery-modal">
+    <button class="modal-close" type="button" data-close aria-label="닫기">✕</button>
+    <img id="gm-img" alt="" />
+    <div class="gm-body">
+      <h2 id="gm-title"></h2>
+      <p id="gm-desc"></p>
+      <div class="gm-actions">
+        <button class="btn-main" type="button" id="gm-use">이 그림을 배경으로</button>
+        <button class="btn-sub" type="button" id="gm-reset">기본 배경으로</button>
+        <span class="rec-msg" id="gm-msg" role="status"></span>
+      </div>
+    </div>
+  </dialog>
+
+  <script is:inline>
+    (function () {
+      var KEY = 'bws-bg';
+      var body = document.body;
+      var base = body.getAttribute('data-bg-base');
+      var modal = document.getElementById('gallery-modal');
+      var items = document.querySelectorAll('.gallery-item');
+      var current = items[0] && items[0].getAttribute('data-id');
+      var chosen = null;
+      function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+      function apply(id) {
+        body.style.setProperty('--bg-img', 'url(' + base + id + '.svg)');
+        var now = id;
+        items.forEach(function (el) {
+          el.querySelector('.gallery-now').hidden = el.getAttribute('data-id') !== now;
+          el.classList.toggle('is-now', el.getAttribute('data-id') === now);
+        });
+      }
+      apply(get() || current);
+      items.forEach(function (el) {
+        el.addEventListener('click', function () {
+          chosen = el.getAttribute('data-id');
+          document.getElementById('gm-img').src = el.getAttribute('data-src');
+          document.getElementById('gm-img').alt = el.getAttribute('data-title');
+          document.getElementById('gm-title').textContent = el.getAttribute('data-title');
+          document.getElementById('gm-desc').textContent = el.getAttribute('data-desc');
+          document.getElementById('gm-msg').textContent = '';
+          modal.showModal();
+        });
+      });
+      document.getElementById('gm-use').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, chosen); } catch (e) {}
+        apply(chosen);
+        document.getElementById('gm-msg').textContent = '배경을 바꿨어요. 다른 화면에서도 이 그림이 보입니다.';
+      });
+      document.getElementById('gm-reset').addEventListener('click', function () {
+        try { localStorage.removeItem(KEY); } catch (e) {}
+        apply(current);
+        document.getElementById('gm-msg').textContent = '기본 배경으로 돌렸어요.';
+      });
+      modal.querySelector('[data-close]').addEventListener('click', function () { modal.close(); });
+      modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });
+    })();
+  </script>
+</Base>

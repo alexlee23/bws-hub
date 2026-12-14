@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, ADSENSE, ALIASES } from '../site.config';
+import { SITE, ADSENSE, ALIASES, BACKGROUNDS } from '../site.config';
 import QnaPanel from '../components/QnaPanel.astro';
 import AdBanner from '../components/AdBanner.astro';
 import { url, CATEGORY } from '../lib';
@@ -63,7 +63,19 @@ const jsonLd = {
       ></script>
     )}
   </head>
-  <body style={`--bg-img:url(${url('bg-landscape.svg')})`}>
+  <body style={`--bg-img:url(${url(`bg/${BACKGROUNDS[0].id}.svg`)})`} data-bg-base={url('bg/')}>
+    <script is:inline>
+      // 방문자가 배경 갤러리에서 고른 그림이 있으면 그 그림으로 바꿉니다.
+      (function () {
+        try {
+          var id = localStorage.getItem('bws-bg');
+          if (id && /^[a-z0-9-]+$/.test(id)) {
+            var b = document.body;
+            b.style.setProperty('--bg-img', 'url(' + b.getAttribute('data-bg-base') + id + '.svg)');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <header class="site-header">
       <div class="header-row">
         <a class="brand" href={url()}>
@@ -92,6 +104,7 @@ const jsonLd = {
         <a class="tab" href={url('record/')} aria-current={path.includes('/record') ? 'page' : undefined}>기록표</a>
         <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
         <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
+        <a class="tab" href={url('gallery/')} aria-current={path.includes('/gallery') ? 'page' : undefined}>배경 갤러리</a>
         <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
       </nav>
     </header>
@@ -114,6 +127,7 @@ const jsonLd = {
             <a href={url('record/')}>우리 아이 기록표</a>
             <a href={url('guestbook/')}>방명록</a>
             <a href={url('names/')}>병명 표기 안내</a>
+            <a href={url('gallery/')}>배경 갤러리</a>
             <a href={url('about/')}>사이트 소개</a>
             <a href={url('privacy/')}>개인정보처리방침</a>
             <a href="https://github.com/alexlee23/bws-hub" target="_blank" rel="noopener">GitHub 저장소</a>
