@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { GUESTBOOK } from '../site.config';
+import { url } from '../lib';
 const ready = GUESTBOOK.url.startsWith('http') && GUESTBOOK.anonKey.length > 20;
 ---
 
@@ -64,7 +65,7 @@ const ready = GUESTBOOK.url.startsWith('http') && GUESTBOOK.anonKey.length > 20;
 
     <p class="rec-foot">
       남겨 주신 글은 이 사이트의 데이터베이스에 저장되며, 비밀번호는 복원할 수 없는 형태(해시)로만 보관됩니다.
-      다른 분에게 피해가 되는 글, 광고, 개인정보가 담긴 글은 운영자가 지울 수 있습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>을 봐 주세요.
+      다른 분에게 피해가 되는 글, 광고, 개인정보가 담긴 글은 운영자가 지울 수 있습니다. 자세한 내용은 <a href={url('privacy/')}>개인정보처리방침</a>을 봐 주세요.
     </p>
   </article>
 </Base>
