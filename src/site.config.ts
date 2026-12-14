@@ -50,3 +50,16 @@ export const GUESTBOOK = {
   url: 'https://vouoxklaxtgnbuprrfsb.supabase.co',
   anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZvdW94a2xheHRnbmJ1cHJyZnNiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4MzM2MDUsImV4cCI6MjExMjQwOTYwNX0.wNS20VDUgKHi133FJrTbPpuHbD_hisO2zvFrGkwAszY',
 };
+
+// 배경 갤러리(/gallery/): 이 사이트를 위해 새로 그린 풍경 그림들. 파일은 public/bg/ 에 있습니다.
+// 맨 앞 그림이 기본 배경입니다. 방문자가 고른 그림은 그 사람 브라우저에만 기억됩니다.
+export const BACKGROUNDS = [
+  { id: 'hills', title: '초록 언덕 산책', desc: '연이 날고, 아빠와 아이가 손잡고 오솔길을 걷는 맑은 날.' },
+  { id: 'sea', title: '파도 위의 서퍼들', desc: '푸른 파도를 타는 작은 서퍼들과 모래사장의 가족.' },
+  { id: 'snow', title: '눈 덮인 산', desc: '하얀 산비탈에 굽이굽이 길을 내는 작은 스키어들.' },
+  { id: 'canola', title: '노란 꽃밭 자전거', desc: '끝없이 펼쳐진 노란 꽃밭 사이 길을 달리는 자전거.' },
+  { id: 'dunes', title: '노을 진 모래 언덕', desc: '큰 해가 지는 모래 언덕을 줄지어 오르는 사람들.' },
+  { id: 'camp', title: '호숫가 별빛 캠핑', desc: '보랏빛 하늘 아래 텐트와 모닥불, 둘러앉은 가족.' },
+  { id: 'autumn', title: '단풍 숲길', desc: '알록달록한 나무 사이로 우산을 같이 쓰고 걷는 길.' },
+  { id: 'picnic', title: '큰 나무 아래 소풍', desc: '커다란 나무 그늘 아래 돗자리, 언덕에서 연 날리는 아이.' },
+] as const;
