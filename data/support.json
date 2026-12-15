@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-15T23:13:06+00:00",
- "count": 33,
+ "updated": "2026-12-15T23:21:05+00:00",
+ "count": 48,
  "items": [
+  {
+   "id": "soaam:176931344",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "학교복귀지원프로그램 2027 먼저만나는 학교 모집안내",
+   "headline": "학교복귀지원프로그램 2027 먼저만나는 학교 모집안내",
+   "lead": "한국백혈병소아암협회가 「학교복귀지원프로그램 2027 먼저만나는 학교 모집안내」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 3,
+   "hot": false,
+   "date": "2026-12-14",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176931344",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-176931344",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
+   "id": "soaam:176890677",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2027학년도 1학기 경희사이버대학교 신·편입생 장학지원사업 안내",
+   "headline": "2027학년도 1학기 경희사이버대학교 신·편입생 장학지원사업 안내",
+   "lead": "한국백혈병소아암협회가 「2027학년도 1학기 경희사이버대학교 신·편입생 장학지원사업 안내」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 7,
+   "hot": true,
+   "date": "2026-12-09",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176890677",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-176890677",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
+   "id": "soaam:176905067",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "엠스테이지 2026년 12월 공연 선정 안내",
+   "headline": "엠스테이지 2026년 12월 공연 선정 안내",
+   "lead": "한국백혈병소아암협회가 「엠스테이지 2026년 12월 공연 선정 안내」 선정 결과를 발표했습니다.",
+   "kind": "result",
+   "kind_label": "선정 결과",
+   "score": 3,
+   "hot": false,
+   "date": "2026-12-09",
+   "deadline": "",
+   "fields": {},
+   "tips": [
+    "신청하셨다면 원문 첨부파일에서 선정 명단과 이후 절차를 확인하세요."
+   ],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176905067",
+   "tags": [
+    "result"
+   ],
+   "slug": "soaam-176905067",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
+   "id": "soaam:176271232",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "소아암 사별가족 모임 '온기'에 초대합니다",
+   "headline": "소아암 사별가족 모임 '온기'에 초대합니다",
+   "lead": "한국백혈병소아암협회가 「소아암 사별가족 모임 '온기'에 초대합니다」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 7,
+   "hot": true,
+   "date": "2026-12-04",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176271232",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-176271232",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
   {
    "id": "kord:0601:1724",
    "source": "한국희귀·난치성질환연합회",
@@ -27,6 +129,31 @@
    ],
    "collected": "2026-12-08T00:52:42+00:00",
    "slug": "0601-1724"
+  },
+  {
+   "id": "soaam:176126274",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "[~12/13] 2026년 소아암 경험자 자조모임 캔서캔프로젝트_12월 월간캔서캔 \"올해도 참 잘했다, 우리!\" 모집안내",
+   "headline": "2026년 소아암 경험자 자조모임 캔서캔프로젝트_12월 월간캔서캔 \"올해도 참 잘했다, 우리!\" 모집안내",
+   "lead": "한국백혈병소아암협회가 「2026년 소아암 경험자 자조모임 캔서캔프로젝트_12월 월간캔서캔 \"올해도 참 잘했다, 우리!\" 모집안내」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176126274",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-176126274",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0604:226",
@@ -56,6 +183,31 @@
    ],
    "slug": "0604-226",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "soaam:176266876",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "[마감] 엠스테이지 2026년 12월 공연 신청 안내",
+   "headline": "엠스테이지 2026년 12월 공연 신청 안내",
+   "lead": "한국백혈병소아암협회가 「엠스테이지 2026년 12월 공연 신청 안내」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 3,
+   "hot": false,
+   "date": "2026-12-02",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=176266876",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-176266876",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "soaam:176126820",
@@ -250,6 +402,33 @@
    "slug": "0601-1721"
   },
   {
+   "id": "soaam:175619348",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "엠스테이지 2026년 11월 공연 선정 안내",
+   "headline": "엠스테이지 2026년 11월 공연 선정 안내",
+   "lead": "한국백혈병소아암협회가 「엠스테이지 2026년 11월 공연 선정 안내」 선정 결과를 발표했습니다.",
+   "kind": "result",
+   "kind_label": "선정 결과",
+   "score": 3,
+   "hot": false,
+   "date": "2026-11-13",
+   "deadline": "",
+   "fields": {},
+   "tips": [
+    "신청하셨다면 원문 첨부파일에서 선정 명단과 이후 절차를 확인하세요."
+   ],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=175619348",
+   "tags": [
+    "result"
+   ],
+   "slug": "soaam-175619348",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
    "id": "kord:0605:11852",
    "source": "한국희귀·난치성질환연합회",
    "board": "0605",
@@ -334,6 +513,31 @@
    ],
    "collected": "2026-12-08T00:52:42+00:00",
    "slug": "0601-1720"
+  },
+  {
+   "id": "soaam:97550248",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "소아청소년암 경험자와 가족을 위한 자기돌봄전문상담 프로그램 참여자 모집 안내 (상시)",
+   "headline": "소아청소년암 경험자와 가족을 위한 자기돌봄전문상담 프로그램 참여자 모집 안내 (상시)",
+   "lead": "한국백혈병소아암협회가 「소아청소년암 경험자와 가족을 위한 자기돌봄전문상담 프로그램 참여자 모집 안내 (상시)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-11-05",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=97550248",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-97550248",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0601:1719",
@@ -431,6 +635,31 @@
    "collected": "2026-12-09T03:46:29+00:00"
   },
   {
+   "id": "soaam:171502296",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "전문의 건강상담 신청 안내 (상시)",
+   "headline": "전문의 건강상담 신청 안내 (상시)",
+   "lead": "한국백혈병소아암협회가 「전문의 건강상담 신청 안내 (상시)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-10-23",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=171502296",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-171502296",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
    "id": "kord:0601:1715",
    "source": "한국희귀·난치성질환연합회",
    "board": "0601",
@@ -456,6 +685,31 @@
    ],
    "slug": "0601-1715",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "soaam:175222771",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2026 하반기 전문발달치료 추가모집안내(음악, 미술)",
+   "headline": "2026 하반기 전문발달치료 추가모집안내(음악, 미술)",
+   "lead": "한국백혈병소아암협회가 「2026 하반기 전문발달치료 추가모집안내(음악, 미술)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 3,
+   "hot": false,
+   "date": "2026-10-22",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=175222771",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-175222771",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0601:1714",
@@ -582,6 +836,31 @@
    ],
    "slug": "0601-1713",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "soaam:174997193",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "[초대장] 소아암 서바이버 청년자립 팝업스토어 「괜찮아」💌",
+   "headline": "소아암 서바이버 청년자립 팝업스토어 「괜찮아」💌",
+   "lead": "한국백혈병소아암협회가 「소아암 서바이버 청년자립 팝업스토어 「괜찮아」💌」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 7,
+   "hot": true,
+   "date": "2026-10-07",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=174997193",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-174997193",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0601:1712",
@@ -746,6 +1025,31 @@
    "collected": "2026-12-09T03:46:29+00:00"
   },
   {
+   "id": "soaam:169574376",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2026년 휠체어 / 재활보장구 지원사업 신청 안내 (상시)",
+   "headline": "2026년 휠체어 / 재활보장구 지원사업 신청 안내 (상시)",
+   "lead": "한국백혈병소아암협회가 「2026년 휠체어 / 재활보장구 지원사업 신청 안내 (상시)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-09-22",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=169574376",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-169574376",
+   "collected": "2026-12-15T23:21:05+00:00"
+  },
+  {
    "id": "kord:0604:222",
    "source": "한국희귀·난치성질환연합회",
    "board": "0604",
@@ -855,6 +1159,31 @@
    ],
    "slug": "0604-220",
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "soaam:173259689",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2026년 대한적십자사 헌혈기부권사업(치료비 지원사업) 안내(상시)",
+   "headline": "2026년 대한적십자사 헌혈기부권사업(치료비 지원사업) 안내(상시)",
+   "lead": "한국백혈병소아암협회가 「2026년 대한적십자사 헌혈기부권사업(치료비 지원사업) 안내(상시)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 3,
+   "hot": false,
+   "date": "2026-05-18",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=173259689",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-173259689",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0604:219",
@@ -990,6 +1319,31 @@
    ],
    "slug": "0604-216",
    "collected": "2026-12-10T07:39:25+00:00"
+  },
+  {
+   "id": "soaam:170144479",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2026년 캔서캔프로젝트 소아암 경험자 자조모임 상시모집",
+   "headline": "2026년 캔서캔프로젝트 소아암 경험자 자조모임 상시모집",
+   "lead": "한국백혈병소아암협회가 「2026년 캔서캔프로젝트 소아암 경험자 자조모임 상시모집」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-03-13",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=170144479",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-170144479",
+   "collected": "2026-12-15T23:21:05+00:00"
   },
   {
    "id": "kord:0604:215",
@@ -1182,6 +1536,31 @@
    ],
    "slug": "soaam-18048530",
    "collected": "2026-12-15T23:13:06+00:00"
+  },
+  {
+   "id": "soaam:18048529",
+   "source": "한국백혈병소아암협회",
+   "source_key": "soaam",
+   "board": "notice",
+   "board_name": "공지사항",
+   "title": "2026년 핑크에이지와 함께하는 패션가발 지원사업 안내 (상시)",
+   "headline": "2026년 핑크에이지와 함께하는 패션가발 지원사업 안내 (상시)",
+   "lead": "한국백혈병소아암협회가 「2026년 핑크에이지와 함께하는 패션가발 지원사업 안내 (상시)」 신청을 받고 있습니다.",
+   "kind": "apply",
+   "kind_label": "신청·모집",
+   "score": 5,
+   "hot": true,
+   "date": "2026-01-22",
+   "deadline": "",
+   "fields": {},
+   "tips": [],
+   "files": [],
+   "url": "https://childhoodcancer.or.kr/notice/?bmode=view&idx=18048529",
+   "tags": [
+    "apply"
+   ],
+   "slug": "soaam-18048529",
+   "collected": "2026-12-15T23:21:05+00:00"
   }
  ]
 }
