@@ -178,8 +178,11 @@ def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
         try:
             page = fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace")
             if not parse_detail(page)[0]:  # 본문을 못 찾으면 저장하지 않고 다음 날 다시 시도
-                i = page.find("board_txt_area")
-                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함: " + re.sub(r"\s+", " ", page[max(0, i - 200):i + 300]))
+                i = page.rfind("board_txt_area")
+                j = page.find(r["title"][:12])
+                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함 ({len(page)}자): "
+                              + re.sub(r"\s+", " ", page[max(0, i - 300):i + 300]) + " ||제목 위치|| "
+                              + re.sub(r"\s+", " ", page[max(0, j - 300):j + 600]))
                 continue
             item = build(r, page)
         except Exception as e:
