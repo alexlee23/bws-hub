@@ -178,11 +178,12 @@ def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
         try:
             page = fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace")
             if not parse_detail(page)[0]:  # 본문을 못 찾으면 저장하지 않고 다음 날 다시 시도
-                i = page.rfind("board_txt_area")
-                j = page.find(r["title"][:12])
-                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함 ({len(page)}자): "
-                              + re.sub(r"\s+", " ", page[max(0, i - 300):i + 300]) + " ||제목 위치|| "
-                              + re.sub(r"\s+", " ", page[max(0, j - 300):j + 600]))
+                dm = re.search(r'name="description" content="([^"]{0,40})', page)
+                key = dm.group(1)[:15] if dm else "@@"
+                hits = [m.start() for m in re.finditer(re.escape(key), page)][:6]
+                ctx = " ||| ".join(re.sub(r"\s+", " ", page[max(0, h - 400):h + 200]) for h in hits[1:4])
+                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함 ({len(page)}자, fr-view {page.count('fr-view')}, "
+                              f"board_view {page.count('board_view')}, 본문 시작 {len(hits)}곳): {ctx}")
                 continue
             item = build(r, page)
         except Exception as e:
