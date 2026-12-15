@@ -28,11 +28,11 @@ const { item: s } = Astro.props as { item: SupportItem };
     )}
     {s.files.length > 0 && (
       <div class="sources">
-        <strong>첨부파일 (원문 사이트)</strong>
+        <strong>첨부파일·신청 링크 (원문 사이트)</strong>
         <ul>{s.files.map((f) => <li><a href={f.url} target="_blank" rel="noopener">{f.name}</a></li>)}</ul>
       </div>
     )}
-    <p><a class="origin" href={s.url} target="_blank" rel="noopener">원문 공고 보기 (한국희귀·난치성질환연합회) →</a></p>
+    <p><a class="origin" href={s.url} target="_blank" rel="noopener">원문 공고 보기 ({s.source}) →</a></p>
     <p class="meta">이 글은 원문 공고의 핵심 항목을 자동으로 요약한 것입니다. 자격·서류·마감은 반드시 원문에서 확인하세요.</p>
   </article>
 </Base>

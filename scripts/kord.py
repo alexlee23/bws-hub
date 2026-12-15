@@ -105,6 +105,11 @@ def parse_detail(page):
     return lines, files, (dt.group(1) if dt else "")
 
 
+def _is_label(line):
+    head = re.sub(r"^[\s\d.)①-⑩▪•·\-*※]+", "", line)
+    return any(head.startswith(n) for _, names in FIELDS for n in names) or len(head) <= 8
+
+
 def extract_fields(lines):
     """'3. 참여 대상: …', '▪ 신청기간 : …' 같은 줄에서 항목 값을 뽑는다."""
     found = {}
@@ -118,6 +123,10 @@ def extract_fields(lines):
                     val = head[len(n):].lstrip(" :：").strip()
                     if not val and i + 1 < len(lines):  # '6. 신청 방법' 다음 줄에 값이 있는 경우
                         val = re.sub(r"^[\s\d.)①-⑩▪•·\-*]+", "", lines[i + 1]).strip()
+                        nxt = lines[i + 2] if i + 2 < len(lines) else ""
+                        # 값이 두 줄로 나뉜 경우 ('…받은 자 중' / '최근 1년 이내…') 이어 붙인다
+                        if nxt and not re.match(r"^[\s\d.)①-⑩▪•·\-*※]", nxt) and not _is_label(nxt) and len(val) < 80:
+                            val = f"{val} {nxt}"
                     if val:
                         found[label] = val[:160]
                     break
@@ -201,6 +210,7 @@ def build(item, detail_page):
     return {
         "id": f"kord:{item['board']}:{item['wr_id']}",
         "source": "한국희귀·난치성질환연합회",
+        "source_key": "kord",
         "board": item["board"],
         "board_name": dict((b, n) for b, n, _ in BOARDS).get(item["board"], ""),
         "title": item["title"],

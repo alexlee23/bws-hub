@@ -2,16 +2,22 @@
 import Base from '../../layouts/Base.astro';
 import SupportCard from '../../components/SupportCard.astro';
 import DdayScript from '../../components/DdayScript.astro';
-import { SUPPORT } from '../../lib';
+import { SUPPORT, SUPPORT_SOURCES } from '../../lib';
 ---
-<Base title="지원·행사 소식" description="한국희귀·난치성질환연합회의 의료비·생계비 지원, 행사, 설문, 제도 변화 공고를 BWS 가족 눈높이로 정리합니다.">
+<Base title="지원·행사 소식" description="한국희귀·난치성질환연합회와 한국백혈병소아암협회의 의료비 지원, 입원키트, 행사, 설문, 제도 변화 공고를 BWS 가족 눈높이로 정리합니다.">
   <article class="article wide">
     <h1>BWS 가족을 위한 지원·행사 소식</h1>
     <p>
-      <a href="https://www.kord.or.kr/bbs/board.php?bo_table=0601" target="_blank" rel="noopener">한국희귀·난치성질환연합회</a>
-      공지사항·복지뉴스·유관기관소식에서 의료비·생계비 지원, 가족 행사, 설문, 제도 변화 공고만 매일 골라 요약합니다.
+      <a href={SUPPORT_SOURCES.kord.home} target="_blank" rel="noopener">한국희귀·난치성질환연합회</a>와
+      <a href={SUPPORT_SOURCES.soaam.home} target="_blank" rel="noopener">한국백혈병소아암협회</a>{' '}
+      공지에서 의료비 지원, 입원키트·가발 같은 물품 지원, 가족 행사, 설문, 제도 변화 공고만 매일 골라 요약합니다.
       운영 공지(기부금 영수증, 선거 등)는 뺍니다. 자격·서류·마감은 꼭 원문에서 확인하세요.
     </p>
+    <p class="meta">백혈병소아암협회 지원은 대부분 소아암·희귀혈액질환 진단을 받은 아이가 대상입니다. BWS 아이가 윌름스 종양·간모세포종 등을 진단받았다면 해당될 수 있어요.</p>
+    <div class="filters" id="source-filters">
+      <button data-s="all" class="on">모든 단체</button>
+      {Object.entries(SUPPORT_SOURCES).map(([k, v]) => <button data-s={k}>{v.short}</button>)}
+    </div>
     <div class="filters" id="support-filters">
       <button data-f="all" class="on">전체</button>
       <button data-f="open">신청 가능</button>
@@ -33,10 +39,22 @@ import { SUPPORT } from '../../lib';
     result: (c) => c.dataset.kind === 'result',
     policy: (c) => ['policy', 'survey', 'info'].includes(c.dataset.kind || ''),
   };
+  let kind = 'all';
+  let source = 'all';
+  const apply = () =>
+    cards.forEach((c) => (c.hidden = !show[kind](c) || (source !== 'all' && c.dataset.source !== source)));
   document.querySelectorAll<HTMLButtonElement>('#support-filters button').forEach((b) =>
     b.addEventListener('click', () => {
       document.querySelectorAll('#support-filters button').forEach((x) => x.classList.toggle('on', x === b));
-      cards.forEach((c) => (c.hidden = !show[b.dataset.f || 'all'](c)));
+      kind = b.dataset.f || 'all';
+      apply();
+    }),
+  );
+  document.querySelectorAll<HTMLButtonElement>('#source-filters button').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.querySelectorAll('#source-filters button').forEach((x) => x.classList.toggle('on', x === b));
+      source = b.dataset.s || 'all';
+      apply();
     }),
   );
 </script>
