@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<!-- 11p15 Lab 배경 갤러리: 새벽 하늘 색면 (이 사이트를 위해 새로 그린 색면 그림) -->
+<defs>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="3" seed="4" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="24" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="11"/>
+</filter>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="9"/><feColorMatrix values="0 0 0 0 0.2  0 0 0 0 0.1  0 0 0 0 0.05  0 0 0 0.09 0"/></filter>
+<radialGradient id="g" cx="0.5" cy="0.45" r="0.7"><stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1600" height="1000" fill="#f4d9c6"/>
+<rect width="1600" height="1000" fill="url(#g)"/>
+<rect x="130" y="90" width="1340" height="300" rx="18" fill="#f7b7a3" opacity="0.9" filter="url(#soft)"/><rect x="130" y="420" width="1340" height="170" rx="18" fill="#fbe7b5" opacity="0.95" filter="url(#soft)"/><rect x="130" y="620" width="1340" height="290" rx="18" fill="#a9cfd8" opacity="0.9" filter="url(#soft)"/>
+<rect width="1600" height="1000" filter="url(#grain)"/>
+</svg>
