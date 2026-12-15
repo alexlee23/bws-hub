@@ -150,9 +150,13 @@ def build(row, detail_page):
 def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
     out, errors = [], []
     try:
-        rows = parse_list(fetch(BOARD_URL).decode("utf-8", "replace"))
+        page = fetch(BOARD_URL).decode("utf-8", "replace")
+        rows = parse_list(page)
     except Exception as e:
         return [], [f"{SOURCE}: {e}"]
+    print(f"{SOURCE} 목록 {len(rows)}건")
+    if not rows:  # 사이트 모양이 바뀌었을 때 알아챌 수 있게
+        return [], [f"{SOURCE}: 목록을 읽지 못함 (페이지 {len(page)}자, li_body {page.count('li_body')}개, idx= {page.count('idx=')}개)"]
     for r in rows:
         rid = f"soaam:{r['idx']}"
         if (rid in known_ids or any(w in r["title"] for w in EXCLUDE) or r["category"] in SKIP_CATEGORIES
