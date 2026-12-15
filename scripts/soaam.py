@@ -28,24 +28,33 @@ def _clean(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
 
 
-ROW = re.compile(r'<ul class="li_body[^"]*">(.*?)</ul>', re.S)
+ROW = re.compile(r'<ul\b[^>]*\bclass="li_body[^"]*"[^>]*>(.*?)</ul>', re.S)
+# 브라우저가 다시 쓴 HTML 과 서버 원본은 속성 순서가 다를 수 있어 순서에 기대지 않는다
+TITLE_A = re.compile(r'<a\b([^>]*\bclass="[^"]*list_text_title[^"]*"[^>]*)>(.*?)</a>', re.S)
+HREF_IDX = re.compile(r'href="[^"]*?idx=(\d+)')
+CATEGORY = re.compile(r'<li\b[^>]*\bclass="category[^"]*"[^>]*>.*?<em\b[^>]*>(.*?)</em>', re.S)
+TIME = re.compile(r'<li\b[^>]*\bclass="time"[^>]*>(.*?)</li>', re.S)
+READ = re.compile(r'<li\b[^>]*\bclass="read"[^>]*>(.*?)</li>', re.S)
 
 
 def parse_list(page):
     out = []
     for row in ROW.findall(page):
-        m = re.search(r'class="list_text_title[^"]*" href="([^"]*idx=(\d+)[^"]*)"[^>]*>(.*?)</a>', row, re.S)
-        if not m:
+        m = TITLE_A.search(row)
+        idx = HREF_IDX.search(m.group(1)) if m else None
+        if not idx:
             continue
-        cat = re.search(r'<li class="category[^"]*">.*?<em[^>]*>(.*?)</em>', row, re.S)
-        t = re.search(r'<li class="time" title="([\d\- :]+)"', row)
-        v = re.search(r'<li class="read"[^>]*>.*?</span>\s*(\d+)', row, re.S)
+        cat = CATEGORY.search(row)
+        t = TIME.search(row)
+        tt = re.search(r'title="([\d\- :]+)"', t.group(0)) if t else None
+        d = re.search(r"\d{4}-\d{2}-\d{2}", (tt.group(1) if tt else "") or (_clean(t.group(1)) if t else ""))
+        v = re.findall(r"\d+", _clean(READ.search(row).group(1))) if READ.search(row) else []
         out.append({
-            "idx": m.group(2),
-            "title": _clean(m.group(3)),
+            "idx": idx.group(1),
+            "title": _clean(m.group(2)),
             "category": _clean(cat.group(1)) if cat else "",
-            "date": t.group(1)[:10] if t else "",
-            "views": int(v.group(1)) if v else 0,
+            "date": d.group(0) if d else "",
+            "views": int(v[-1]) if v else 0,
         })
     return out
 
@@ -64,7 +73,8 @@ def _inner_div(page, start_tag):
 
 
 def parse_detail(page):
-    body = _inner_div(page, '<div class="board_txt_area fr-view">')
+    m = re.search(r'<div\b[^>]*\bclass="board_txt_area[^"]*"[^>]*>', page)
+    body = _inner_div(page, m.group(0)) if m else ""
     links = [(html.unescape(u), _clean(t)) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)]
     body = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</tr>|</h\d>", "\n", body)
     lines = [_clean(x) for x in body.split("\n")]
@@ -156,7 +166,8 @@ def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
         return [], [f"{SOURCE}: {e}"]
     print(f"{SOURCE} 목록 {len(rows)}건")
     if not rows:  # 사이트 모양이 바뀌었을 때 알아챌 수 있게
-        return [], [f"{SOURCE}: 목록을 읽지 못함 (페이지 {len(page)}자, li_body {page.count('li_body')}개, idx= {page.count('idx=')}개)"]
+        return [], [f"{SOURCE}: 목록을 읽지 못함 (페이지 {len(page)}자, li_body {page.count('li_body')}개, idx= {page.count('idx=')}개): "
+                    + re.sub(r"\s+", " ", page[page.find("li_body"):page.find("li_body") + 1200])]
     for r in rows:
         rid = f"soaam:{r['idx']}"
         if (rid in known_ids or any(w in r["title"] for w in EXCLUDE) or r["category"] in SKIP_CATEGORIES
