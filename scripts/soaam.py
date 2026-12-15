@@ -75,6 +75,19 @@ def _inner_div(page, start_tag):
 def parse_detail(page):
     m = re.search(r'<div\b[^>]*\bclass="[^"]*\bboard_txt_area\b[^"]*"[^>]*>', page)
     body = _inner_div(page, m.group(0)) if m else ""
+    if not _clean(body):
+        # 서버가 주는 원본 HTML 에는 본문이 없고(브라우저에서 그림), 대신 description 메타에 본문 글이 통째로 들어 있다
+        dm = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', page)
+        if dm:
+            txt = html.unescape(dm.group(1))
+            txt = re.sub(r"\s*([∎■□◆◇●○◎▶►※]|[①-⑩]|(?<=\s)-\s)", r"\n\1", txt)
+            forms = []
+            for u in re.findall(r'https://(?:docs\.google\.com/forms|forms\.gle|naver\.me|form\.naver\.com)[^"\'\s<>\\]+', page):
+                u = html.unescape(u)
+                if u not in forms:
+                    forms.append(u)
+            files = [{"name": "신청 링크" if len(forms) == 1 else f"신청 링크 {i + 1}", "url": u} for i, u in enumerate(forms[:3])]
+            return [x.strip() for x in txt.split("\n") if x.strip()], files
     links = [(html.unescape(u), _clean(t)) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)]
     body = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</tr>|</h\d>", "\n", body)
     lines = [_clean(x) for x in body.split("\n")]
@@ -178,12 +191,7 @@ def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
         try:
             page = fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace")
             if not parse_detail(page)[0]:  # 본문을 못 찾으면 저장하지 않고 다음 날 다시 시도
-                dm = re.search(r'name="description" content="([^"]{0,40})', page)
-                key = dm.group(1)[:15] if dm else "@@"
-                hits = [m.start() for m in re.finditer(re.escape(key), page)][:6]
-                ctx = " ||| ".join(re.sub(r"\s+", " ", page[max(0, h - 400):h + 200]) for h in hits[1:4])
-                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함 ({len(page)}자, fr-view {page.count('fr-view')}, "
-                              f"board_view {page.count('board_view')}, 본문 시작 {len(hits)}곳): {ctx}")
+                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함 (페이지 {len(page)}자)")
                 continue
             item = build(r, page)
         except Exception as e:

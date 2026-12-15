@@ -43,9 +43,9 @@ BWS_WORDS = ("벡위드", "베크위드", "베크위트", "벡위트", "beckwith
 
 # 본문에서 뽑아 게시글 표에 보여줄 항목 (표시 이름, 찾을 이름들)
 FIELDS = [
-    ("대상", ("신청대상", "신청 대상", "참여 대상", "참여대상", "지원대상", "지원 대상", "모집대상", "모집 대상", "조사대상", "조사 대상", "대상")),
+    ("대상", ("신청대상", "신청 대상", "참여 대상", "참여대상", "지원 대상자", "지원대상", "지원 대상", "모집대상", "모집 대상", "조사대상", "조사 대상", "대상")),
     ("지원 내용", ("지원내역", "지원 내역", "지원내용", "지원 내용", "지원금액", "혜택", "주요 조사내용")),
-    ("일시", ("일시", "행사일시", "일정")),
+    ("일시", ("일시", "행사일시", "진행일정", "진행 일정", "일정")),
     ("장소", ("장소",)),
     ("신청 기간", ("신청기간", "신청 기간", "접수기간", "접수 기간", "모집기간", "모집 기간", "조사기간", "조사 기간", "공모기간")),
     ("지원 기간", ("지원기간", "지원 기간")),
@@ -106,7 +106,7 @@ def parse_detail(page):
 
 
 def _is_label(line):
-    head = re.sub(r"^[\s\d.)①-⑩▪•·\-*※]+", "", line)
+    head = re.sub(r"^[\s\d.)①-⑩▪•·∎■□◆◇●○◎▶►\-*※]+", "", line)
     return any(head.startswith(n) for _, names in FIELDS for n in names) or len(head) <= 8
 
 
@@ -114,7 +114,7 @@ def extract_fields(lines):
     """'3. 참여 대상: …', '▪ 신청기간 : …' 같은 줄에서 항목 값을 뽑는다."""
     found = {}
     for i, line in enumerate(lines):
-        head = re.sub(r"^[\s\d.)①-⑩▪•·\-*※]+", "", line)
+        head = re.sub(r"^[\s\d.)①-⑩▪•·∎■□◆◇●○◎▶►\-*※]+", "", line)
         for label, names in FIELDS:
             if label in found:
                 continue
@@ -122,10 +122,10 @@ def extract_fields(lines):
                 if head.startswith(n):
                     val = head[len(n):].lstrip(" :：").strip()
                     if not val and i + 1 < len(lines):  # '6. 신청 방법' 다음 줄에 값이 있는 경우
-                        val = re.sub(r"^[\s\d.)①-⑩▪•·\-*]+", "", lines[i + 1]).strip()
+                        val = re.sub(r"^[\s\d.)①-⑩▪•·∎■□◆◇●○◎▶►\-*]+", "", lines[i + 1]).strip()
                         nxt = lines[i + 2] if i + 2 < len(lines) else ""
                         # 값이 두 줄로 나뉜 경우 ('…받은 자 중' / '최근 1년 이내…') 이어 붙인다
-                        if nxt and not re.match(r"^[\s\d.)①-⑩▪•·\-*※]", nxt) and not _is_label(nxt) and len(val) < 80:
+                        if nxt and not re.match(r"^[\s\d.)①-⑩▪•·∎■□◆◇●○◎▶►\-*※]", nxt) and not _is_label(nxt) and len(val) < 80:
                             val = f"{val} {nxt}"
                     if val:
                         found[label] = val[:160]
