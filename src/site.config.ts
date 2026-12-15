@@ -62,4 +62,6 @@ export const BACKGROUNDS = [
   { id: 'camp', title: '호숫가 별빛 캠핑', desc: '보랏빛 하늘 아래 텐트와 모닥불, 둘러앉은 가족.' },
   { id: 'autumn', title: '단풍 숲길', desc: '알록달록한 나무 사이로 우산을 같이 쓰고 걷는 길.' },
   { id: 'picnic', title: '큰 나무 아래 소풍', desc: '커다란 나무 그늘 아래 돗자리, 언덕에서 연 날리는 아이.' },
+  { id: 'field-sunrise', title: '해돋이 색면', desc: '노랑·살구·다홍 색이 번지듯 쌓인, 아침 햇살처럼 따뜻한 추상 그림.' },
+  { id: 'field-dawn', title: '새벽 하늘 색면', desc: '분홍·연노랑·하늘색이 부드럽게 겹친, 고요한 새벽 같은 추상 그림.' },
 ] as const;
