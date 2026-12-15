@@ -1,7 +1,59 @@
 {
- "updated": "2026-12-13T07:35:08+00:00",
- "count": 24,
+ "updated": "2026-12-15T13:57:42+00:00",
+ "count": 26,
  "items": [
+  {
+   "id": "pmid:43181872",
+   "pmid": "43181872",
+   "title": "Disseminated Embryonal Rhabdomyosarcoma With a Somatic HRAS Gain-of-Function Mutation in a Neonate With Beckwith-Wiedemann Syndrome due to Imprinting Center 2 Loss of Methylation.",
+   "journal": "American journal of medical genetics. Part A",
+   "pubdate": "2026 Dec 13",
+   "date": "2026 Dec 13",
+   "authors": [
+    "Puska M",
+    "Finlayson SG",
+    "Kroll-Wheeler L",
+    "Rudzinski E",
+    "Ozog S",
+    "Hurt Z",
+    "Kolarova T",
+    "Scott AA",
+    "Adam MP",
+    "Wenger TL",
+    "et al."
+   ],
+   "korea": false,
+   "abstract": "Beckwith-Wiedemann syndrome (or Beckwith-Wiedemann spectrum, BWSp; OMIM 130650) is a genetic overgrowth disorder caused by genetic imprinting defects on chromosome 11p15. BWSp carries an associated tumor risk (especially tumors of embryonal origin), which varies from 2.6% to 28.1% depending on molecular mechanism. Tumor surveillance screening protocols focus primarily on the most common tumors, Wilms tumor and hepatoblastoma, both of which have documented mortality benefit from early detection. Other cancers less commonly associated with BWSp, including rhabdomyosarcoma (RMS), do not have recommended screening protocols. RMS is rare in BWSp, representing only 0.5% of all associated malignancies. We present a male infant with prenatally-diagnosed BWS due to loss of methylation at imprinting center 2 (IC2-LoM), who presented at birth with typical features of macrosomia, omphalocele, and macroglossia. At 2 months of age, he developed subcutaneous nodules, which biopsy confirmed to be disseminated cutaneous embryonal RMS (ERMS). Paired germline and tumor sequencing identified a somatic gain-of-function HRAS variant (c.37G>C, p.Gly13Arg) in the tumor against his constitutional IC2-LoM background. Review of the literature identified 20 other documented BWSp-associated RMS since 1976. IC2-LoM was the predominant BWSp mechanism in these cases (78.6%, 11 of 14 cases in which the mechanism was evaluated), despite carrying the lowest established overall tumor risk (2.6%), whereas no cases of RMS in children with gain of methylation at imprinting center 1 (IC1-GoM) despite its far higher tumor risk (28.1%). Because IC2-LoM lacks the IGF2 overexpression typical of ERMS, an added somatic event such as an HRAS-pathway mutation is likely needed to drive tumorigenesis. This study highlights the need to consider rare tumor manifestations in BWSp, particularly in the neonatal period, and awareness of tumor types outside established BWSp screening protocols.",
+   "doi": "10.1002/ajmg.a.70369",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43181872/",
+   "tags": [
+    "11p15",
+    "bws"
+   ],
+   "collected": "2026-12-15T13:57:42+00:00"
+  },
+  {
+   "id": "pmid:43188286",
+   "pmid": "43188286",
+   "title": "DNA methylation dysregulation in EBV-associated lymphoproliferative disorders: molecular mechanisms and therapeutic advances.",
+   "journal": "Clinical epigenetics",
+   "pubdate": "2026 Sep 23",
+   "date": "2026 Sep 23",
+   "authors": [
+    "Dilmurat D",
+    "Lei X",
+    "Wang R",
+    "Xie Z"
+   ],
+   "korea": false,
+   "abstract": "BACKGROUND: Epstein-Barr virus-associated lymphoproliferative disorders (EBV-LPDs) are a heterogeneous group of diseases in which aberrant DNA methylation interacts with EBV infection, host genetic mutations, metabolic reprogramming, and immune dysregulation. The purpose of this review is to systematically synthesize current evidence on DNA methylation dysregulation across diverse EBV-LPDs and explore its therapeutic implications, providing a comprehensive overview of the epigenetic mechanisms underlying these disorders.\nMAIN BODY: A key feature of EBV-LPDs is the bidirectional interplay between EBV infection and DNA methylation networks: EBV actively remodels both viral and host epigenomes to facilitate latency maintenance and immune evasion, thereby promoting disease progression. Therapeutically, hypomethylating agents have demonstrated clinical activity in selected lymphoma cohorts and can directly remodel the EBV epigenome in vivo. However, most combination trials have not prospectively stratified patients by EBV status. The \"epigenetic priming\" strategy-using transient epigenetic reprogramming before sequential chemotherapy, immunotherapy, or cellular therapy-is supported by growing preclinical and clinical evidence, although its EBV-specific therapeutic benefit remains to be established.\nCONCLUSION: Aberrant DNA methylation contributes to the pathobiology of several EBV-LPDs and represents a potentially actionable therapeutic vulnerability in selected subtypes. However, the absence of standardized epigenetic biomarkers and prospective stratification by EBV status remain major translational barriers. Future studies should prioritize biomarker-guided epigenetic strategies, prospective EBV-status assessment, and preclinical validation of emerging approaches such as CRISPR/dCas9 epigenome editing.",
+   "doi": "10.1186/s13148-026-02241-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188286/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-15T13:57:42+00:00"
+  },
   {
    "id": "pmid:43176487",
    "pmid": "43176487",
