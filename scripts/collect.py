@@ -14,6 +14,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 import kord
+import soaam
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -176,11 +177,15 @@ def main():
             news += got
         except Exception as e:
             errors.append(f"뉴스 {tag}: {e}")
-    # 한국희귀·난치성질환연합회 지원·행사 공고 → 뉴스 게시글 (사이트 빌드 때 페이지가 만들어짐)
+    # 환우 단체 지원·행사 공고 → 뉴스 게시글. 한국희귀·난치성질환연합회 (사이트 빌드 때 페이지가 만들어짐)
     support_path = os.path.join(DATA, "support.json")
     known = {x["id"] for x in kord.load(support_path)}
     support, kerr = kord.collect(fetch, known)
     errors += kerr
+    # 한국백혈병소아암협회 (입원키트·치료비·가발·공연 초대 등)
+    more, serr = soaam.collect(fetch, known)
+    support += more
+    errors += serr
     ns = merge(support_path, support, "date")
     # collected 를 정렬 보조키로 쓰므로 pubdate 는 문자열 그대로 둔다
     np = merge(os.path.join(DATA, "papers.json"), papers, "collected")

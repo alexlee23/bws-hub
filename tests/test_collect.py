@@ -12,7 +12,9 @@ FX = os.path.join(HERE, "fixtures")
 
 
 def fake_fetch(url, tries=3):
-    if "kord.or.kr" in url:
+    if "childhoodcancer.or.kr" in url:
+        name = "soaam_detail.html" if "idx=" in url else "soaam_list.html"
+    elif "kord.or.kr" in url:
         # 공지사항 목록만 샘플이 있고, 다른 게시판은 빈 목록. 본문은 모두 같은 샘플을 쓴다.
         if "wr_id=" in url:
             name = "kord_detail.html"
@@ -95,6 +97,30 @@ class CollectTest(unittest.TestCase):
                  mock.patch.object(collect.time, "sleep", lambda s: None):
                 collect.main()
             self.assertFalse([u for u in calls if "kord" in u and "wr_id=" in u])
+
+    def test_soaam_support(self):
+        with tempfile.TemporaryDirectory() as root:
+            d = os.path.join(root, "data")
+            os.makedirs(d)
+            self.run_once(d)
+            with open(os.path.join(d, "support.json"), encoding="utf-8") as f:
+                items = {x["id"]: x for x in json.load(f)["items"]}
+            kit = items["soaam:148714939"]  # 입원키트 (상시)
+            self.assertEqual(kit["kind"], "apply")
+            self.assertEqual(kit["source"], "한국백혈병소아암협회")
+            self.assertIn("최근 1년 이내", kit["fields"]["대상"])  # 두 줄로 나뉜 값 이어 붙이기
+            self.assertEqual(kit["slug"], "soaam-148714939")
+            self.assertTrue(kit["url"].startswith("https://childhoodcancer.or.kr/notice/"))
+            self.assertTrue(any("신청하기" == f["name"] for f in kit["files"]))
+            # 운영 공지·지원 내역·학생 실습 모집은 빠진다
+            for skip in ("soaam:177026761", "soaam:175986480", "soaam:175690318"):
+                self.assertNotIn(skip, items)
+
+    def test_soaam_title_deadline(self):
+        import soaam
+        self.assertEqual(soaam.title_deadline("[~12/13] 월간캔서캔", "2026-12-03"), "2026-12-13")
+        self.assertEqual(soaam.title_deadline("[~1/10] 겨울 캠프", "2026-12-20"), "2027-01-10")
+        self.assertEqual(soaam.title_deadline("입원키트 (상시)", "2026-01-28"), "")
 
     def test_kord_classify(self):
         import kord

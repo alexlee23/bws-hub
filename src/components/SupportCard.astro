@@ -1,11 +1,13 @@
 ---
-import { url, type SupportItem } from '../lib';
+import { url, sourceKey, SUPPORT_SOURCES, type SupportItem } from '../lib';
 interface Props { item: SupportItem }
 const { item: s } = Astro.props;
+const src = SUPPORT_SOURCES[sourceKey(s)];
 const facts = ['대상', '지원 내용', '일시', '신청 기간'].filter((k) => s.fields?.[k]);
 ---
-<li class="support-card" data-kind={s.kind} data-deadline={s.deadline}>
+<li class="support-card" data-kind={s.kind} data-source={sourceKey(s)} data-deadline={s.deadline}>
   <div class="badges">
+    {src && <span class={`badge src src-${sourceKey(s)}`}>{src.short}</span>}
     <span class={`badge k-${s.kind}`}>{s.kind_label}</span>
     {s.hot && <span class="badge hot">주목</span>}
     {s.deadline && <span class="badge dday" data-deadline={s.deadline}></span>}

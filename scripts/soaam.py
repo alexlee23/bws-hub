@@ -1,0 +1,170 @@
+"""한국백혈병소아암협회(childhoodcancer.or.kr) 공지 → '지원·행사 소식' 뉴스 게시.
+
+입원키트, 치료비·가발·쉼터 지원, 공연·캠프 초대처럼 환우 가족에게 바로 쓸모 있는 공고를
+골라 kord.py 와 같은 모양의 항목으로 만든다. (사이트는 아임웹 게시판이라 목록·본문 구조가 다르다)
+BWS 아이는 윌름스 종양·간모세포종 같은 소아암 감시 대상이라, 진단을 받은 가족에게 특히 해당된다.
+"""
+import html
+import re
+
+import kord
+
+SOURCE = "한국백혈병소아암협회"
+BOARD_URL = "https://childhoodcancer.or.kr/notice/"
+MIN_SCORE = 3
+
+# 제목에 있으면 제외 (운영·후원 공지)
+EXCLUDE = ("기부금", "모집 완료 보고", "결산", "채용", "후원자", "감사보고", "정관", "이사회", "총회", "현장실습", "자원봉사자")
+
+# 아임웹 게시판 분류 → kord 종류
+CATEGORY_KIND = {"신청": "apply", "모집": "apply", "상시접수": "apply", "선정": "result", "결과": "result"}
+SKIP_CATEGORIES = ("지원현황",)  # 매달 치료비 지원 내역 공지
+
+# 가족에게 특히 쓸모 있는 단어 (kord.FAMILY_WORDS 에 더해)
+EXTRA_WORDS = ("입원키트", "키트", "꾸러미", "가발", "헌혈증", "보금자리", "공연", "초대", "장학", "학습", "복교")
+
+
+def _clean(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s))).strip()
+
+
+ROW = re.compile(r'<ul class="li_body[^"]*">(.*?)</ul>', re.S)
+
+
+def parse_list(page):
+    out = []
+    for row in ROW.findall(page):
+        m = re.search(r'class="list_text_title[^"]*" href="([^"]*idx=(\d+)[^"]*)"[^>]*>(.*?)</a>', row, re.S)
+        if not m:
+            continue
+        cat = re.search(r'<li class="category[^"]*">.*?<em[^>]*>(.*?)</em>', row, re.S)
+        t = re.search(r'<li class="time" title="([\d\- :]+)"', row)
+        v = re.search(r'<li class="read"[^>]*>.*?</span>\s*(\d+)', row, re.S)
+        out.append({
+            "idx": m.group(2),
+            "title": _clean(m.group(3)),
+            "category": _clean(cat.group(1)) if cat else "",
+            "date": t.group(1)[:10] if t else "",
+            "views": int(v.group(1)) if v else 0,
+        })
+    return out
+
+
+def _inner_div(page, start_tag):
+    """start_tag 로 시작하는 div 안쪽 HTML (중첩 div 를 세어 닫는 태그를 찾는다)"""
+    i = page.find(start_tag)
+    if i < 0:
+        return ""
+    pos, depth = i + len(start_tag), 1
+    for m in re.finditer(r"<(/?)div\b[^>]*>", page[pos:]):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            return page[pos:pos + m.start()]
+    return page[pos:]
+
+
+def parse_detail(page):
+    body = _inner_div(page, '<div class="board_txt_area fr-view">')
+    links = [(html.unescape(u), _clean(t)) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)]
+    body = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</tr>|</h\d>", "\n", body)
+    lines = [_clean(x) for x in body.split("\n")]
+    lines = [x for x in lines if x]
+    # 본문 안 '신청하기' 같은 버튼 링크는 첨부처럼 보여 준다
+    files = [{"name": t, "url": u} for u, t in links if t and u.startswith("http") and len(t) < 40][:6]
+    return lines, files
+
+
+def classify(row, text=""):
+    title = row["title"]
+    kind, label, score = kord.classify(title, text)
+    ck = CATEGORY_KIND.get(row.get("category", ""))
+    if ck and ck != kind:
+        base = {k: b for k, _, b, _ in kord.KINDS}[ck]
+        label = {k: lb for k, lb, _, _ in kord.KINDS}[ck]
+        score += base - {k: b for k, _, b, _ in kord.KINDS}.get(kind, kord.DEFAULT_KIND[2])
+        kind = ck
+    if any(w in (title + " " + text) for w in EXTRA_WORDS):
+        score += 2
+    if "마감" in title[:6]:  # '[마감] …' 은 이미 끝난 공고
+        score -= 2
+    return kind, label, score
+
+
+def tips(text, kind):
+    out = []
+    if "소아암" in text or "희귀혈액" in text:
+        out.append("소아암·희귀혈액질환 진단을 받은 아이가 대상입니다. BWS 아이가 윌름스 종양·간모세포종 등을 진단받았다면 해당될 수 있어요.")
+    if "진단서" in text:
+        out.append("진단서(최초 진단일 표시)가 필요합니다. 미리 발급받아 두세요.")
+    if "상시" in text:
+        out.append("연중 상시 접수입니다. 진단 후 기간 제한(예: 1년 이내)이 있는지 확인하세요.")
+    if "경인" in text:
+        out.append("경기·인천 거주자는 경인지회로 신청하는 경우가 있습니다.")
+    return out + kord.tips(text, kind)
+
+
+def title_deadline(title, posted):
+    """'[~12/13] …' 처럼 제목에 적힌 마감일 → YYYY-MM-DD"""
+    m = re.search(r"~\s*(\d{1,2})\s*[/.]\s*(\d{1,2})", title)
+    if not m or not posted:
+        return ""
+    y, mo, d = int(posted[:4]), int(m.group(1)), int(m.group(2))
+    if mo < int(posted[5:7]):  # 12월 글에 '~1/10' 이면 다음 해
+        y += 1
+    try:
+        return f"{y:04d}-{mo:02d}-{d:02d}" if 1 <= mo <= 12 and 1 <= d <= 31 else ""
+    except ValueError:
+        return ""
+
+
+def build(row, detail_page):
+    lines, files = parse_detail(detail_page)
+    text = " ".join(lines)
+    kind, label, score = classify(row, text)
+    fields = kord.extract_fields(lines)
+    name = re.sub(r"^\s*\[[^\]]*\]\s*", "", row["title"])
+    return {
+        "id": f"soaam:{row['idx']}",
+        "source": SOURCE,
+        "source_key": "soaam",
+        "board": "notice",
+        "board_name": "공지사항",
+        "title": row["title"],
+        "headline": name,
+        "lead": f"{SOURCE}가 「{name}」 {kord.LEAD[kind]}.",
+        "kind": kind,
+        "kind_label": label,
+        "score": score,
+        "hot": score >= 5,
+        "date": row["date"],
+        "deadline": kord.deadline_of(fields) or title_deadline(row["title"], row["date"]),
+        "fields": fields,
+        "tips": tips(text, kind),
+        "files": files,
+        "url": f"{BOARD_URL}?bmode=view&idx={row['idx']}",
+        "tags": [kind],
+        "slug": f"soaam-{row['idx']}",
+    }
+
+
+def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
+    out, errors = [], []
+    try:
+        rows = parse_list(fetch(BOARD_URL).decode("utf-8", "replace"))
+    except Exception as e:
+        return [], [f"{SOURCE}: {e}"]
+    for r in rows:
+        rid = f"soaam:{r['idx']}"
+        if (rid in known_ids or any(w in r["title"] for w in EXCLUDE) or r["category"] in SKIP_CATEGORIES
+                or (r["date"] and r["date"] < since)):
+            continue
+        if len(out) >= max_new:
+            break
+        try:
+            item = build(r, fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace"))
+        except Exception as e:
+            errors.append(f"{SOURCE} {r['idx']}: {e}")
+            continue
+        if item["score"] >= MIN_SCORE:
+            out.append(item)
+    return out, errors
