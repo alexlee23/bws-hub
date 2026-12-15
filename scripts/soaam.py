@@ -73,7 +73,7 @@ def _inner_div(page, start_tag):
 
 
 def parse_detail(page):
-    m = re.search(r'<div\b[^>]*\bclass="board_txt_area[^"]*"[^>]*>', page)
+    m = re.search(r'<div\b[^>]*\bclass="[^"]*\bboard_txt_area\b[^"]*"[^>]*>', page)
     body = _inner_div(page, m.group(0)) if m else ""
     links = [(html.unescape(u), _clean(t)) for u, t in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', body, re.S)]
     body = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>|</tr>|</h\d>", "\n", body)
@@ -176,7 +176,12 @@ def collect(fetch, known_ids=(), max_new=15, since="2026-01-01"):
         if len(out) >= max_new:
             break
         try:
-            item = build(r, fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace"))
+            page = fetch(f"{BOARD_URL}?bmode=view&idx={r['idx']}").decode("utf-8", "replace")
+            if not parse_detail(page)[0]:  # 본문을 못 찾으면 저장하지 않고 다음 날 다시 시도
+                i = page.find("board_txt_area")
+                errors.append(f"{SOURCE} {r['idx']}: 본문을 찾지 못함: " + re.sub(r"\s+", " ", page[max(0, i - 200):i + 300]))
+                continue
+            item = build(r, page)
         except Exception as e:
             errors.append(f"{SOURCE} {r['idx']}: {e}")
             continue
