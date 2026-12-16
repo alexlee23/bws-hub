@@ -348,6 +348,10 @@ dialog.modal::backdrop { background: rgb(15 23 42 / 0.45); backdrop-filter: blur
 .hero .alias-line { margin: 0.9rem 0 0; font-size: 0.85rem; opacity: 0.88; max-width: 44rem; }
 .hero .alias-line a { color: #fff; font-weight: 650; border-bottom: 1px solid rgb(255 255 255 / 0.5); }
 .hero .alias-line a:hover { text-decoration: none; border-bottom-color: #fff; }
+.hero a.hero-term { color: #fff; font-weight: 700; text-decoration: underline dotted; text-underline-offset: 0.2em; }
+.hero sup.fn a { color: #fff; font-weight: 700; padding: 0 0.1em; text-decoration: none; }
+.hero .hero-note { margin: 0.7rem 0 0; font-size: 0.85rem; opacity: 0.9; max-width: 44rem; padding: 0.5rem 0.75rem; background: rgb(255 255 255 / 0.12); border-radius: 0.6rem; }
+.hero .hero-note a { color: #fff; font-weight: 650; border-bottom: 1px solid rgb(255 255 255 / 0.5); }
 
 /* ───── 그림·그래프 ───── */
 .fig { margin: 1.5rem 0; background: #f8fafc; border: 1px solid var(--line); border-radius: var(--r); padding: 1.1rem; }
