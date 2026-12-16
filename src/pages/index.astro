@@ -20,6 +20,8 @@ const cards = all.map((a) => ({
   source: a.data.sources[0]?.label ?? '',
   sources: a.data.sources,
 }));
+// 인사말 바로 아래 '연구 진행 현황': 연구·신약 동향 글을 최신순으로 3개
+const research = cards.filter((c) => c.cat === 'research').slice(0, 3);
 ---
 <Base home={true}>
   <section class="hero">
@@ -43,6 +45,26 @@ const cards = all.map((a) => ({
       <span>🧬 11p15.5 IC1 / IC2</span>
       <span>✂️ 후성유전체 편집</span>
       <span>🏥 국내 코호트 소식</span>
+    </div>
+  </section>
+
+  <section id="research-now" aria-labelledby="research-now-h">
+    <div class="section-title">
+      <h2 id="research-now-h">🔬 연구 진행 현황</h2>
+      <a href={url('category/research/')}>연구·신약 동향 전체 보기 →</a>
+    </div>
+    <div class="cards">
+      {research.map((c) => (
+        <a class="card" href={c.href}>
+          <span class={`tag c-${c.cat}`}>{c.label}</span>
+          <h3>{c.title}</h3>
+          <p>{c.summary}</p>
+          <span class="card-foot">
+            <span>{c.source ? c.source.split(',')[0] : '아빠의 정리'}</span>
+            <time>{c.date}</time>
+          </span>
+        </a>
+      ))}
     </div>
   </section>
 
