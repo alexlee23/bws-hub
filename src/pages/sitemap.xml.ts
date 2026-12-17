@@ -8,7 +8,6 @@ export async function GET({ site }: APIContext) {
 
   const articles = await getCollection('articles');
   const qna = await getCollection('qna');
-  const { SUPPORT } = await import('../lib');
 
   const pages = [
     { loc: abs(''), pri: '1.0' },
@@ -19,10 +18,10 @@ export async function GET({ site }: APIContext) {
     { loc: abs('qna/'), pri: '0.8' },
     { loc: abs('support/'), pri: '0.8' },
     { loc: abs('about/'), pri: '0.5' },
+    { loc: abs('contact/'), pri: '0.4' },
     { loc: abs('privacy/'), pri: '0.3' },
     ...articles.map((a) => ({ loc: abs(`articles/${a.id}/`), pri: '0.8' })),
     ...qna.map((q) => ({ loc: abs(`qna/${q.id}/`), pri: '0.7' })),
-    ...SUPPORT.map((s) => ({ loc: abs(`support/${s.slug}/`), pri: '0.6' })),
   ];
 
   const body = `<?xml version="1.0" encoding="UTF-8"?>

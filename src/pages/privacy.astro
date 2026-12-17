@@ -1,10 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import { url } from '../lib';
 ---
 <Base title="개인정보처리방침" description="11p15 Lab 아빠의 연구노트 개인정보처리방침">
   <article class="article">
     <h1>개인정보처리방침</h1>
-    <p class="meta">최종 수정일 2026년 12월 8일</p>
+    <p class="meta">최종 수정일 2026년 12월 17일</p>
 
     <h2>1. 수집하는 정보</h2>
     <p>이 사이트는 회원 가입이 없고, 방문자의 이름·이메일·연락처를 직접 수집하지 않습니다. 사이트는 GitHub Pages에서 정적 파일로 제공됩니다.</p>
@@ -19,6 +20,6 @@ import Base from '../layouts/Base.astro';
     <p>PubMed, 뉴스 매체, 한국희귀·난치성질환연합회, 한국백혈병소아암협회 등 외부 사이트로 연결되는 링크가 있습니다. 연결된 사이트의 개인정보 처리는 각 사이트의 방침을 따릅니다.</p>
 
     <h2>5. 문의</h2>
-    <p>개인정보나 게시물에 관한 문의, 정정 요청은 <a href="https://github.com/alexlee23/bws-hub/issues" target="_blank" rel="noopener">GitHub 저장소의 이슈</a>로 남겨 주세요.</p>
+    <p>개인정보나 게시물에 관한 문의, 정정 요청은 <a href={url('contact/')}>문의 페이지</a>에 적힌 방법으로 남겨 주세요.</p>
   </article>
 </Base>

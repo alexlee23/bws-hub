@@ -7,7 +7,7 @@ export function getStaticPaths() {
 }
 const { item: s } = Astro.props as { item: SupportItem };
 ---
-<Base title={s.headline} description={s.lead}>
+<Base title={s.headline} description={s.lead} noindex={true}>
   <a class="back" href={url('support/')}>← 지원·행사 소식 목록</a>
   <article class="article">
     <div class="badges">

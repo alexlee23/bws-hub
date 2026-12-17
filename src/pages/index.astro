@@ -78,13 +78,13 @@ const research = cards.filter((c) => c.cat === 'research').slice(0, 3);
   <section id="archive">
     <div class="section-title">
       <h2>연구 뉴스 &amp; 아카이브</h2>
-      <span>위 메뉴에서 분야를 고르거나, 검색창으로 바로 찾을 수 있습니다</span>
+      <span>위 메뉴에서 분야를 고르거나, 오른쪽 위 검색창으로 바로 찾을 수 있습니다</span>
     </div>
     <div class="cards" id="card-grid">
       {cards.map((c) => (
-        <button
+        <a
           class="card"
-          type="button"
+          href={c.href}
           data-card
           data-cat={c.cat}
           data-search={`${c.title} ${c.summary} ${c.label} ${c.source} ${ALIASES.join(' ')}`.toLowerCase()}
@@ -102,7 +102,7 @@ const research = cards.filter((c) => c.cat === 'research').slice(0, 3);
             <span>{c.source ? c.source.split(',')[0] : '아빠의 정리'}</span>
             <time>{c.date}</time>
           </span>
-        </button>
+        </a>
       ))}
     </div>
     <p class="empty-note" id="no-result">조건에 맞는 글이 없습니다. 다른 탭이나 검색어를 시도해 보세요.</p>
@@ -120,7 +120,7 @@ const research = cards.filter((c) => c.cat === 'research').slice(0, 3);
       <p id="m-meta"></p>
       <p id="m-summary"></p>
       <div id="m-sources"></div>
-      <a class="btn" id="m-link" href="#">글 전체 읽기 →</a>
+      <a class="btn" id="m-link" href={cards[0]?.href ?? url()}>글 전체 읽기 →</a>
     </div>
   </dialog>
 
@@ -142,6 +142,9 @@ const research = cards.filter((c) => c.cat === 'research').slice(0, 3);
       grid.addEventListener('click', (e) => {
         const card = e.target.closest('[data-card]');
         if (!card) return;
+        // 새 탭으로 열기(Ctrl·Cmd·가운데 클릭)는 링크 그대로 두고, 그냥 클릭만 미리보기 창으로 엽니다.
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
         const d = card.dataset;
         document.getElementById('m-tag').textContent = d.label;
         document.getElementById('m-tag').className = 'tag c-' + d.cat;

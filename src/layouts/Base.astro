@@ -4,8 +4,8 @@ import { SITE, ADSENSE, ALIASES, BACKGROUNDS } from '../site.config';
 import QnaPanel from '../components/QnaPanel.astro';
 import AdBanner from '../components/AdBanner.astro';
 import { url, CATEGORY } from '../lib';
-interface Props { title?: string; description?: string; home?: boolean }
-const { title, description = SITE.description, home = false } = Astro.props;
+interface Props { title?: string; description?: string; home?: boolean; noindex?: boolean }
+const { title, description = SITE.description, home = false, noindex = false } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.title}` : `${SITE.title} · ${SITE.titleSuffix}`;
 const adsOn = ADSENSE.client.startsWith('ca-pub-');
 const path = Astro.url.pathname;
@@ -49,7 +49,8 @@ const jsonLd = {
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ko_KR" />
-    <meta name="keywords" content={ALIASES.join(', ')} />
+    <meta name="keywords" content="벡위드-비데만 증후군, BWS, Beckwith-Wiedemann syndrome, 11p15.5" />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#0d9488" />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
@@ -129,6 +130,7 @@ const jsonLd = {
             <a href={url('names/')}>병명 표기 안내</a>
             <a href={url('gallery/')}>배경 갤러리</a>
             <a href={url('about/')}>사이트 소개</a>
+            <a href={url('contact/')}>문의</a>
             <a href={url('privacy/')}>개인정보처리방침</a>
             <a href="https://github.com/alexlee23/bws-hub" target="_blank" rel="noopener">GitHub 저장소</a>
           </nav>

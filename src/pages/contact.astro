@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib';
+---
+<Base title="문의" description="예솔 BWS 연구노트 운영자에게 연락하는 방법">
+  <article class="article">
+    <h1>문의</h1>
+    <p>이 사이트는 BWS 아이를 키우는 아빠가 혼자 운영합니다. 글에서 틀린 내용을 찾으셨거나, 함께 나누고 싶은 정보·질문이 있으면 아래 방법으로 알려 주세요. 확인하는 대로 답하고, 고칠 내용은 글에 반영하겠습니다.</p>
+
+    <h2>1. 깃허브 이슈 (답변이 가장 빠릅니다)</h2>
+    <p><a href="https://github.com/alexlee23/bws-hub/issues/new" target="_blank" rel="noopener">GitHub 저장소에 새 이슈 남기기 →</a><br />
+    제목에 [정정], [질문], [제안] 중 하나를 붙여 주시면 빨리 확인할 수 있습니다. 깃허브 계정이 필요합니다.</p>
+
+    <h2>2. 방명록</h2>
+    <p>계정 없이 짧게 남기실 때는 <a href={url('guestbook/')}>방명록</a>을 이용해 주세요. 방명록 글은 다른 방문자에게도 보이니 연락처나 아이 정보 같은 개인정보는 적지 말아 주세요.</p>
+
+    <h2>꼭 알아 두실 점</h2>
+    <ul>
+      <li>운영자는 의료인이 아니어서 개별 진단·치료 상담에는 답할 수 없습니다. 진료와 검사 일정은 주치의와 상의해 주세요.</li>
+      <li>광고·제휴 문의도 위 방법으로 받습니다.</li>
+      <li>개인정보 처리에 관한 내용은 <a href={url('privacy/')}>개인정보처리방침</a>에 있습니다.</li>
+    </ul>
+  </article>
+</Base>
