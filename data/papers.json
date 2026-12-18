@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-15T13:57:42+00:00",
- "count": 26,
+ "updated": "2026-12-18T22:00:04+00:00",
+ "count": 27,
  "items": [
+  {
+   "id": "pmid:43205519",
+   "pmid": "43205519",
+   "title": "Histone post-translational modifications as convergent regulators of cognitive dysfunction across brain disorders.",
+   "journal": "Pharmacological research",
+   "pubdate": "2026 Dec 17",
+   "date": "2026 Dec 17",
+   "authors": [
+    "Liu X",
+    "Gu R",
+    "Cui Y",
+    "Guo S",
+    "Ge W",
+    "Wang J",
+    "Liu H"
+   ],
+   "korea": false,
+   "abstract": "Cognitive dysfunction is a shared feature across brain disorders, including Alzheimer's disease, Parkinson's disease, epilepsy, schizophrenia, major depressive disorder, and traumatic brain injury. Despite distinct etiologies and trajectories, these conditions share abnormalities, including impaired synaptic plasticity, disrupted excitation-inhibition balance, neuroinflammatory and metabolic dysregulation, and loss of neuronal structural integrity. How disease-specific insults converge on these shared cognitive phenotypes remains incompletely understood. Histone post-translational modifications (hPTMs) link neuronal activity, inflammation, stress, and metabolism to persistent changes in chromatin state and gene expression. Here, we synthesize evidence across neurological and psychiatric disorders to examine how hPTMs contribute to cognitive dysfunction, focusing on acetylation and methylation, while discussing emerging metabolically derived acyl modifications and the less-characterized role of histone phosphorylation. We propose a cross-disease framework comprising five interconnected functional dimensions: chromatin state and transcriptional regulation, synaptic plasticity, excitation-inhibition balance, inflammation-metabolism coupling, and cytoskeletal and axonal integrity. Rather than acting as independent pathways, these dimensions form a reciprocal network through which hPTMs may translate disease-specific molecular stress into shared cellular and circuit-level dysfunction. We further highlight the brain-region, cell-type, and disease-stage specificity of hPTM alterations and discuss therapeutic strategies targeting hPTM regulatory machinery and emerging precision epigenetic approaches. Distinguishing causal epigenetic drivers from compensatory or secondary changes will be essential for translating these mechanisms into treatment. Integrating single-cell and spatial epigenomics, longitudinal disease models, and targeted epigenome editing may ultimately enable more precise interventions for cognitive dysfunction.",
+   "doi": "10.1016/j.phrs.2026.109844",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205519/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-18T22:00:04+00:00"
+  },
   {
    "id": "pmid:43181872",
    "pmid": "43181872",
