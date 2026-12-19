@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T09:15:41+00:00",
- "count": 5,
+ "updated": "2026-12-19T21:20:41+00:00",
+ "count": 6,
  "items": [
   {
    "id": "news:CBMie0FVX3lxTE5kMnEtN2hVZ01TdTZQZTRWUkpQWm1JakdGZktOcFlBUS1kZFFiYkRkbE1vamlSZW5WVEN0NFVXN1Q0TzZEc2NZelJGa0NiQ3BZSDM3Nm5XWFNUOTZqemdDV191eDAwNUFfbEY2M25NRkRnRGhlWWtZODJlVQ",
@@ -29,6 +29,20 @@
     "epigenome-editing"
    ],
    "collected": "2026-12-09T03:46:29+00:00"
+  },
+  {
+   "id": "news:CBMiSEFVX3lxTFBuYnFFOFZNcGwwYm1MNkFQTFRiWi1USk5ONzNiWVRqTTNrb0U0blJ3ZE5jbWpWWXdaNWhNajVuRS1WYXk0dkFUWg",
+   "title": "Epigenome editing skips the rewrite—and early human trials reportedly show promise - Digg",
+   "source": "Digg",
+   "published": "2026-12-02T08:00:00+00:00",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuYnFFOFZNcGwwYm1MNkFQTFRiWi1USk5ONzNiWVRqTTNrb0U0blJ3ZE5jbWpWWXdaNWhNajVuRS1WYXk0dkFUWg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuYnFFOFZNcGwwYm1MNkFQTFRiWi1USk5ONzNiWVRqTTNrb0U0blJ3ZE5jbWpWWXdaNWhNajVuRS1WYXk0dkFUWg?oc=5",
+   "date": "2026-12-02",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-19T21:20:41+00:00"
   },
   {
    "id": "news:CBMib0FVX3lxTE0tRGRoaGE5Skp2Sk5xenB0akNIUDBtZzl4YkJCY3RrRHhUS1VFRl9kNEtqOHMyTjVDNlJQN1BmdmJkVXBueVBudEpVYUNfNEtPNnhhY1psUHp2ZEdzcG9BWEd0U043dVBER1BWTmtWNA",
