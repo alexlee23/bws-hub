@@ -13,6 +13,8 @@ const articles = defineCollection({
     summary: z.string(),
     pinned: z.boolean().default(false),
     sources: z.array(source).default([]),
+    // 연재 글이면 { key: 'bws-guide', no: 1 } 처럼 적습니다. 회차표는 src/series.ts
+    series: z.object({ key: z.string(), no: z.number() }).optional(),
   }),
 });
 

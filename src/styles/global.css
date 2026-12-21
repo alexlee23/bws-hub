@@ -558,3 +558,14 @@ dialog.gallery-modal { width: min(1000px, calc(100vw - 2rem)); overflow-y: auto;
 .badge.src { background: #e8eef8; color: #2f4f86; }
 .badge.src-soaam { background: #fdecef; color: #a3324a; }
 #source-filters { margin-bottom: 0.2rem; }
+
+/* 연재(시리즈) */
+.series-list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: 0.6rem; }
+.series-list li { display: grid; grid-template-columns: 3.2rem 1fr auto; gap: 0.75rem; align-items: start; background: var(--card, #fff); border: 1px solid var(--line); border-radius: var(--r); padding: 0.8rem 1rem; }
+.series-list li p { margin: 0.2rem 0 0; color: var(--ink-2); font-size: 0.86rem; }
+.series-list .series-no { font-weight: 700; color: var(--muted); }
+.series-list .is-up .series-no { color: inherit; }
+.series-list .series-state { font-size: 0.78rem; color: var(--muted); white-space: nowrap; }
+.series-list .is-planned { opacity: 0.75; }
+.series-note { font-size: 0.82rem; color: var(--muted); }
+.series-box { border: 1px solid var(--line); border-radius: var(--r); padding: 0.7rem 1rem; margin: 1rem 0; font-size: 0.88rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; justify-content: space-between; }

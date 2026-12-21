@@ -1,0 +1,39 @@
+---
+// 연재 목록 화면: 회차표(src/series.ts)와 실제로 올라간 글을 맞춰 보여 줍니다.
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { url, fmt } from '../../lib';
+import { SERIES } from '../../series';
+
+export function getStaticPaths() {
+  return Object.keys(SERIES).map((key) => ({ params: { key } }));
+}
+const { key } = Astro.params as { key: string };
+const s = SERIES[key];
+const posted = (await getCollection('articles')).filter((a) => a.data.series?.key === key);
+const byNo = new Map(posted.map((a) => [a.data.series!.no, a]));
+const done = s.episodes.filter((e) => byNo.has(e.no)).length;
+---
+<Base title={`${s.name} 연재 목록`} description={`${s.name}: ${s.desc}`}>
+  <section class="section-title cat-head">
+    <h1>{s.name}</h1>
+    <span>{s.desc} · {s.cadence} · {s.episodes.length}화 중 {done}화 공개</span>
+  </section>
+  <ol class="series-list">
+    {s.episodes.map((e) => {
+      const a = byNo.get(e.no);
+      return (
+        <li class={a ? 'is-up' : 'is-planned'}>
+          <span class="series-no">{e.no}화</span>
+          <div>
+            {a ? <a href={url(`articles/${a.id}/`)}><b>{e.title}</b></a> : <b>{e.title}</b>}
+            <p>{e.question}</p>
+          </div>
+          <span class="series-state">{a ? fmt(a.data.date) : '예정'}</span>
+        </li>
+      );
+    })}
+  </ol>
+  <p class="series-note">순서와 주제는 새 연구가 나오면 바뀔 수 있습니다. 모든 글은 보호자를 위한 쉬운 정리이며, 진료는 담당 의료진과 상의해 주세요.</p>
+  <p style="margin-top:1.5rem"><a href={url()}>← 전체 글 보기</a></p>
+</Base>

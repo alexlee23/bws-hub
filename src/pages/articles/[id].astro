@@ -2,19 +2,35 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection, render } from 'astro:content';
 import { url, fmt, CATEGORY } from '../../lib';
+import { SERIES } from '../../series';
 export async function getStaticPaths() {
   const items = await getCollection('articles');
   return items.map((entry) => ({ params: { id: entry.id }, props: { entry } }));
 }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const ser = entry.data.series ? SERIES[entry.data.series.key] : undefined;
+const serNo = entry.data.series?.no ?? 0;
+const nextEp = ser?.episodes.find((e) => e.no === serNo + 1);
 ---
 <Base title={entry.data.title} description={entry.data.summary}>
   <a class="back" href={url(`#${entry.data.category}`)}>← {CATEGORY[entry.data.category].label} 목록</a>
   <article class="article">
     <p class="meta">{CATEGORY[entry.data.category].label} · {fmt(entry.data.date)}</p>
     <h1>{entry.data.title}</h1>
+    {ser && (
+      <div class="series-box">
+        <span><b>{ser.name} {serNo}화</b> · 전체 {ser.episodes.length}화 연재 ({ser.cadence})</span>
+        <a href={url(`series/${ser.key}/`)}>전체 회차 보기 →</a>
+      </div>
+    )}
     <Content />
+    {ser && (
+      <div class="series-box">
+        <span>{nextEp ? <>다음 화 예고: <b>{nextEp.no}화 {nextEp.title}</b></> : <>{ser.name} 마지막 화입니다.</>}</span>
+        <a href={url(`series/${ser.key}/`)}>연재 목록 →</a>
+      </div>
+    )}
     {entry.data.sources.length > 0 && (
       <div class="sources">
         <strong>출처</strong>

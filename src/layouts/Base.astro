@@ -99,6 +99,7 @@ const jsonLd = {
         {Object.entries(CATEGORY).map(([key, c]) => (
           <a class="tab" href={url(`category/${key}/`)} aria-current={path.includes(`/category/${key}`) ? 'page' : undefined}>{c.label}</a>
         ))}
+        <a class="tab" href={url('series/bws-guide/')} aria-current={path.includes('/series/') ? 'page' : undefined}>부모 가이드 연재</a>
         <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
         <a class="tab" href={url('guestbook/')} aria-current={path.includes('/guestbook') ? 'page' : undefined}>방명록</a>
         <span class="tab-sep" aria-hidden="true"></span>

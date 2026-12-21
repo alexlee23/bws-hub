@@ -17,6 +17,7 @@ export async function GET({ site }: APIContext) {
     { loc: abs('guestbook/'), pri: '0.7' },
     { loc: abs('qna/'), pri: '0.8' },
     { loc: abs('support/'), pri: '0.8' },
+    { loc: abs('series/bws-guide/'), pri: '0.8' },
     { loc: abs('about/'), pri: '0.5' },
     { loc: abs('contact/'), pri: '0.4' },
     { loc: abs('privacy/'), pri: '0.3' },
