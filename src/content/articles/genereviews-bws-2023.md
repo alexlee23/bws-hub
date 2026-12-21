@@ -1,6 +1,6 @@
 ---
 title: "해외 연구자료 ① GeneReviews: BWS 표준 교과서 한눈에 보기 (2023 개정판)"
-category: basics
+category: research
 date: 2026-12-21
 summary: "전 세계 의사들이 BWS를 처음 공부할 때 여는 미국 국립의학도서관의 표준 요약서. 진단 기준, 원인 유형별 종양 위험, 검진 일정, 재발 위험까지 보호자 눈높이로 정리했습니다."
 sources:

@@ -99,11 +99,11 @@ const jsonLd = {
         {Object.entries(CATEGORY).map(([key, c]) => (
           <a class="tab" href={url(`category/${key}/`)} aria-current={path.includes(`/category/${key}`) ? 'page' : undefined}>{c.label}</a>
         ))}
+        <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
         <a class="tab" href={url('guestbook/')} aria-current={path.includes('/guestbook') ? 'page' : undefined}>방명록</a>
         <span class="tab-sep" aria-hidden="true"></span>
         <a class="tab" href={url('checkup/')} aria-current={path.includes('/checkup') ? 'page' : undefined}>검진표</a>
         <a class="tab" href={url('record/')} aria-current={path.includes('/record') ? 'page' : undefined}>기록표</a>
-        <a class="tab" href={url('support/')} aria-current={path.includes('/support') ? 'page' : undefined}>지원·행사</a>
         <a class="tab" href={url('qna/')} aria-current={path.includes('/qna') ? 'page' : undefined}>연구 질문</a>
         <a class="tab" href={url('gallery/')} aria-current={path.includes('/gallery') ? 'page' : undefined}>배경 갤러리</a>
         <a class="tab" href={url('about/')} aria-current={here('about/') ? 'page' : undefined}>사이트 소개</a>
