@@ -22,7 +22,7 @@ sources:
 ## 왜 '감별진단'을 알아야 할까
 
 - 큰 출생 체중, 큰 혀, 배꼽 탈장, 한쪽 몸이 더 큰 것(편측 과성장)은 **BWS 말고 다른 질환에서도** 나타납니다.
-- 질환마다 **종양 위험, 검진 방법, 유전 방식(동생에게 생길 가능성)**이 다릅니다. 그래서 "비슷해 보이는 다른 병은 아닌지"를 확인하는 과정이 진단의 한 부분입니다.
+- 질환마다 <b>종양 위험, 검진 방법, 유전 방식(동생에게 생길 가능성)</b>이 다릅니다. 그래서 "비슷해 보이는 다른 병은 아닌지"를 확인하는 과정이 진단의 한 부분입니다.
 - 원문은 **아직 이름이 붙지 않은 과성장 질환들도 있다**고 짚습니다. 검사 결과가 애매하면 주치의가 다른 검사를 더 권할 수 있는 이유입니다.
 
 ## 1. 몸 전체가 크게 자라는 질환들 (원문 표 5)
@@ -75,7 +75,7 @@ sources:
 
 ## 연구를 준비하는 보호자에게
 
-- 원문에서 이 내용은 **Differential Diagnosis 단락의 Table 5(과성장)와 Table 6(편측 과성장)**에 있습니다. 발표 자료에 'BWS와 비슷한 질환 비교표'를 넣을 때 그대로 출처로 쓰기 좋습니다.
+- 원문에서 이 내용은 <b>Differential Diagnosis 단락의 Table 5(과성장)와 Table 6(편측 과성장)</b>에 있습니다. 발표 자료에 'BWS와 비슷한 질환 비교표'를 넣을 때 그대로 출처로 쓰기 좋습니다.
 - 검색어: `"Beckwith-Wiedemann" AND "differential diagnosis" AND overgrowth`, 다중 각인 이상은 `"multilocus imprinting disturbance" AND "maternal effect"`.
 - 함께 읽기: [해외 연구자료 ① GeneReviews 전체 요약](../genereviews-bws-2023/), [BWS 스펙트럼 진단](../bws-spectrum-diagnosis/), [검사 결과지 읽는 법](../read-your-test-report/)
 
