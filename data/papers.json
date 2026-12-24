@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-18T22:00:04+00:00",
- "count": 27,
+ "updated": "2026-12-24T22:57:01+00:00",
+ "count": 29,
  "items": [
+  {
+   "id": "pmid:43236251",
+   "pmid": "43236251",
+   "title": "Dynamics of epigenomic landscape in response to environmental cues: implications for growth, differentiation, and adaptation.",
+   "journal": "Frontiers in cell and developmental biology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Seem K",
+    "Krishnan V",
+    "Sundaram RM",
+    "Mohapatra T",
+    "Kumar S"
+   ],
+   "korea": false,
+   "abstract": "Living organisms continuously encounter environmental fluctuations, including temperature extremes, variable nutrient availability, hypoxia, toxic exposures, and biotic challenges. Environmental variability shapes organismal development and performance through regulatory processes that connect external cues with genome function. Therefore integrative study linking environmental signals, cellular sensing and signal transduction, epigenomic reconfiguration, transcriptional responses, and adaptive phenotypes in plants and animals is the need of the hour. Temperature fluctuations, nutrient availability, hypoxia, pollutants, and biotic interactions engage signaling networks that influence DNA methylation, histone modifications, chromatin accessibility, genome organization, and non-coding RNA regulation. These interacting mechanisms establish context-dependent regulatory states that coordinate growth, stem cell maintenance, lineage specification, differentiation, organogenesis, and stress responses. Central to this framework is the balance between epigenomic plasticity and persistence. Transient chromatin changes enable physiological adjustment, whereas retained regulatory states may support developmental continuity or stress memory, modifying responses to subsequent challenges. Their consequences depend on genotype, tissue identity, developmental timing, exposure history, and environmental conditions; persistence alone establishes neither adaptive benefit nor inheritance. We therefore distinguish acclimation and phenotypic plasticity from demonstrated evolutionary adaptation, and somatic epigenetic memory from intergenerational effects and true transgenerational transmission. Single-cell and spatial epigenomics, chromatin profiling, multi-omics integration, and targeted epigenome editing offer complementary approaches to resolve regulatory heterogeneity and test causal relationships within this framework. Social epigenetics extends its scope to socially mediated exposures while requiring careful interpretation of association, causality, and biological persistence. This review identifies longitudinal analysis, mechanistic perturbation, standardized workflows, and comparative investigation as priorities. By connecting environmental perception with regulatory dynamics and measurable phenotypic outcomes, the review guides researcher for organismal resilience, disease vulnerability, and environmentally responsive development across biological systems.",
+   "doi": "10.3389/fcell.2026.1924518",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236251/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-24T22:57:01+00:00"
+  },
+  {
+   "id": "pmid:43236123",
+   "pmid": "43236123",
+   "title": "Epigenetic dysregulation and therapeutic strategies in oral squamous cell carcinoma: from mechanisms to clinical translation.",
+   "journal": "Frontiers in pharmacology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Mao Q",
+    "Chen L",
+    "Nie Z",
+    "Gao Y"
+   ],
+   "korea": false,
+   "abstract": "Oral squamous cell carcinoma (OSCC), a major type of head and neck malignancy, has a poor prognosis largely due to high rates of recurrence, metastasis, and treatment resistance. While traditional research has focused on irreversible gene mutations, increasing evidence indicates that reversible epigenetic dysregulation, including DNA methylation, histone modification, and non-coding RNA (ncRNA) regulation, plays a key role in oral carcinogenesis. These epigenetic changes silence tumor suppressor genes, activate oncogenic pathways, and actively remodel the tumor microenvironment (TME) to facilitate immune evasion. Small-molecule inhibitors targeting epigenetic enzymes, including DNA methyltransferase inhibitors (DNMTis), histone deacetylase inhibitors (HDACis), EZH2 inhibitors, and LSD1 inhibitors, represent the most extensively studied class of epigenetic drugs. Combining these epigenetic drugs with immune checkpoint blockade (ICB) can reverse epigenetic silencing and has shown initial clinical benefits in head and neck squamous cell carcinoma (HNSCC). Furthermore, innovative delivery systems, including lipid nanoparticles and engineered extracellular vesicles, are being explored to overcome drug stability and targeting barriers. However, clinical translation faces several critical constraints: the absence of validated OSCC-specific epigenetic markers, the insufficient selectivity of pan-inhibitors leading to off-target effects, and the incomplete incorporation of HPV status into trial designs. Future research must systematically optimize drug combinations and dosing in OSCC-specific cohorts, develop subtype-selective inhibitors, and cautiously evaluate the safety of epigenetic editing technology to achieve precise targeted therapy.",
+   "doi": "10.3389/fphar.2026.2063907",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236123/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-24T22:57:01+00:00"
+  },
   {
    "id": "pmid:43205519",
    "pmid": "43205519",
