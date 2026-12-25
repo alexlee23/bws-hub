@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T21:20:41+00:00",
- "count": 6,
+ "updated": "2026-12-25T22:57:07+00:00",
+ "count": 7,
  "items": [
+  {
+   "id": "news:CBMigAFBVV95cUxPTS1CZjlQaUswbU1CZWdvZTlyc01pS0pmMlAtVFNNS0duYlJ2ZE51TXRQZWNIU3BXVnQ1M0ktdDNWOUFpSDU2ZmhGQVRxRmF1ektfZkdScXBnR2RlT01pRXQxWU9KUkw2WEZMUnhKUkpPeDJNOTlHVWEzWWl5cjlKMQ",
+   "title": "Epigenomics Hits the Mark - Genetic Engineering and Biotechnology News",
+   "source": "Genetic Engineering and Biotechnology News",
+   "published": "2026-12-10T08:00:00+00:00",
+   "lang": "en",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTS1CZjlQaUswbU1CZWdvZTlyc01pS0pmMlAtVFNNS0duYlJ2ZE51TXRQZWNIU3BXVnQ1M0ktdDNWOUFpSDU2ZmhGQVRxRmF1ektfZkdScXBnR2RlT01pRXQxWU9KUkw2WEZMUnhKUkpPeDJNOTlHVWEzWWl5cjlKMQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTS1CZjlQaUswbU1CZWdvZTlyc01pS0pmMlAtVFNNS0duYlJ2ZE51TXRQZWNIU3BXVnQ1M0ktdDNWOUFpSDU2ZmhGQVRxRmF1ektfZkdScXBnR2RlT01pRXQxWU9KUkw2WEZMUnhKUkpPeDJNOTlHVWEzWWl5cjlKMQ?oc=5",
+   "date": "2026-12-10",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-25T22:57:07+00:00"
+  },
   {
    "id": "news:CBMie0FVX3lxTE5kMnEtN2hVZ01TdTZQZTRWUkpQWm1JakdGZktOcFlBUS1kZFFiYkRkbE1vamlSZW5WVEN0NFVXN1Q0TzZEc2NZelJGa0NiQ3BZSDM3Nm5XWFNUOTZqemdDV191eDAwNUFfbEY2M25NRkRnRGhlWWtZODJlVQ",
    "title": "How a New CRISPR Epigenome Method Turns Human Genes On and Off Without Permanently Cutting DNA - Engineerine",
