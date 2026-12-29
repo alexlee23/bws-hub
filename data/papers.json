@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-29T01:56:03+00:00",
- "count": 33,
+ "updated": "2026-12-29T23:40:26+00:00",
+ "count": 34,
  "items": [
+  {
+   "id": "pmid:43252165",
+   "pmid": "43252165",
+   "title": "Mechanisms, drugs and CRISPR editing strategies for targeting epigenetic alterations to reverse drug resistance in triple-negative breast cancer.",
+   "journal": "Frontiers in oncology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Guo X",
+    "Li X",
+    "Li Z",
+    "Liu S",
+    "Liu C",
+    "Huang J",
+    "Lin Y",
+    "Duan H",
+    "Chen Y",
+    "Huang H"
+   ],
+   "korea": false,
+   "abstract": "Triple-negative breast cancer (TNBC) exhibits pronounced aggressiveness and heterogeneity, with both primary and acquired therapeutic resistance significantly limiting long-term patient outcomes. Recent research has demonstrated that, beyond genetic alterations, transcriptional reprogramming driven by epigenetic abnormalities and cellular state plasticity are crucial in both the emergence and persistence of the drug-resistant phenotype in TNBC. Processes such as epithelial-mesenchymal transition, maintenance of tumor stemness, drug efflux, DNA damage response, and immune evasion are regulated by abnormal DNA methylation, imbalanced histone modifications, chromatin remodeling, and dysregulated non-coding RNA regulation, all operating within interconnected regulatory networks. Given that certain epigenetic changes are dynamic and reversible, targeting these regulatory mechanisms offers new opportunities for restoring the therapeutic sensitivity of tumor cells. This article systematically reviews the principal mechanisms underpinning therapeutic resistance in TNBC and their associated epigenetic alterations, placing particular emphasis on recent advances in DNA methyltransferase inhibitors, histone deacetylase inhibitors, other epigenetic modulators, and bioactive components from natural products that enhance therapeutic sensitivity in TNBC. Building upon this, the article further examines the application of CRISPR technology in screening resistance-related epigenetic regulators, functional validation of key targets, and locus-specific epigenetic editing, as well as exploring its potential value when combined with chemotherapy, epigenetic drugs, and immunotherapy. At present, epigenetic targeted therapy remains constrained by factors including limited genomic locus selectivity and tumor heterogeneity, while CRISPR-mediated precise editing also encounters challenges such as off-target effects, in vivo delivery efficiency, and long-term safety. Beyond tumour control, treatment-related bone loss and osteoporosis are increasingly recognised as under-addressed long-term complications of chemotherapy and immunotherapy in TNBC. Looking ahead, the integration of precise identification of resistance-related epigenetic features with programmable editing technologies is anticipated to offer a promising research direction for the restoration of therapeutic sensitivity and the development of personalized combination treatment strategies for TNBC.",
+   "doi": "10.3389/fonc.2026.2066555",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252165/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-29T23:40:26+00:00"
+  },
   {
    "id": "pmid:43249917",
    "pmid": "43249917",
