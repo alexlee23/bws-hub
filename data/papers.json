@@ -1,7 +1,92 @@
 {
- "updated": "2026-12-24T22:57:01+00:00",
- "count": 29,
+ "updated": "2026-12-29T01:56:03+00:00",
+ "count": 33,
  "items": [
+  {
+   "id": "pmid:43249917",
+   "pmid": "43249917",
+   "title": "Genetic predisposition to pediatric hepatoblastoma: syndromic risk, surveillance, and WNT/β-catenin therapeutic implications.",
+   "journal": "Frontiers in pediatrics",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Sergi CM"
+   ],
+   "korea": false,
+   "abstract": "Hepatoblastoma is the most common primary malignant liver tumor of childhood and is increasingly recognized within the broader framework of pediatric cancer predisposition. Although most cases are sporadic, clinically important subsets arise in association with overgrowth and imprinting disorders, hereditary polyposis syndromes, chromosomal disorders, developmental syndromes, and selected metabolic or perinatal risk contexts. This review synthesizes the genetic syndromes associated with hepatoblastoma, summarizes surveillance strategies using alpha-fetoprotein and abdominal ultrasound, and examines the biological and clinical relevance of WNT/β-catenin signaling. It also addresses familial adenomatous polyposis, sporadic occurrence in rare and exceedingly rare genetic syndromes, activation of germline and somatic pathways, therapeutic challenges, emerging clinical trials, and future research directions. Recognizing syndromic predisposition and risk tier has direct implications for early detection, genetic counseling, family testing, trial design, and biologically informed treatment strategies.",
+   "doi": "10.3389/fped.2026.1944673",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249917/",
+   "tags": [
+    "bws"
+   ],
+   "collected": "2026-12-29T01:56:03+00:00"
+  },
+  {
+   "id": "pmid:43249204",
+   "pmid": "43249204",
+   "title": "Epigenetic Mechanisms in Antipsychotic-Induced Metabolic Syndrome: A Signal-Response-Remodel-Lock Framework.",
+   "journal": "Diabetes, metabolic syndrome and obesity : targets and therapy",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Ma J",
+    "Chen J",
+    "Liu X",
+    "Zhong BL"
+   ],
+   "korea": false,
+   "abstract": "OBJECTIVES: While antipsychotic drugs (APs) are crucial for managing severe mental illnesses, their long-term efficacy is frequently hampered by a high incidence of metabolic syndrome (MetS). This condition elevates cardiovascular risk and diminishes treatment adherence. The precise mechanism by which acute drug exposure leads to chronic metabolic memory remains undefined. This review integrates multi-omics evidence to propose a hypothetical epigenetic cascade model exploring AP-induced MetS.\nMECHANISM: We introduce the \"Signal-Response-Remodel-Lock\" framework, which hypothesizes a temporally ordered, feed-forward epigenetic cascade. We propose that, initially, the pharmacological signal rapidly triggers a \"Response\" mediated by non-coding RNAs. This phase is hypothesized to transition into a dynamic \"Remodel\" phase, characterized by chromatin restructuring through histone modifications and early DNA demethylation at critical metabolic loci. Ultimately, this transient instability may be solidified by durable de novo DNA methylation, forming a hypothetical \"Lock\" that silences protective genes while sustaining pro-lipogenic gene networks.\nFINDINGS IN BRIEF: To transform associative multi-omics data into causal mechanisms, we outline a hierarchical validation framework. This framework includes patient-derived iPSCs and organoids for targeted epigenome editing, murine models for characterizing systemic neuro-metabolic crosstalk and chronic inflammation, and high-throughput in vivo platforms such as C. elegans for screening basal metabolic nodes. Clinically, the transient \"Remodel\" phase is hypothesized to represent a potential therapeutic window, offering an opportunity for targeted therapeutic and lifestyle interventions to counteract AP-induced pharmacological stress.\nCONCLUSIONS: The \"Signal-Response-Remodel-Lock\" framework serves as a heuristic model that conceptually unifies previously isolated epigenetic markers into a coherent pathophysiological timeline. It offers a theoretical roadmap for developing multimodal AI predictive tools and advocates for a potential clinical paradigm shift: transitioning from reactive metabolic management to proactive epigenetic preemption precisely at the onset of pharmacotherapy.",
+   "doi": "10.2147/DMSO.S647465",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249204/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-29T01:56:03+00:00"
+  },
+  {
+   "id": "pmid:43249796",
+   "pmid": "43249796",
+   "title": "Epigenetic regulation of regulatory T cells in inflammatory arthritis: from molecular mechanisms to therapeutic strategies.",
+   "journal": "Frontiers in immunology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Gong X",
+    "Li Z",
+    "Wang J",
+    "Gan J"
+   ],
+   "korea": false,
+   "abstract": "Chronic inflammatory arthritides comprise a heterogeneous group of joint diseases in which impaired immune tolerance can contribute to pathogenesis. Epigenetic dysregulation may contribute to regulatory T cell (Treg) dysfunction, although its causal role in human disease remains incompletely established. This review examines how DNA methylation, histone modifications, and chromatin remodeling and enhancer regulation influence Treg identity, stability, and suppressive function in inflammatory arthritis. We describe how altered methylation of cytosine-phosphate-guanine (CpG) sites within the Treg-specific demethylated region (TSDR) of the forkhead box P3 (FOXP3) gene, dysregulated histone acetylation and methylation landscapes, and disrupted chromatin accessibility at Treg-specific regulatory elements can affect Treg stability in experimental systems and in the arthritic joint. We further discuss how epigenetic mechanisms may mediate the effects of genetic risk variants, how microbiota-derived short-chain fatty acids (SCFAs) can influence Treg epigenetics through histone deacetylase (HDAC) inhibition, and how these mechanistic insights are being translated into therapeutic strategies, including DNA methylation inhibitors, HDAC inhibitors, epigenetic editing based on clustered regularly interspaced short palindromic repeats (CRISPR), and targeted drug delivery systems. Our unique contribution is an integrative, Treg-centric framework that links each epigenetic layer to measurable consequences for Treg identity and function in the joint and that grades the strength of evidence for each therapeutic strategy. The current evidence has major limitations: most data derive from peripheral blood rather than the inflamed joint, many observations are cross-sectional and correlative, and therapeutic findings come predominantly from preclinical models. Key future directions include longitudinal and single-cell multi-omics profiling of joint Tregs across disease stages, causal epigenetic editing, and biomarker-stratified clinical trials.",
+   "doi": "10.3389/fimmu.2026.1999774",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249796/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-29T01:56:03+00:00"
+  },
+  {
+   "id": "pmid:43248032",
+   "pmid": "43248032",
+   "title": "Epigenetic encoding of inflammatory memory: reversible regulation of osteogenic-immune function in dental pulp and periodontal ligament stem cells.",
+   "journal": "Frontiers in cell and developmental biology",
+   "pubdate": "2026",
+   "date": "2026",
+   "authors": [
+    "Xu H",
+    "Li X",
+    "Lv L",
+    "Lv F"
+   ],
+   "korea": false,
+   "abstract": "Dental pulp stem cells (DPSCs) and periodontal ligament stem cells (PDLSCs) are the most accessible mesenchymal stem cell populations of the oral cavity and are increasingly used for dentine-pulp, periodontal and craniofacial bone regeneration. Both cell types are exquisitely sensitive to their inflammatory surroundings: transient exposure to bacterial lipopolysaccharide, tumour necrosis factor-α (TNF-α) or interleukin (IL)-1β leaves them with a durable functional bias that outlasts the stimulus-blunted osteogenic and odontogenic potential coupled to an amplified pro-inflammatory secretory and immunomodulatory profile. This phenomenon, increasingly referred to as inflammatory memory, is best understood as an epigenetic phenomenon: DNA methylation, repressive and permissive histone marks, ATP-dependent chromatin remodelling, non-coding RNAs and, most recently, RNA modifications cooperate to convert a transient signal into a self-sustaining transcriptional state, while cellular metabolism supplies the cofactors and substrates that make such rewriting possible. We first give an operational definition of inflammatory memory in dental mesenchymal stem cells and set it against the better-characterised paradigms of trained immunity and endotoxin tolerance, arguing that post-inflammatory DPSCs and PDLSCs display a discordant memory in which the immune arm is primed while the osteogenic arm is tolerised. We then critically appraise the evidence for each epigenetic layer, explicitly separating observations made in dental mesenchymal stem cells from inferences drawn from PDLSCs, bone marrow mesenchymal stem cells and innate immune cells; direct epigenome-wide mapping in inflammation-conditioned DPSCs remains the largest single gap in the field. On this basis we examine reversibility-pharmacological inhibition of DNA methyltransferases, enhancer of zeste homologue 2 and histone deacetylases, re-education through cytokine, matrix and oxygen cues, locus-specific CRISPR epigenome editing, and partial reprogramming-and propose a three-domain framework with a composite index for quantifying how completely a memory state has been reversed. We close with the delivery, timing and patient-stratification problems that must be solved before epigenetic re-programming of dental mesenchymal stem cells becomes a clinical strategy.",
+   "doi": "10.3389/fcell.2026.2055885",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248032/",
+   "tags": [
+    "epigenome-editing"
+   ],
+   "collected": "2026-12-29T01:56:03+00:00"
+  },
   {
    "id": "pmid:43236251",
    "pmid": "43236251",
