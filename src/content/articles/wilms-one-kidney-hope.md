@@ -53,10 +53,12 @@ sources:
   <div class="bar-row"><span class="name">5년 생존율</span><span class="bar-track"><span class="bar-fill lo" style="width:97.2%"></span></span><span class="val">97.2%</span></div>
   <div class="bar-row"><span class="name">5년 무사건 생존율</span><span class="bar-track"><span class="bar-fill ind" style="width:84.8%"></span></span><span class="val">84.8%</span></div>
 </div>
-<figcaption>한국 26개 병원, 2001~2015년에 진단받은 윌름스 종양 아이 342명. 신장종양 환자 전체의 추적 기간 중앙값은 약 7년 4개월 (Koh 2023).</figcaption>
+<figcaption>한국 26개 병원, 2001~2015년에 진단받은 윌름스 종양 아이 342명. 추적 기간 중앙값은 8년 (Koh 2023).</figcaption>
 </figure>
 
-<b>한국에서 치료받은 아이 100명 중 약 97명이 5년이 지난 뒤에도 가족 곁에 있었습니다.</b> 다른 나라 이야기가 아니라 우리 병원들의 성적입니다.
+<b>한국에서 치료받은 아이 100명 중 약 97명이 5년이 지난 뒤에도 가족과 함께 지내고 있었습니다.</b> 약 85명은 그 5년을 재발이나 다른 암 없이 보냈습니다. 다른 나라 이야기가 아니라 우리 병원들의 성적입니다.
+
+더 오랜 세월이 지난 뒤의 건강을 살펴본 덴마크 연구도 있습니다. 어릴 때 윌름스 종양을 앓고 어른이 된 <b>99명 중 92%가 신장 기능 수치 60을 넘으며 지내고 있었습니다.</b> 자세한 내용은 바로 아래에 적었습니다.
 
 두 숫자의 차이에도 의미가 있습니다. 무사건 생존율은 재발 같은 일 없이 지낸 비율입니다. 이 숫자보다 생존율이 훨씬 높다는 것은, <b>재발을 겪고도 다시 치료받으며 가족 곁에 있는 아이가 많다</b>는 뜻입니다.
 
